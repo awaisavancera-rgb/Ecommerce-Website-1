@@ -1,0 +1,505 @@
+/* ==========================================================================
+   GLOBALS - Based on Glozin Shopify Theme
+   ========================================================================== */
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: 62.5%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  height: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+:root {
+  /* ==========================================================================
+     Color Palette - Glozin
+     ========================================================================== */
+  --color-primary: #d0473e;
+  --color-primary-rgb: 208, 71, 62;
+  --color-background: #ffffff;
+  --color-text: #444444;
+  --color-text-rgb: 68, 68, 68;
+  --color-heading: #111111;
+  --color-heading-rgb: 17, 17, 17;
+  --color-border: #e5e5e5;
+  --color-white: #ffffff;
+  --color-dark: #111111;
+  --grey-color: #f5f5f5;
+  --border-color-base: #e5e5e5;
+  --hero-purple: #6a33d8;
+
+  /* ==========================================================================
+     Typography
+     ========================================================================== */
+  --body-font: var(--font-instrument-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --heading-font: var(--font-instrument-sans);
+  --body-font-size: 14px;
+  --body-line-height: 1.714;
+  --body-weight: 400;
+  --heading-weight: 400;
+  --heading-font-scale: 1;
+  --heading-letter-spacing: -0.034em;
+  --heading-text-transform: none;
+  --subheading-weight: 600;
+
+  /* ==========================================================================
+     Spacing & Layout
+     ========================================================================== */
+  --bs-gutter-x: 1.5rem;
+  --page-width: 1400px;
+  --fluid-container-width: 1600px;
+  --section-spacing: 80px;
+
+  /* ==========================================================================
+     UI Elements
+     ========================================================================== */
+  --rounded-radius: 8px;
+  --btn-radius: 9999px;
+  --input-height: 50px;
+  --input-padding: 1rem 2rem;
+  --input-border-radius: 8px;
+  --inputs-border-width: 1px;
+  --input-color: var(--color-text);
+  --input-bg: transparent;
+  --input-placeholder-color: rgba(17, 17, 17, 0.55);
+
+  /* ==========================================================================
+     Buttons
+     ========================================================================== */
+  --btn-font: var(--heading-font);
+  --btn-font-size: 14px;
+  --btn-text-transform: none;
+  --btn-padding-y: 1.5rem;
+  --btn-padding-x: 3rem;
+  --btn-letter-spacing: -0.024em;
+
+  --btn-primary-bg-color: var(--color-primary);
+  --btn-primary-color: #ffffff;
+  --btn-primary-hover-bg-color: #b03a32;
+  --btn-primary-hover-color: #ffffff;
+
+  --btn-outline-color: var(--color-heading);
+  --btn-outline-border-color: var(--color-border);
+
+  --btn-link-color: var(--color-heading);
+  --btn-link-hover-color: var(--color-primary);
+
+  /* ==========================================================================
+     Shadows & Transitions
+     ========================================================================== */
+  --shadow: 0 5px 30px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --transition: 0.4s cubic-bezier(.3, 1, .3, 1);
+
+  /* ==========================================================================
+     Badges
+     ========================================================================== */
+  --bages-radius: 4px;
+  --bages-sale-color: #ffffff;
+  --bages-sale-bg-color: var(--color-primary);
+  --bages-new-color: #ffffff;
+  --bages-new-bg-color: #516cf4;
+}
+
+/* ==========================================================================
+   Base Styles
+   ========================================================================== */
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--body-font);
+  font-size: var(--body-font-size);
+  font-weight: var(--body-weight);
+  line-height: var(--body-line-height);
+  color: var(--color-text);
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeSpeed;
+  overflow-wrap: break-word;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+.heading {
+  font-family: var(--heading-font);
+  font-weight: var(--heading-weight);
+  text-transform: var(--heading-text-transform);
+  color: var(--color-heading);
+  letter-spacing: var(--heading-letter-spacing);
+  line-height: 1.2;
+  margin-block-start: 0;
+  margin-block-end: 0.5em;
+}
+
+h1,
+.h1 {
+  font-size: clamp(3.6rem, 4vw, 4rem);
+}
+
+h2,
+.h2 {
+  font-size: clamp(3rem, 3.6vw, 3.6rem);
+}
+
+h3,
+.h3 {
+  font-size: clamp(2.8rem, 3vw, 3rem);
+}
+
+h4,
+.h4 {
+  font-size: 2.4rem;
+}
+
+h5,
+.h5 {
+  font-size: 1.8rem;
+}
+
+h6,
+.h6 {
+  font-size: 1.6rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+strong {
+  font-weight: var(--heading-weight);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ==========================================================================
+   Layout Utilities
+   ========================================================================== */
+.container {
+  width: 100%;
+  max-width: calc(var(--page-width) + var(--bs-gutter-x) * 2);
+  margin: 0 auto;
+  padding-left: var(--bs-gutter-x);
+  padding-right: var(--bs-gutter-x);
+}
+
+.fluid_container {
+  width: 100%;
+  max-width: calc(var(--fluid-container-width) + var(--bs-gutter-x) * 2);
+  margin: 0 auto;
+  padding-left: var(--bs-gutter-x);
+  padding-right: var(--bs-gutter-x);
+}
+
+.section {
+  padding-top: var(--section-spacing);
+  padding-bottom: var(--section-spacing);
+}
+
+/* ==========================================================================
+   Button Styles
+   ========================================================================== */
+.btn,
+.btn-primary,
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--btn-padding-y) var(--btn-padding-x);
+  font-family: var(--btn-font);
+  font-size: var(--btn-font-size);
+  font-weight: var(--heading-weight);
+  letter-spacing: var(--btn-letter-spacing);
+  text-transform: var(--btn-text-transform);
+  border-radius: var(--btn-radius);
+  border: 1px solid transparent;
+  transition: var(--transition);
+  cursor: pointer;
+  line-height: normal;
+}
+
+.btn-primary {
+  background-color: var(--btn-primary-bg-color);
+  color: var(--btn-primary-color);
+  border-color: var(--btn-primary-bg-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover-bg-color);
+  border-color: var(--btn-primary-hover-bg-color);
+}
+
+.btn-outline {
+  background-color: var(--color-white);
+  color: var(--btn-outline-color);
+  border-color: var(--btn-outline-border-color);
+}
+
+.btn-outline:hover {
+  border-color: var(--color-heading);
+}
+
+.btn-link {
+  color: var(--btn-link-color);
+  font-family: var(--btn-font);
+  font-weight: var(--heading-weight);
+  padding: 0;
+  position: relative;
+  border: none;
+  background: none;
+}
+
+.btn-link::before {
+  content: '';
+  position: absolute;
+  height: 1px;
+  background-color: currentColor;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  transition: var(--transition);
+}
+
+.btn-link:hover {
+  color: var(--btn-link-hover-color);
+}
+
+/* ==========================================================================
+   Form Styles
+   ========================================================================== */
+input[type='search'],
+input[type='tel'],
+input[type='text'],
+input[type='number'],
+input[type='email'],
+input[type='password'],
+select,
+textarea {
+  height: var(--input-height);
+  padding: var(--input-padding);
+  border: var(--inputs-border-width) solid var(--color-border);
+  background: var(--input-bg);
+  color: var(--input-color);
+  border-radius: var(--input-border-radius);
+  font-family: var(--body-font);
+  font-size: var(--body-font-size);
+  font-weight: var(--body-weight);
+  appearance: none;
+  transition: 0.25s;
+}
+
+textarea {
+  min-height: 150px;
+  resize: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--input-placeholder-color);
+}
+
+/* ==========================================================================
+   Utility Classes
+   ========================================================================== */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.flex {
+  display: flex;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-10 {
+  gap: 1rem;
+}
+
+.gap-15 {
+  gap: 1.5rem;
+}
+
+.gap-20 {
+  gap: 2rem;
+}
+
+.gap-30 {
+  gap: 3rem;
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.rounded {
+  border-radius: var(--rounded-radius);
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.shadow {
+  box-shadow: var(--shadow);
+}
+
+.primary-color {
+  color: var(--color-primary);
+}
+
+.heading-color {
+  color: var(--color-heading);
+}
+
+.text-color {
+  color: var(--color-text);
+}
+
+.bg-white {
+  background-color: var(--color-white);
+}
+
+.bg-dark {
+  background-color: var(--color-dark);
+}
+
+.bg-grey {
+  background-color: var(--grey-color);
+}
+
+.hidden {
+  display: none;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Responsive Utilities
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  :root {
+    --section-spacing: 50px;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .hidden-mobile {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .hidden-tablet {
+    display: none;
+  }
+}
+
+@media (min-width: 1025px) {
+  :root {
+    --btn-padding-x: 5.5rem;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .hidden-desktop {
+    display: none;
+  }
+}

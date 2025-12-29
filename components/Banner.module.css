@@ -1,0 +1,123 @@
+.banner {
+    padding: 8rem 0;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.imageWrapper {
+    position: relative;
+    aspect-ratio: 4/3;
+    border-radius: var(--rounded-radius);
+    overflow: hidden;
+}
+
+.image {
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.wrapper:hover .image {
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 2rem;
+}
+
+.heading {
+    font-size: 3.6rem;
+    font-weight: var(--heading-weight);
+    letter-spacing: var(--heading-letter-spacing);
+    color: var(--color-heading);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.text {
+    font-size: 1.6rem;
+    color: var(--color-text);
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 1.4rem 3.5rem;
+    background-color: var(--color-heading);
+    color: var(--color-white);
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--rounded-radius);
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+/* Layout Variations */
+.image-right .wrapper {
+    direction: rtl;
+}
+
+.image-right .content {
+    direction: ltr;
+}
+
+.full-width .wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+
+.full-width .imageWrapper {
+    aspect-ratio: 21/9;
+}
+
+.full-width .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 2;
+}
+
+.full-width .heading {
+    color: white;
+}
+
+.full-width .text {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .banner {
+        padding: 5rem 0;
+    }
+
+    .wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .image-right .wrapper {
+        direction: ltr;
+    }
+
+    .heading {
+        font-size: 2.8rem;
+    }
+
+    .content {
+        padding: 0;
+        text-align: center;
+    }
+}
