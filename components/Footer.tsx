@@ -2,8 +2,11 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ChevronDown, Mail, MapPin, Phone, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
 import styles from './Footer.module.css';
+
+import { urlFor } from '@/lib/sanity';
 
 interface FooterLink {
     title: string;
@@ -15,42 +18,60 @@ interface FooterSection {
     links: FooterLink[];
 }
 
-const footerSections: FooterSection[] = [
-    {
-        title: 'Shop',
-        links: [
-            { title: 'New Arrivals', url: '/shop/new' },
-            { title: 'Best Sellers', url: '/shop/best-sellers' },
-            { title: "Women's", url: '/shop/women' },
-            { title: "Men's", url: '/shop/men' },
-            { title: 'Accessories', url: '/shop/accessories' },
-        ],
-    },
-    {
-        title: 'Help',
-        links: [
-            { title: 'Customer Service', url: '/customer-service' },
-            { title: 'Track Order', url: '/track-order' },
-            { title: 'Returns & Exchanges', url: '/returns' },
-            { title: 'Shipping', url: '/shipping' },
-            { title: 'FAQs', url: '/faq' },
-        ],
-    },
-    {
-        title: 'About',
-        links: [
-            { title: 'Our Story', url: '/about' },
-            { title: 'Careers', url: '/careers' },
-            { title: 'Press', url: '/press' },
-            { title: 'Sustainability', url: '/sustainability' },
-        ],
-    },
-];
+interface FooterProps {
+    settings?: {
+        logo?: any;
+        siteName?: string;
+        footerLinks?: FooterSection[];
+        contactInfo?: {
+            address?: string;
+            phone?: string;
+            email?: string;
+        };
+        socialLinks?: {
+            facebook?: string;
+            instagram?: string;
+            twitter?: string;
+            youtube?: string;
+        };
+    };
+}
 
-export default function Footer() {
+export default function Footer({ settings }: FooterProps) {
     const [openSection, setOpenSection] = useState<string | null>(null);
     const [email, setEmail] = useState('');
 
+    const footerSections = settings?.footerLinks || [
+        {
+            title: 'Shop',
+            links: [
+                { title: 'New Arrivals', url: '/shop/new' },
+                { title: 'Best Sellers', url: '/shop/best-sellers' },
+                { title: "Women's", url: '/shop/women' },
+                { title: "Men's", url: '/shop/men' },
+                { title: 'Accessories', url: '/shop/accessories' },
+            ],
+        },
+        {
+            title: 'Help',
+            links: [
+                { title: 'Customer Service', url: '/customer-service' },
+                { title: 'Track Order', url: '/track-order' },
+                { title: 'Returns & Exchanges', url: '/returns' },
+                { title: 'Shipping', url: '/shipping' },
+                { title: 'FAQs', url: '/faq' },
+            ],
+        },
+        {
+            title: 'About',
+            links: [
+                { title: 'Our Story', url: '/about' },
+                { title: 'Careers', url: '/careers' },
+                { title: 'Press', url: '/press' },
+                { title: 'Sustainability', url: '/sustainability' },
+            ],
+        },
+    ];
     const toggleSection = (title: string) => {
         setOpenSection(openSection === title ? null : title);
     };
@@ -93,7 +114,17 @@ export default function Footer() {
                     {/* Store Info */}
                     <div className={styles.storeInfo}>
                         <Link href="/" className={styles.logo}>
-                            Glozin
+                            {settings?.logo ? (
+                                <Image
+                                    src={urlFor(settings.logo).width(150).url()}
+                                    alt={settings.siteName || 'Glozin'}
+                                    width={120}
+                                    height={40}
+                                    className={styles.logoImage}
+                                />
+                            ) : (
+                                settings?.siteName || 'Glozin'
+                            )}
                         </Link>
                         <p className={styles.storeDescription}>
                             Discover premium products curated just for you. Quality meets style in every piece.
@@ -101,15 +132,15 @@ export default function Footer() {
                         <div className={styles.contactInfo}>
                             <div className={styles.contactItem}>
                                 <MapPin size={18} />
-                                <span>123 Fashion Street, NY 10001</span>
+                                <span>{settings?.contactInfo?.address || '123 Fashion Street, NY 10001'}</span>
                             </div>
                             <div className={styles.contactItem}>
                                 <Phone size={18} />
-                                <span>(123) 456-7890</span>
+                                <span>{settings?.contactInfo?.phone || '(123) 456-7890'}</span>
                             </div>
                             <div className={styles.contactItem}>
                                 <Mail size={18} />
-                                <span>hello@glozin.com</span>
+                                <span>{settings?.contactInfo?.email || 'hello@glozin.com'}</span>
                             </div>
                         </div>
                     </div>
@@ -147,16 +178,16 @@ export default function Footer() {
                 <div className={styles.social}>
                     <span className={styles.socialTitle}>Follow Us</span>
                     <div className={styles.socialIcons}>
-                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <a href={settings?.socialLinks?.facebook || "https://facebook.com"} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                             <Facebook size={20} />
                         </a>
-                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <a href={settings?.socialLinks?.instagram || "https://instagram.com"} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                             <Instagram size={20} />
                         </a>
-                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                        <a href={settings?.socialLinks?.twitter || "https://twitter.com"} target="_blank" rel="noopener noreferrer" aria-label="Twitter">
                             <Twitter size={20} />
                         </a>
-                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <a href={settings?.socialLinks?.youtube || "https://youtube.com"} target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                             <Youtube size={20} />
                         </a>
                     </div>

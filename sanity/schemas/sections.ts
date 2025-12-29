@@ -1,4 +1,6 @@
 // Home Page Schema with Page Builder Sections
+import { Image, Folder, ShoppingBag, Flag, Mail, MessageSquare } from 'lucide-react';
+
 export const homePage = {
     name: 'homePage',
     title: 'Home Page',
@@ -16,12 +18,29 @@ export const homePage = {
             description: 'Drag and drop to reorder sections',
             type: 'array',
             of: [
+                // Existing sections
                 { type: 'heroSection' },
                 { type: 'categoryGridSection' },
                 { type: 'productGridSection' },
                 { type: 'bannerSection' },
                 { type: 'newsletterSection' },
                 { type: 'testimonialsSection' },
+                // Phase 1 Glozin sections
+                { type: 'slideshowSection' },
+                { type: 'productsCarouselSection' },
+                { type: 'collectionListSection' },
+                { type: 'brandLogoSection' },
+                { type: 'iconBoxSection' },
+                { type: 'richTextSection' },
+                { type: 'faqSection' },
+                // Phase 2 Glozin sections
+                { type: 'featuredProductSection' },
+                { type: 'productsDealSection' },
+                { type: 'collectionTabSection' },
+                { type: 'productBundleSection' },
+                { type: 'lookbookSection' },
+                { type: 'blogPostsSection' },
+                { type: 'instagramSection' },
             ],
         },
     ],
@@ -37,6 +56,7 @@ export const heroSection = {
     name: 'heroSection',
     title: 'Hero Section',
     type: 'object',
+    icon: Image,
     fields: [
         { name: 'heading', title: 'Heading', type: 'string' },
         { name: 'subheading', title: 'Subheading', type: 'text', rows: 2 },
@@ -85,6 +105,7 @@ export const categoryGridSection = {
     name: 'categoryGridSection',
     title: 'Category Grid',
     type: 'object',
+    icon: Folder,
     fields: [
         { name: 'heading', title: 'Section Heading', type: 'string' },
         {
@@ -121,6 +142,7 @@ export const productGridSection = {
     name: 'productGridSection',
     title: 'Product Grid',
     type: 'object',
+    icon: ShoppingBag,
     fields: [
         { name: 'heading', title: 'Section Heading', type: 'string' },
         { name: 'subheading', title: 'Subheading', type: 'string' },
@@ -156,6 +178,7 @@ export const bannerSection = {
     name: 'bannerSection',
     title: 'Banner',
     type: 'object',
+    icon: Flag,
     fields: [
         { name: 'heading', title: 'Heading', type: 'string' },
         { name: 'text', title: 'Text', type: 'text', rows: 2 },
@@ -199,6 +222,7 @@ export const newsletterSection = {
     name: 'newsletterSection',
     title: 'Newsletter',
     type: 'object',
+    icon: Mail,
     fields: [
         { name: 'heading', title: 'Heading', type: 'string' },
         { name: 'description', title: 'Description', type: 'text', rows: 2 },
@@ -223,6 +247,7 @@ export const testimonialsSection = {
     name: 'testimonialsSection',
     title: 'Testimonials',
     type: 'object',
+    icon: MessageSquare,
     fields: [
         { name: 'heading', title: 'Section Heading', type: 'string' },
         {

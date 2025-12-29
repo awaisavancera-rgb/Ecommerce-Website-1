@@ -1,6 +1,5 @@
 import { createClient } from 'next-sanity';
 import imageUrlBuilder from '@sanity/image-url';
-import { SanityImageSource } from '@sanity/image-url/lib/types/types';
 
 export const projectId = 'mha47hky';
 export const dataset = 'production';
@@ -15,7 +14,8 @@ export const client = createClient({
 
 const builder = imageUrlBuilder(client);
 
-export function urlFor(source: SanityImageSource) {
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export function urlFor(source: any) {
   return builder.image(source);
 }
 
@@ -40,6 +40,53 @@ export async function getPage(slug: string) {
 export async function getHomePage() {
   return client.fetch(
     `*[_type == "homePage"][0]{
+      _id,
+      title,
+      sections[]{
+        _type,
+        _key,
+        ...
+      }
+    }`
+  );
+}
+
+// Fetch product page
+export async function getProductPage(slug: string) {
+  return client.fetch(
+    `*[_type == "productPage" && slug.current == $slug][0]{
+      _id,
+      title,
+      sections[]{
+        _type,
+        _key,
+        ...
+      }
+    }`,
+    { slug }
+  );
+}
+
+// Fetch collection page
+export async function getCollectionPage(slug: string) {
+  return client.fetch(
+    `*[_type == "collectionPage" && slug.current == $slug][0]{
+      _id,
+      title,
+      sections[]{
+        _type,
+        _key,
+        ...
+      }
+    }`,
+    { slug }
+  );
+}
+
+// Fetch cart page
+export async function getCartPage() {
+  return client.fetch(
+    `*[_type == "cartPage"][0]{
       _id,
       title,
       sections[]{
@@ -82,5 +129,151 @@ export async function getSiteSettings() {
       socialLinks,
       contactInfo
     }`
+  );
+}
+// Fetch a single product by slug
+export async function getProduct(slug: string) {
+  return client.fetch(
+    `*[_type == "product" && slug.current == $slug][0]{
+      _id,
+      title,
+      slug,
+      price,
+      compareAtPrice,
+      vendor,
+      rating,
+      reviewCount,
+      description,
+      shortDescription,
+      images,
+      options,
+      variants[]{
+        _key,
+        title,
+        price,
+        sku,
+        inventory,
+        options,
+        image
+      },
+      specifications,
+      badges,
+      relatedProducts[]->{
+        _id,
+        title,
+        slug,
+        price,
+        compareAtPrice,
+        images
+      },
+      seoTitle,
+      seoDescription,
+      seoImage
+    }`,
+    { slug }
+  );
+}
+
+// Fetch a collection by slug with products
+export async function getCollection(slug: string) {
+  // First fetch the collection details
+  const collection = await client.fetch(
+    `*[_type == "collection" && slug.current == $slug][0]{
+      _id,
+      title,
+      slug,
+      description,
+      image,
+      banner,
+      sortOrder,
+      seoTitle,
+      seoDescription,
+      seoImage
+    }`,
+    { slug }
+  );
+
+  if (!collection) return null;
+
+  // Then fetch products that belong to this collection (mocking relationship for now since we didn't add explicit reference in seed)
+  // In a real app, we'd filter by references. For this demo, we'll fetch all products or filter if we had tags.
+  // Let's fetch all products for now to populate the grid.
+  const products = await client.fetch(
+    `*[_type == "product"]{
+      _id,
+      title,
+      slug,
+      price,
+      compareAtPrice,
+      images,
+      vendor,
+      rating,
+      badges
+    }`
+  );
+
+  return { ...collection, products };
+}
+
+// Fetch a blog by slug with articles
+export async function getBlog(slug: string) {
+  const blog = await client.fetch(
+    `*[_type == "blog" && slug.current == $slug][0]{
+      _id,
+      title,
+      slug,
+      description
+    }`,
+    { slug }
+  );
+
+  if (!blog) return null;
+
+  const articles = await client.fetch(
+    `*[_type == "article" && blog._ref == $id] | order(publishedAt desc){
+      _id,
+      title,
+      slug,
+      publishedAt,
+      image,
+      excerpt,
+      author,
+      tags
+    }`,
+    { id: blog._id }
+  );
+
+  return { ...blog, articles };
+}
+
+// Fetch an article by slug
+export async function getArticle(slug: string) {
+  return client.fetch(
+    `*[_type == "article" && slug.current == $slug][0]{
+      _id,
+      title,
+      slug,
+      publishedAt,
+      image,
+      excerpt,
+      body,
+      author,
+      tags,
+      blog->{
+        title,
+        slug
+      },
+      relatedArticles[]->{
+        _id,
+        title,
+        slug,
+        image,
+        publishedAt
+      },
+      seoTitle,
+      seoDescription,
+      seoImage
+    }`,
+    { slug }
   );
 }

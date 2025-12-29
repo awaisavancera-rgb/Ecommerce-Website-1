@@ -6,6 +6,9 @@ import Image from 'next/image';
 import { Search, User, ShoppingBag, Heart, Menu, X, ChevronDown } from 'lucide-react';
 import styles from './Header.module.css';
 
+import { urlFor } from '@/lib/sanity';
+import { useCart } from '@/lib/store/useCart';
+
 interface SubMenuItem {
     title: string;
     url: string;
@@ -19,45 +22,55 @@ interface MenuItem {
     promotionalLink?: string;
 }
 
-const menuItems: MenuItem[] = [
-    { title: 'Home', url: '/' },
-    {
-        title: 'Shop',
-        url: '/shop',
-        submenu: [
-            { title: "Women's Fashion", url: '/shop/women' },
-            { title: "Men's Collection", url: '/shop/men' },
-            { title: 'Accessories', url: '/shop/accessories' },
-            { title: 'New Arrivals', url: '/shop/new' },
-            { title: 'Sale', url: '/shop/sale' },
-        ],
-        promotionalImage: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400',
-        promotionalLink: '/shop',
-    },
-    {
-        title: 'Products',
-        url: '/products',
-        submenu: [
-            { title: 'All Products', url: '/products' },
-            { title: 'Best Sellers', url: '/products/best-sellers' },
-            { title: 'Featured', url: '/products/featured' },
-        ],
-    },
-    {
-        title: 'Pages',
-        url: '/pages',
-        submenu: [
-            { title: 'About Us', url: '/about' },
-            { title: 'Contact', url: '/contact' },
-            { title: 'FAQ', url: '/faq' },
-        ],
-    },
-];
+interface HeaderProps {
+    settings?: {
+        logo?: any;
+        siteName?: string;
+        navigation?: MenuItem[];
+    };
+}
 
-export default function Header() {
+export default function Header({ settings }: HeaderProps) {
     const [isScrolled, setIsScrolled] = useState(false);
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [activeSubmenu, setActiveSubmenu] = useState<string | null>(null);
+    const { getTotalItems, toggleCart } = useCart();
+    const [cartCount, setCartCount] = useState(0);
+
+    const menuItems = settings?.navigation || [
+        { title: 'Home', url: '/' },
+        {
+            title: 'Shop',
+            url: '/shop',
+            submenu: [
+                { title: "Women's Fashion", url: '/shop/women' },
+                { title: "Men's Collection", url: '/shop/men' },
+                { title: 'Accessories', url: '/shop/accessories' },
+                { title: 'New Arrivals', url: '/shop/new' },
+                { title: 'Sale', url: '/shop/sale' },
+            ],
+            promotionalImage: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400',
+            promotionalLink: '/shop',
+        },
+        {
+            title: 'Products',
+            url: '/products',
+            submenu: [
+                { title: 'All Products', url: '/products' },
+                { title: 'Best Sellers', url: '/products/best-sellers' },
+                { title: 'Featured', url: '/products/featured' },
+            ],
+        },
+        {
+            title: 'Pages',
+            url: '/pages',
+            submenu: [
+                { title: 'About Us', url: '/about' },
+                { title: 'Contact', url: '/contact' },
+                { title: 'FAQ', url: '/faq' },
+            ],
+        },
+    ];
 
     useEffect(() => {
         const handleScroll = () => {
@@ -67,6 +80,10 @@ export default function Header() {
         window.addEventListener('scroll', handleScroll);
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
+
+    useEffect(() => {
+        setCartCount(getTotalItems());
+    }, [getTotalItems]);
 
     const handleMouseEnter = (title: string) => {
         setActiveSubmenu(title);
@@ -91,7 +108,17 @@ export default function Header() {
 
                     {/* Logo */}
                     <Link href="/" className={styles.logo}>
-                        Glozin
+                        {settings?.logo ? (
+                            <Image
+                                src={urlFor(settings.logo).width(150).url()}
+                                alt={settings.siteName || 'Glozin'}
+                                width={120}
+                                height={40}
+                                className={styles.logoImage}
+                            />
+                        ) : (
+                            settings?.siteName || 'Glozin'
+                        )}
                     </Link>
 
                     {/* Desktop Navigation */}
@@ -154,9 +181,13 @@ export default function Header() {
                         <button className={`${styles.iconBtn} hidden-mobile`} aria-label="Account">
                             <User size={22} strokeWidth={1.5} />
                         </button>
-                        <button className={styles.iconBtn} aria-label="Cart">
+                        <button
+                            className={styles.iconBtn}
+                            aria-label="Cart"
+                            onClick={() => toggleCart(true)}
+                        >
                             <ShoppingBag size={22} strokeWidth={1.5} />
-                            <span className={styles.badge}>0</span>
+                            <span className={styles.badge}>{cartCount}</span>
                         </button>
                     </div>
                 </div>
