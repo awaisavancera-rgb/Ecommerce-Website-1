@@ -1,0 +1,719 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "image_with_text_overlay_L78gcy": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "image_block_tj7r9T": {
+          "type": "image",
+          "name": "t:sections.all.image.label",
+          "settings": {
+            "image_block": "shopify://shop_images/img_1.png",
+            "image_width": 85,
+            "spacing_bottom": 42
+          },
+          "blocks": {}
+        },
+        "subheading_LX8bnq": {
+          "type": "subheading",
+          "name": "t:sections.all.contents.subheading.label",
+          "settings": {
+            "subheading": "Week's Highlights",
+            "font_size": 12,
+            "font_weight": "heading_weight",
+            "uppercase": true,
+            "spacing_bottom": 12
+          },
+          "blocks": {}
+        },
+        "heading_8gnmki": {
+          "type": "heading",
+          "settings": {
+            "heading": "Body Care",
+            "font_size": 70,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        },
+        "text_bjpJVK": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Your body must be cared for with high quality products.</p>",
+            "font_size": 16,
+            "font_weight": "body_weight",
+            "spacing_bottom": 40
+          },
+          "blocks": {}
+        },
+        "button_7NPr3g": {
+          "type": "button",
+          "settings": {
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/body-care",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "image_block_tj7r9T",
+        "subheading_LX8bnq",
+        "heading_8gnmki",
+        "text_bjpJVK",
+        "button_7NPr3g"
+      ],
+      "custom_css": [
+        ".h-full_screen {--height-bar: 41px;}"
+      ],
+      "name": "t:sections.image_with_text_overlay.name",
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "",
+        "image": "shopify://shop_images/banner-cosmetic.jpg",
+        "image_mobile": "shopify://shop_images/cosmetic_banner_mb.jpg",
+        "image_behavior": "none",
+        "overlay_opacity": 0,
+        "image_height": "full_screen",
+        "desktop_height": 600,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-left",
+        "content_width": "full_width",
+        "content_max_width": 50,
+        "content_padding_block": 120,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "left",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "shopable_video_Yq73J7": {
+      "type": "shopable-video",
+      "blocks": {
+        "video_ynrTVT": {
+          "type": "video",
+          "settings": {
+            "product": "peptide-night-face-moisturizer",
+            "poster_image": "shopify://shop_images/shopbale-video1.jpg",
+            "local_video": ""
+          }
+        },
+        "video_pkVB9F": {
+          "type": "video",
+          "settings": {
+            "product": "matte-gloss-matte-lipstick",
+            "poster_image": "shopify://shop_images/shopbale-video2.jpg",
+            "local_video": ""
+          }
+        },
+        "video_6kwxbU": {
+          "type": "video",
+          "settings": {
+            "product": "makeup-kit-3-pieces-makeup-sets",
+            "poster_image": "shopify://shop_images/shopbale-video3.jpg",
+            "local_video": ""
+          }
+        },
+        "video_gaHXPF": {
+          "type": "video",
+          "settings": {
+            "product": "volumizing-mascara-orange",
+            "poster_image": "shopify://shop_images/shopbale-video4.jpg",
+            "local_video": ""
+          }
+        },
+        "video_d9xDqn": {
+          "type": "video",
+          "settings": {
+            "product": "seamless-cheek-color-10ml",
+            "poster_image": "shopify://shop_images/shopbale-video5.jpg",
+            "local_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_ynrTVT",
+        "video_pkVB9F",
+        "video_6kwxbU",
+        "video_gaHXPF",
+        "video_d9xDqn"
+      ],
+      "custom_css": [
+        ".sec__shopable-video .swiper-actions {margin-bottom: 0;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-4524de6e-9628-4f31-bb5c-05ea7e33c1c1",
+        "heading": "Community Stories",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "video_autoplay": true,
+        "items_per_row": 5,
+        "column_gap": 15,
+        "show_arrow": true,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_CcTgCP": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "skincare",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_FKPUdm": {
+      "type": "multi-content",
+      "blocks": {
+        "group_text_fdb4x7": {
+          "type": "_group-text",
+          "name": "t:blocks.names.text",
+          "settings": {
+            "color_scheme": "scheme-65b33c7e-6e70-4d82-a6fc-1b8e762e0c30",
+            "content_width": "50%",
+            "content_alignment": "center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "subheading_fTBfJn": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 30%—50%",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 18
+              },
+              "blocks": {}
+            },
+            "heading_CYXEyg": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Hot Deal! Body Care",
+                "font_size": 40,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 14
+              },
+              "blocks": {}
+            },
+            "text_xPFGhe": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>All of our products are handmade contain vitamins A, B3, B5, D, and E.<br/>Hurry up! Starting at $175. Do not miss...</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 32
+              },
+              "blocks": {}
+            },
+            "button_TqHtdF": {
+              "type": "button",
+              "settings": {
+                "first_button_label": "Shop Sale",
+                "first_button_link": "shopify://collections/body-care",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_fTBfJn",
+            "heading_CYXEyg",
+            "text_xPFGhe",
+            "button_TqHtdF"
+          ]
+        },
+        "group_media_content_ibCeFa": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/cos_3.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_text_fdb4x7",
+        "group_media_content_ibCeFa"
+      ],
+      "custom_css": [
+        ".sec__content-inner {text-align: center; justify-content: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_GPebcC": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Today's Popular Picks",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "body-care",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_LtwErP": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_Wk96gL": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-c4fa9b2e-e94e-477a-a1f0-ab1da4f2a676",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/cos_4.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_fPkVND": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Skincare",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 2
+              },
+              "blocks": {}
+            },
+            "text_GUjUCU": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Protect—hydrate and nourish your skin.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_fPkVND",
+            "text_GUjUCU"
+          ]
+        },
+        "group_media_content_YFbnjg": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-c4fa9b2e-e94e-477a-a1f0-ab1da4f2a676",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/cos_5.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_L3F8FN": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Body",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 2
+              },
+              "blocks": {}
+            },
+            "text_BUeMzr": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Protect—hydrate and nourish your skin.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_L3F8FN",
+            "text_BUeMzr"
+          ]
+        },
+        "group_media_content_7k6AU9": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-c4fa9b2e-e94e-477a-a1f0-ab1da4f2a676",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/cos_6.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_tQeB6K": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Hair Care",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 2
+              },
+              "blocks": {}
+            },
+            "text_BCa4ep": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Protect—hydrate and nourish your skin.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_tQeB6K",
+            "text_BCa4ep"
+          ]
+        },
+        "group_media_content_6MXz9V": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-c4fa9b2e-e94e-477a-a1f0-ab1da4f2a676",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/cos_7.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_EPmnKB": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Make—Up",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 2
+              },
+              "blocks": {}
+            },
+            "text_gXXeqg": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Protect—hydrate and nourish your skin.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_EPmnKB",
+            "text_gXXeqg"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_Wk96gL",
+        "group_media_content_YFbnjg",
+        "group_media_content_7k6AU9",
+        "group_media_content_6MXz9V"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Shop by Category",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "rich_text_cJRrtX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_JU6hXj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Skincare—Centric Beauty!",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 24
+          },
+          "blocks": {}
+        },
+        "description_Jwi43R": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Discover a collection of timeless wardrobe essentials, seamlessly transitioning from work to weekend. Inspired by travel, our America-designed pieces prioritize sustainability with natural fibers and mindful practices. Explore a range of <span style=\"text-decoration:underline\"><strong>tops</strong></span>, <span style=\"text-decoration:underline\"><strong>bottoms</strong></span>, <span style=\"text-decoration:underline\"><strong>sweaters</strong></span>, and accessories in versatile styles, featuring high-quality materials like cotton, linen, tencel, and wool. </p><p>Each piece is crafted with meticulous attention to detail, ensuring a perfect blend of comfort and elegance. Our designs emphasize clean lines and sophisticated silhouettes, making them suitable for any occasion. Whether you’re dressing up for a night out or keeping it casual, our collection offers endless styling possibilities. Embrace the essence of effortless chic with our thoughtfully designed wardrobe staples, and experience the harmony of style, quality, and sustainability. Join us in redefining modern fashion with a conscience.</p>",
+            "font_size": 14,
+            "font_weight": "body_weight",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_JU6hXj",
+        "description_Jwi43R"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "content_alignment": "center",
+        "content_max_width": 77,
+        "enable_expand_content": true,
+        "expand_content_button": "See all Information",
+        "content_max_height": 150,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_knmNw4": {
+      "type": "divider",
+      "settings": {
+        "section_width": "full_width",
+        "border_height": 1,
+        "border_color": "#111111",
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_qkyKT3": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_wcFGkM": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Great-Free returns product within 10 days"
+          }
+        },
+        "scrolling_text_mtpz3E": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and get 10% off your first purchase"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_wcFGkM",
+        "scrolling_text_mtpz3E"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-57a9a79b-834e-4780-8ba2-216d33eaabc2",
+        "direction": "left",
+        "icon_between_item": "star",
+        "speed": 20,
+        "space_between_text": 50,
+        "font_size": 14,
+        "font_weight": "heading_weight",
+        "uppercase": true,
+        "use_heading_font": false,
+        "padding_top": 19,
+        "padding_bottom": 17,
+        "reset_spacing": true
+      }
+    },
+    "divider_TmUtVp": {
+      "type": "divider",
+      "settings": {
+        "section_width": "full_width",
+        "border_height": 1,
+        "border_color": "#111111",
+        "reset_spacing": true
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_L78gcy",
+    "shopable_video_Yq73J7",
+    "featured_collection_CcTgCP",
+    "multi_content_FKPUdm",
+    "featured_collection_GPebcC",
+    "multi_content_LtwErP",
+    "rich_text_cJRrtX",
+    "divider_knmNw4",
+    "scrolling_text_qkyKT3",
+    "divider_TmUtVp"
+  ]
+}

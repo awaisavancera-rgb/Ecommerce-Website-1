@@ -1,0 +1,1479 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_with_banner_KEfjPq": {
+      "type": "slideshow-with-banner",
+      "blocks": {
+        "slide_parent_ie3hb9": {
+          "type": "_slide-parent",
+          "name": "t:sections.slideshow.name",
+          "settings": {
+            "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+            "slide_effect": "fade",
+            "show_arrow": true,
+            "carousel_pagination": "show_dots",
+            "pagination_position": "center",
+            "autoplay": false,
+            "autorotate_speed": 5
+          },
+          "blocks": {
+            "slide_item_4UpFea": {
+              "type": "_slide-item",
+              "settings": {
+                "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+                "content_width": "50%",
+                "media_type": "image",
+                "image": "shopify://shop_images/digital-slide1.jpg",
+                "image_link": "",
+                "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+                "autoplay": true,
+                "video_ratio": "16/9",
+                "overlay_opacity": 0,
+                "content_alignment": "start",
+                "content_position": "middle-left",
+                "content_padding_block": 40,
+                "content_padding_inline": 30
+              },
+              "blocks": {
+                "subheading_slide_63wYRa": {
+                  "type": "_subheading-slide",
+                  "settings": {
+                    "subheading": "BUY 1 GET 1—WATCH!",
+                    "font_size": 12,
+                    "font_weight": "heading_weight",
+                    "uppercase": true,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "heading_slide_q4A7Kc": {
+                  "type": "_heading-slide",
+                  "settings": {
+                    "heading": "Save!<br>\n30-50%",
+                    "font_size": 80,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "text_slide_VqYcGh": {
+                  "type": "_text-slide",
+                  "name": "t:blocks.general.text.name",
+                  "settings": {
+                    "text": "<p>Starting at $175. Hurry up! Do not miss...</p>",
+                    "font_size": 16,
+                    "font_weight": "body_weight",
+                    "spacing_bottom": 40
+                  },
+                  "blocks": {}
+                },
+                "button_slide_67w8Ad": {
+                  "type": "_button-slide",
+                  "settings": {
+                    "first_button_label": "Shop Save",
+                    "first_button_link": "shopify://collections/daily-deals",
+                    "first_button_type": "primary",
+                    "second_button_label": "",
+                    "second_button_link": "",
+                    "second_button_type": "primary",
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "subheading_slide_63wYRa",
+                "heading_slide_q4A7Kc",
+                "text_slide_VqYcGh",
+                "button_slide_67w8Ad"
+              ]
+            },
+            "slide_item_3XQ9m6": {
+              "type": "_slide-item",
+              "settings": {
+                "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+                "content_width": "50%",
+                "media_type": "image",
+                "image": "shopify://shop_images/digital-slide1.jpg",
+                "image_link": "",
+                "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+                "autoplay": true,
+                "video_ratio": "16/9",
+                "overlay_opacity": 0,
+                "content_alignment": "start",
+                "content_position": "middle-left",
+                "content_padding_block": 40,
+                "content_padding_inline": 30
+              },
+              "blocks": {
+                "subheading_slide_ERt6RU": {
+                  "type": "_subheading-slide",
+                  "settings": {
+                    "subheading": "BUY 1 GET 1—DOG FOOD!",
+                    "font_size": 12,
+                    "font_weight": "heading_weight",
+                    "uppercase": true,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "heading_slide_eVFgXW": {
+                  "type": "_heading-slide",
+                  "settings": {
+                    "heading": "Up to<br>\n50% Off!",
+                    "font_size": 80,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "text_slide_xLRwhr": {
+                  "type": "_text-slide",
+                  "name": "t:blocks.general.text.name",
+                  "settings": {
+                    "text": "<p>Starting at $175. Hurry up! Do not miss...</p>",
+                    "font_size": 16,
+                    "font_weight": "body_weight",
+                    "spacing_bottom": 40
+                  },
+                  "blocks": {}
+                },
+                "button_slide_kiN6LF": {
+                  "type": "_button-slide",
+                  "settings": {
+                    "first_button_label": "Shop Save",
+                    "first_button_link": "shopify://collections/daily-deals",
+                    "first_button_type": "primary",
+                    "second_button_label": "",
+                    "second_button_link": "",
+                    "second_button_type": "primary",
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "subheading_slide_ERt6RU",
+                "heading_slide_eVFgXW",
+                "text_slide_xLRwhr",
+                "button_slide_kiN6LF"
+              ]
+            },
+            "slide_item_LDHzcH": {
+              "type": "_slide-item",
+              "settings": {
+                "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+                "content_width": "50%",
+                "media_type": "image",
+                "image": "shopify://shop_images/digital-slide1.jpg",
+                "image_link": "",
+                "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+                "autoplay": true,
+                "video_ratio": "16/9",
+                "overlay_opacity": 0,
+                "content_alignment": "start",
+                "content_position": "middle-left",
+                "content_padding_block": 40,
+                "content_padding_inline": 30
+              },
+              "blocks": {
+                "subheading_slide_Nr6ira": {
+                  "type": "_subheading-slide",
+                  "settings": {
+                    "subheading": "BUY 1 GET 1—CAMERA!",
+                    "font_size": 12,
+                    "font_weight": "heading_weight",
+                    "uppercase": true,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "heading_slide_WYgwaq": {
+                  "type": "_heading-slide",
+                  "settings": {
+                    "heading": "Flash<br>\nSale Alert!",
+                    "font_size": 80,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "text_slide_ndVBkd": {
+                  "type": "_text-slide",
+                  "name": "t:blocks.general.text.name",
+                  "settings": {
+                    "text": "<p>Starting at $175. Hurry up! Do not miss...</p>",
+                    "font_size": 16,
+                    "font_weight": "body_weight",
+                    "spacing_bottom": 40
+                  },
+                  "blocks": {}
+                },
+                "button_slide_NKRYdQ": {
+                  "type": "_button-slide",
+                  "settings": {
+                    "first_button_label": "Shop Save",
+                    "first_button_link": "shopify://collections/daily-deals",
+                    "first_button_type": "primary",
+                    "second_button_label": "",
+                    "second_button_link": "",
+                    "second_button_type": "primary",
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "subheading_slide_Nr6ira",
+                "heading_slide_WYgwaq",
+                "text_slide_ndVBkd",
+                "button_slide_NKRYdQ"
+              ]
+            }
+          },
+          "block_order": [
+            "slide_item_4UpFea",
+            "slide_item_3XQ9m6",
+            "slide_item_LDHzcH"
+          ]
+        },
+        "banner_parent_Rx78VF": {
+          "type": "_banner-parent",
+          "settings": {},
+          "blocks": {
+            "banner_item_KfWBBW": {
+              "type": "_banner-item",
+              "settings": {
+                "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+                "content_width": "50%",
+                "media_type": "image",
+                "image": "shopify://shop_images/digital-banner1-min.png",
+                "image_link": "shopify://collections/daily-deals",
+                "autoplay": true,
+                "video_ratio": "16/9",
+                "overlay_opacity": 0,
+                "content_alignment": "center",
+                "content_position": "top-center",
+                "content_padding_block": 40,
+                "content_padding_inline": 20
+              },
+              "blocks": {
+                "subheading_aYGPAV": {
+                  "type": "subheading",
+                  "settings": {
+                    "subheading": "SAVE 30—50% ELECTRONICS",
+                    "font_size": 12,
+                    "font_weight": "subheading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "heading_4TPBgR": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "Air Fryer<br>\nSave Up To $159",
+                    "font_size": 28,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 25
+                  },
+                  "blocks": {}
+                },
+                "button_VJV4Wc": {
+                  "type": "button",
+                  "settings": {
+                    "show_full_width": false,
+                    "first_button_label": "Shop Now",
+                    "first_button_link": "shopify://collections/daily-deals",
+                    "first_button_type": "primary",
+                    "second_button_label": "",
+                    "second_button_link": "",
+                    "second_button_type": "primary",
+                    "spacing_bottom": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "subheading_aYGPAV",
+                "heading_4TPBgR",
+                "button_VJV4Wc"
+              ]
+            },
+            "banner_item_PxPnNT": {
+              "type": "_banner-item",
+              "settings": {
+                "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+                "content_width": "50%",
+                "media_type": "image",
+                "image": "shopify://shop_images/digital-banner2-min.png",
+                "image_link": "shopify://collections/camera-photo",
+                "autoplay": true,
+                "video_ratio": "16/9",
+                "overlay_opacity": 0,
+                "content_alignment": "start",
+                "content_position": "middle-left",
+                "content_padding_block": 20,
+                "content_padding_inline": 30
+              },
+              "blocks": {
+                "subheading_BeAbYy": {
+                  "type": "subheading",
+                  "settings": {
+                    "subheading": "APPLE BRAND",
+                    "font_size": 12,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "heading_4aa8P3": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "Buy 1 Get 1<br>\nIpod 5",
+                    "font_size": 24,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 30
+                  },
+                  "blocks": {}
+                },
+                "text_UAphEY": {
+                  "type": "description",
+                  "name": "t:blocks.general.text.name",
+                  "settings": {
+                    "text": "<p>Starting at <strong>$135</strong></p>",
+                    "font_size": 16,
+                    "font_weight": "body_weight",
+                    "spacing_bottom": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "subheading_BeAbYy",
+                "heading_4aa8P3",
+                "text_UAphEY"
+              ]
+            },
+            "banner_item_8e9cH9": {
+              "type": "_banner-item",
+              "name": "t:names.banner_item",
+              "settings": {
+                "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+                "content_width": "50%",
+                "media_type": "image",
+                "image": "shopify://shop_images/digital-banner3-min.png",
+                "image_link": "shopify://collections/macbook-pcs",
+                "autoplay": true,
+                "video_ratio": "16/9",
+                "overlay_opacity": 0,
+                "content_alignment": "start",
+                "content_position": "middle-left",
+                "content_padding_block": 30,
+                "content_padding_inline": 30
+              },
+              "blocks": {
+                "subheading_FcpaHg": {
+                  "type": "subheading",
+                  "settings": {
+                    "subheading": "SAMSUNG BRAND",
+                    "font_size": 12,
+                    "font_weight": "subheading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 10
+                  },
+                  "blocks": {}
+                },
+                "heading_wiDKFW": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "Sale 30%<br>\nHeadphones",
+                    "font_size": 24,
+                    "font_weight": "heading_weight",
+                    "uppercase": false,
+                    "spacing_bottom": 30
+                  },
+                  "blocks": {}
+                },
+                "text_bUkj4e": {
+                  "type": "description",
+                  "name": "t:blocks.general.text.name",
+                  "settings": {
+                    "text": "<p>Starting at <strong>$95</strong></p>",
+                    "font_size": 16,
+                    "font_weight": "body_weight",
+                    "spacing_bottom": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "subheading_FcpaHg",
+                "heading_wiDKFW",
+                "text_bUkj4e"
+              ]
+            }
+          },
+          "block_order": [
+            "banner_item_KfWBBW",
+            "banner_item_PxPnNT",
+            "banner_item_8e9cH9"
+          ]
+        }
+      },
+      "block_order": [
+        "slide_parent_ie3hb9",
+        "banner_parent_Rx78VF"
+      ],
+      "custom_css": [
+        ".slide__wrapper .sec__content-heading {line-height: 1;}",
+        ".slide__wrapper .sec__content-heading {color: var(--color-primary);}",
+        ".sec__content-des strong {color: var(--color-primary);}",
+        "@media (max-width: 1024.5px) {.grid-3 .section__block-inner:nth-child(1) .sec__content-inner {padding-top: 40px; }}",
+        "@media (max-width: 576px) {.slide__wrapper .sec__content-heading {--font-size: 60 !important; }}"
+      ],
+      "name": "t:sections.slideshow-with-banner.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "background": "#f1f3f7",
+        "column_gap": 20,
+        "slide_width": 50,
+        "padding_top": 30,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "collection_list_VmEYkJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_r7aTxN": {
+          "type": "collection",
+          "settings": {
+            "collection": "daily-deals",
+            "collection_image": "shopify://shop_images/digital-cate-1.png",
+            "collection_title": ""
+          }
+        },
+        "collection_FUAzK4": {
+          "type": "collection",
+          "settings": {
+            "collection": "macbook-pcs",
+            "collection_image": "shopify://shop_images/digital-cate-2.png",
+            "collection_title": ""
+          }
+        },
+        "collection_3cyDDE": {
+          "type": "collection",
+          "settings": {
+            "collection": "phone-mobile",
+            "collection_image": "shopify://shop_images/digital-cate-3.png",
+            "collection_title": ""
+          }
+        },
+        "collection_TVQR9f": {
+          "type": "collection",
+          "settings": {
+            "collection": "tablets-ipad-pro",
+            "collection_image": "shopify://shop_images/digital-cate-4.png",
+            "collection_title": ""
+          }
+        },
+        "collection_kUA3MH": {
+          "type": "collection",
+          "settings": {
+            "collection": "camera-photo",
+            "collection_image": "shopify://shop_images/digital-cate-5.png",
+            "collection_title": ""
+          }
+        },
+        "collection_ctTBpd": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-electronics",
+            "collection_image": "shopify://shop_images/digital-cate-6.png",
+            "collection_title": ""
+          }
+        },
+        "collection_fyfMEN": {
+          "type": "collection",
+          "settings": {
+            "collection": "clearance-sale",
+            "collection_image": "shopify://shop_images/digital-cate-7.png",
+            "collection_title": ""
+          }
+        },
+        "collection_qdMHYe": {
+          "type": "collection",
+          "settings": {
+            "collection": "sale-50-off",
+            "collection_image": "shopify://shop_images/digital-cate-8.png",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_r7aTxN",
+        "collection_FUAzK4",
+        "collection_3cyDDE",
+        "collection_TVQR9f",
+        "collection_kUA3MH",
+        "collection_ctTBpd",
+        "collection_fyfMEN",
+        "collection_qdMHYe"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-2b5c6c91-201d-4fb1-aba3-e6d562656976",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "items_per_row": 8,
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 3,
+        "design": "default",
+        "collection_information_position": "below_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 14,
+        "font_weight": "heading_weight",
+        "information_spacing": 15,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 120,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_pfcpCH": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".countdown--container:not(:last-child):after {display: none;}"
+      ],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Today's Best Deals",
+        "description": "",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "small",
+        "header_alignment": "left",
+        "enable_collection_deal": true,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "highlight",
+        "collections_type": "carousel",
+        "collection": "daily-deals",
+        "items_to_show": 10,
+        "items_per_row": 5,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "promotion_banner_TwEMDb": {
+      "type": "promotion-banner",
+      "blocks": {
+        "group_content_promotion_banner_tAQ96X": {
+          "type": "_group-content-promotion-banner",
+          "settings": {
+            "promotion_style": "horizontal"
+          },
+          "blocks": {
+            "heading_JVDCz7": {
+              "type": "heading",
+              "settings": {
+                "heading": "Big Promotion<br>\nGrab Your Vouchers!",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            },
+            "text_ggw4Bn": {
+              "type": "description",
+              "settings": {
+                "text": "<p>Up to 35% Off everything code.<br/>Limited time only. Excludes selected lines.</p>",
+                "font_size": 14,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_JVDCz7",
+            "text_ggw4Bn"
+          ]
+        },
+        "button_promotion_banner_GAFpfN": {
+          "type": "_button-promotion-banner",
+          "settings": {
+            "copy_button_label": "GET35PSL",
+            "copy_button_type": "dashed",
+            "button_label": "Shop Sale",
+            "button_link": "shopify://collections/daily-deals",
+            "button_type": "primary"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_content_promotion_banner_tAQ96X",
+        "button_promotion_banner_GAFpfN"
+      ],
+      "custom_css": [
+        ".btn-primary {min-width: 156px; justify-content: center;}"
+      ],
+      "name": "t:sections.promotion_banner.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+        "background_image": "shopify://shop_images/digital-probanner1.jpg",
+        "background_rounded": 100,
+        "content_alignment_mobile": "left",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "products_list_U8R8cq": {
+      "type": "products-list",
+      "blocks": {
+        "product_list_collection_QDUFXU": {
+          "type": "_product-list-collection",
+          "settings": {
+            "collection": "macbook-pcs",
+            "collection_title": ""
+          },
+          "blocks": {}
+        },
+        "product_list_media_XKQaHm": {
+          "type": "_product-list-media",
+          "name": "t:blocks.names.media_banner",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "media_type": "image",
+            "image": "shopify://shop_images/digital-banner9.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 40,
+            "content_padding_inline": 40
+          },
+          "blocks": {
+            "subheading_qqqhig": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "BEST OFFER DEAL",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_x7kAgq": {
+              "type": "heading",
+              "settings": {
+                "heading": "Ipad Pro Ultra 15.6\"",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "text_66R3wN": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Starts at: <strong>$779.99</strong></p>",
+                "font_size": 18,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_PB3YyG": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/daily-deals",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_qqqhig",
+            "heading_x7kAgq",
+            "text_66R3wN",
+            "button_PB3YyG"
+          ]
+        },
+        "product_list_collection_NVLpnn": {
+          "type": "_product-list-collection",
+          "settings": {
+            "collection": "tablets-ipad-pro",
+            "collection_title": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "product_list_collection_QDUFXU",
+        "product_list_media_XKQaHm",
+        "product_list_collection_NVLpnn"
+      ],
+      "name": "t:sections.products-list.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Popular Picks",
+        "description": "",
+        "show_view_all_button": false,
+        "view_all_button_link": "shopify://collections/camera-photo",
+        "header_size": "small",
+        "header_alignment": "left",
+        "columns_per_row": 3,
+        "items_per_row": 2,
+        "column_gap": 20,
+        "framed": true,
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "banner_packery_VG3nKM": {
+      "type": "banner-packery",
+      "blocks": {
+        "group_image_overlay_TweiND": {
+          "type": "_group-image-overlay",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "image": "shopify://shop_images/digital-banner4-min.png",
+            "image_link": "",
+            "overlay_opacity": 0,
+            "content_alignment": "start",
+            "content_position": "middle-left",
+            "content_padding_block": 20,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "subheading_wU7nng": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "APPLE BRAND",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_en3iRL": {
+              "type": "heading",
+              "settings": {
+                "heading": "Macbook M4",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_aJzHpJ": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Starts at:<strong> $1.579.99</strong></p>",
+                "font_size": 16,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_9zgf9i": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "View All",
+                "first_button_link": "shopify://collections/daily-deals",
+                "first_button_type": "link",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "link",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_wU7nng",
+            "heading_en3iRL",
+            "text_aJzHpJ",
+            "button_9zgf9i"
+          ]
+        },
+        "group_image_overlay_4c7qRe": {
+          "type": "_group-image-overlay",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "image": "shopify://shop_images/digital-banner5-min.png",
+            "image_link": "",
+            "overlay_opacity": 0,
+            "content_alignment": "center",
+            "content_position": "top-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 20
+          },
+          "blocks": {
+            "subheading_aHEpeP": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 30—50% ELECTRONICS",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_RPJiLb": {
+              "type": "heading",
+              "settings": {
+                "heading": "Limited Edition",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "button_TFHMKD": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "View All",
+                "first_button_link": "shopify://collections/daily-deals",
+                "first_button_type": "link",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "link",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_aHEpeP",
+            "heading_RPJiLb",
+            "button_TFHMKD"
+          ]
+        },
+        "group_image_overlay_yBNCLh": {
+          "type": "_group-image-overlay",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "image": "shopify://shop_images/digital-banner6.jpg",
+            "image_link": "",
+            "overlay_opacity": 0,
+            "content_alignment": "start",
+            "content_position": "middle-left",
+            "content_padding_block": 20,
+            "content_padding_inline": 20
+          },
+          "blocks": {
+            "heading_N3JgG3": {
+              "type": "heading",
+              "settings": {
+                "heading": "Speaker<br>\nSave Up To <strong>$178</strong>",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "text_QiNpkf": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Limited Time: Online Only!</p>",
+                "font_size": 16,
+                "font_weight": "body_weight",
+                "spacing_bottom": 40
+              },
+              "blocks": {}
+            },
+            "button_FNCARG": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "View All",
+                "first_button_link": "",
+                "first_button_type": "link",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "link",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_N3JgG3",
+            "text_QiNpkf",
+            "button_FNCARG"
+          ]
+        },
+        "group_image_overlay_nkcAPy": {
+          "type": "_group-image-overlay",
+          "name": "t:blocks.names.image_with_text_overlay",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "image": "shopify://shop_images/digital-banner7.jpg",
+            "image_link": "",
+            "overlay_opacity": 0,
+            "content_alignment": "center",
+            "content_position": "top-center",
+            "content_padding_block": 50,
+            "content_padding_inline": 20
+          },
+          "blocks": {
+            "subheading_XzNTa4": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 40—50% ELECTRONICS",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_eRKQV6": {
+              "type": "heading",
+              "settings": {
+                "heading": "<strong>Limited Edition</strong>",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "text_Fyazbm": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Choose the right laptop screen for the best experience.</p>",
+                "font_size": 16,
+                "font_weight": "body_weight",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "button_YcUWrY": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Now",
+                "first_button_link": "shopify://collections/camera-photo",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_XzNTa4",
+            "heading_eRKQV6",
+            "text_Fyazbm",
+            "button_YcUWrY"
+          ]
+        }
+      },
+      "block_order": [
+        "group_image_overlay_TweiND",
+        "group_image_overlay_4c7qRe",
+        "group_image_overlay_yBNCLh",
+        "group_image_overlay_nkcAPy"
+      ],
+      "custom_css": [
+        "strong {color: var(--color-primary);}",
+        "@media (max-width: 1024.5px) {.banner-packery .section__block-inner:nth-child(4) .sec__content-inner {padding-top: 50px; } .banner-packery .section__block-inner:nth-child(2) .sec__content-inner {padding-top: 40px; }}"
+      ],
+      "name": "t:sections.banner-packery.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-2b5c6c91-201d-4fb1-aba3-e6d562656976",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "view_all_url": "",
+        "header_size": "medium",
+        "header_alignment": "left",
+        "column_gap": 20,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_Gemyez": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "",
+        "show_view_all_button": true,
+        "space_between_header": true,
+        "header_size": "small",
+        "header_alignment": "left",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "home-electronics",
+        "items_to_show": 10,
+        "items_per_row": 5,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "brand_logo_CLhf4Y": {
+      "type": "brand-logo",
+      "blocks": {
+        "brand_items_qULHTU": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/digital-brand2.jpg",
+            "link": "shopify://collections/daily-deals"
+          }
+        },
+        "brand_items_qy934M": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/digital-brand3.jpg",
+            "link": "shopify://collections/camera-photo"
+          }
+        },
+        "brand_items_VXTNpe": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/digital-brand4.jpg",
+            "link": "shopify://collections/daily-deals"
+          }
+        },
+        "brand_items_igWf3K": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/digital-brand5.jpg",
+            "link": "shopify://collections/clearance-sale"
+          }
+        },
+        "brand_items_zjQb7m": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/digital-brand6.jpg",
+            "link": "shopify://collections/home-electronics"
+          }
+        },
+        "brand_items_xM7B8j": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/digital-brand4.jpg",
+            "link": "shopify://collections/tablets-ipad-pro"
+          }
+        }
+      },
+      "block_order": [
+        "brand_items_qULHTU",
+        "brand_items_qy934M",
+        "brand_items_VXTNpe",
+        "brand_items_igWf3K",
+        "brand_items_zjQb7m",
+        "brand_items_xM7B8j"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Featured Brands",
+        "description": "",
+        "show_view_all_button": true,
+        "view_all_button_link": "",
+        "header_size": "small",
+        "header_alignment": "left",
+        "image_ratio": "custom",
+        "custom_ratio": "266:110",
+        "img_width": 270,
+        "logo_opacity": 100,
+        "open_link_newtab": true,
+        "framed": true,
+        "items_per_row": 5,
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "product_with_banner_LtQYDR": {
+      "type": "product-with-banner",
+      "blocks": {
+        "product_banner_pBryNz": {
+          "type": "product_banner",
+          "settings": {
+            "image": "shopify://shop_images/digital-banner8-min.jpg",
+            "content_background_color": "#f1f3f7",
+            "subheading": "SAVE 30—50% ELECTRONICS",
+            "subheading_font_size": 12,
+            "subheading_font_weight": "heading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading": "Small Size Big Sound",
+            "heading_font_size": 36,
+            "heading_font_weight": "heading_weight",
+            "heading_spacing_bottom": 24,
+            "description": "<p>A mini speaker with powerful and dynamic sound. Compact and portable, <br/>perfect for any space and easy to carry anywhere.</p>",
+            "description_font_size": 14,
+            "description_spacing_bottom": 25,
+            "product": "portable-wireless-speakers-music-speakers-new-2025",
+            "product_spacing_bottom": 25,
+            "button_label": "",
+            "button_link": "",
+            "button_type": "primary"
+          }
+        },
+        "product_banner_AYpkmm": {
+          "type": "product_banner",
+          "settings": {
+            "image": "shopify://shop_images/digital-banner11.jpg",
+            "content_background_color": "#f1f3f7",
+            "subheading": "SAVE 30—50% ELECTRONICS",
+            "subheading_font_size": 12,
+            "subheading_font_weight": "heading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading": "Small Size Big Sound",
+            "heading_font_size": 36,
+            "heading_font_weight": "heading_weight",
+            "heading_spacing_bottom": 24,
+            "description": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "description_font_size": 14,
+            "description_spacing_bottom": 25,
+            "product": "hot-sales-for-original-macbooks-pro-16-m2-gray-color",
+            "product_spacing_bottom": 25,
+            "button_label": "",
+            "button_link": "",
+            "button_type": "primary"
+          }
+        },
+        "product_banner_RcAWqT": {
+          "type": "product_banner",
+          "settings": {
+            "image": "shopify://shop_images/digital-banner10.jpg",
+            "content_background_color": "#f1f3f7",
+            "subheading": "SAVE 30—50% ELECTRONICS",
+            "subheading_font_size": 12,
+            "subheading_font_weight": "heading_weight",
+            "subheading_spacing_bottom": 10,
+            "heading": "Small Size Big Sound",
+            "heading_font_size": 36,
+            "heading_font_weight": "heading_weight",
+            "heading_spacing_bottom": 24,
+            "description": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "description_font_size": 14,
+            "description_spacing_bottom": 25,
+            "product": "hot-sales-for-original-macbooks-pro-16-m3-gray",
+            "product_spacing_bottom": 25,
+            "button_label": "",
+            "button_link": "",
+            "button_type": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "product_banner_pBryNz",
+        "product_banner_AYpkmm",
+        "product_banner_RcAWqT"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "heading": "",
+        "subheading": "",
+        "description": "",
+        "header_size": "small",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "content_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "image_position": "left",
+        "show_arrow": false,
+        "carousel_pagination": true,
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_TRwJBD": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_ACjiqA": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with <br/>customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_RLNr9a": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the <br/>items are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_tj4DJd": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will <br/>solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_ACjiqA",
+        "icon_box_RLNr9a",
+        "icon_box_tj4DJd"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 10,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_YbT4tf": {
+      "type": "icon-box",
+      "blocks": {
+        "subheading_qANn9R": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "HELP CENTER",
+            "font_size": 12,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 5
+          }
+        },
+        "heading_kykKcn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Online Suport 24/7",
+            "font_size": 28,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 30
+          }
+        },
+        "description_ftGHkA": {
+          "type": "description",
+          "settings": {
+            "description": "<p>Trusted by 5.9 Million American**. We always try to bring the best experience to customers when shopping at Glozin.</p>",
+            "font_size": 13,
+            "font_weight": "subheading_weight",
+            "spacing_top": 33
+          }
+        },
+        "icon_box_Dehie3": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "phone",
+            "custom_svg": "",
+            "heading": "Call Us",
+            "description": "<p>Call now +222-1800-2628</p>"
+          }
+        },
+        "icon_box_UVK4Qb": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "chat",
+            "custom_svg": "",
+            "heading": "Chat with Us",
+            "description": "<p>Chat now with an expert</p>"
+          }
+        },
+        "icon_box_7dAUrm": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "email",
+            "custom_svg": "",
+            "heading": "Email Us",
+            "description": "<p>Nextskycompany@gmail.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_qANn9R",
+        "heading_kykKcn",
+        "description_ftGHkA",
+        "icon_box_Dehie3",
+        "icon_box_UVK4Qb",
+        "icon_box_7dAUrm"
+      ],
+      "custom_css": [
+        ".sec__icon-box-inner .border.radius-5 {border-radius: 100px;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-2b5c6c91-201d-4fb1-aba3-e6d562656976",
+        "type": "frame",
+        "column_gap": 20,
+        "icon_position": "left",
+        "icon_size": 32,
+        "spacing": 15,
+        "show_border": false,
+        "enable_background": true,
+        "background": "linear-gradient(310deg, rgba(255, 255, 255, 1) 85%, rgba(255, 255, 255, 1) 100%)",
+        "content_alignment": "left",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 0,
+        "des_font_size": 14,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "reset_spacing": true
+      }
+    }
+  },
+  "order": [
+    "slideshow_with_banner_KEfjPq",
+    "collection_list_VmEYkJ",
+    "featured_collection_pfcpCH",
+    "promotion_banner_TwEMDb",
+    "products_list_U8R8cq",
+    "banner_packery_VG3nKM",
+    "featured_collection_Gemyez",
+    "brand_logo_CLhf4Y",
+    "product_with_banner_LtQYDR",
+    "icon_box_TRwJBD",
+    "icon_box_YbT4tf"
+  ]
+}

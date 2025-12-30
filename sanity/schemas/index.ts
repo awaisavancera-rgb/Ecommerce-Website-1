@@ -39,6 +39,7 @@ import {
     pageHeadingSection,
     blogPostsSection,
     instagramSection,
+    relatedProductsSection,
 } from './sections/index';
 
 export const schemaTypes = [
@@ -84,4 +85,5 @@ export const schemaTypes = [
     pageHeadingSection,
     blogPostsSection,
     instagramSection,
+    relatedProductsSection,
 ];

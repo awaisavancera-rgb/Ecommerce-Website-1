@@ -1,0 +1,701 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_EEkzgk": {
+      "type": "slideshow",
+      "blocks": {
+        "slider_item_GVMP6z": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/bg_swim3.jpg",
+            "image_mobile": "shopify://shop_images/bg_swim3_mb.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "NEW CLLLECTION",
+            "heading": "Serene Space",
+            "description": "<p>Suitable for all ages, styles, and body-consciousness.</p>",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/bikinis",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "show_content_background": true,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_mnWYwx": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/bg_swim2.jpg",
+            "image_mobile": "shopify://shop_images/bg_swim2_mb.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "WEEK'S HIGHLIGHTS",
+            "heading": "One-Pieces",
+            "description": "<p>Suitable for all ages, styles, and body-consciousness.</p>",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/bikinis",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "show_content_background": true,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_pgUE7w": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/bg_swim1.jpg",
+            "image_mobile": "shopify://shop_images/bg_swim1_mb.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "FLASH SALE!",
+            "heading": "The Living Vibe",
+            "description": "<p>Suitable for all ages, styles, and body-consciousness.</p>",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/bikinis",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "show_content_background": true,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_GVMP6z",
+        "slider_item_mnWYwx",
+        "slider_item_pgUE7w"
+      ],
+      "custom_css": [
+        ".swiper-pagination-bullet:after,.swiper-pagination-bullet::before {--color-heading: #fff;}",
+        "@media (min-width: 1025px) {.p-1025-50 {padding: 4rem; }}"
+      ],
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "slide_height": "custom",
+        "desktop_height": 770,
+        "mobile_height": 500,
+        "color_scheme": "default",
+        "slide_effect": "fade",
+        "reveal_slideshow": false,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "pagination_position": "center",
+        "autoplay": true,
+        "autorotate_speed": 6,
+        "subheading_font_size": 12,
+        "subheading_font_weight": "heading_weight",
+        "subheading_spacing_bottom": 10,
+        "heading_font_size": 50,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 16,
+        "des_font_weight": "body_weight",
+        "des_spacing_bottom": 20,
+        "content_below_image": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "rich_text_ppiMtY": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_D7ccEV": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hello! <br>We're Glozin Store",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 20
+          },
+          "blocks": {}
+        },
+        "text_iK4UXr": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Foreseeing the trends and the desires of the man of the future, we initiated our journey a few years back with the sole ambition of setting new standards in quality and reliability — by forging products that feel personal.</p>",
+            "font_size": 16,
+            "font_weight": "body_weight",
+            "spacing_bottom": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_D7ccEV",
+        "text_iK4UXr"
+      ],
+      "name": "t:sections.rich_text.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "content_alignment": "center",
+        "content_max_width": 50,
+        "enable_expand_content": false,
+        "expand_content_button": "See all Information",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_VmEYkJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_6NhcnR": {
+          "type": "collection",
+          "settings": {
+            "collection": "bikinis",
+            "collection_image": "shopify://shop_images/bn_swim1.jpg",
+            "collection_title": ""
+          }
+        },
+        "collection_FUAzK4": {
+          "type": "collection",
+          "settings": {
+            "collection": "bottoms",
+            "collection_image": "shopify://shop_images/bn_swim2.jpg",
+            "collection_title": ""
+          }
+        },
+        "collection_r7aTxN": {
+          "type": "collection",
+          "settings": {
+            "collection": "one-pieces",
+            "collection_image": "shopify://shop_images/bn_swim3.jpg",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_6NhcnR",
+        "collection_FUAzK4",
+        "collection_r7aTxN"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "left",
+        "display_mode": "carousel",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "items_per_row": 3,
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "design": "morden",
+        "collection_information_position": "overlay_image",
+        "text_alignment": "left",
+        "show_product_count": true,
+        "show_icon": true,
+        "show_description": false,
+        "font_size": 22,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": false,
+        "image_custom_width": true,
+        "image_width": 65,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_KFbjGV": {
+      "type": "featured-collection",
+      "custom_css": [],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Today's Popular Picks",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "bikinis",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": true,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_QjkNwx": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_KBgLAD": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/bn_swim4.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_9KEXYf": {
+              "type": "heading",
+              "settings": {
+                "heading": "Hello Summer",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_jPxUXK": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Suitable for all ages, styles, and body-consciousness.</p>",
+                "font_size": 16,
+                "font_weight": "body_weight",
+                "spacing_bottom": 25
+              },
+              "blocks": {}
+            },
+            "button_n3jEzV": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/bikinis",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_9KEXYf",
+            "text_jPxUXK",
+            "button_n3jEzV"
+          ]
+        },
+        "group_media_content_VjwX8V": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/bn_swim5.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_MHfHbx": {
+              "type": "heading",
+              "settings": {
+                "heading": "Here's To You",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_wBLCAB": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Suitable for all ages, styles, and body-consciousness.</p>",
+                "font_size": 16,
+                "font_weight": "body_weight",
+                "spacing_bottom": 25
+              },
+              "blocks": {}
+            },
+            "button_f9tLFz": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/bikinis",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_MHfHbx",
+            "text_wBLCAB",
+            "button_f9tLFz"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_KBgLAD",
+        "group_media_content_VjwX8V"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_HgUH3c": {
+      "type": "featured-collection",
+      "custom_css": [],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "Unmatched design and performance, customer-loved.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "one-pieces",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": true,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_4W3aHi": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_BPrTgW": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "100%",
+            "media_type": "video",
+            "image": "shopify://shop_images/Living-bg-video.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_local": "",
+            "autoplay": true,
+            "video_ratio": "21/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_q8yhnw": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Latest Collection",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_PtJLxk": {
+              "type": "heading",
+              "settings": {
+                "heading": "Everyday<br> For Your Healthy",
+                "font_size": 60,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 40
+              },
+              "blocks": {}
+            },
+            "button_CVMeQ9": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Collection",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_q8yhnw",
+            "heading_PtJLxk",
+            "button_CVMeQ9"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_BPrTgW"
+      ],
+      "custom_css": [
+        ".sec__content-inner {text-align: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 30,
+        "equal_height_adjustment": false,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "blog_posts_BjQJLp": {
+      "type": "blog-posts",
+      "name": "t:sections.blog-post.presets.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "The Blog",
+        "description": "<p>Provide you useful knowledge about fashion trend</p>",
+        "show_view_all": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "blog": "swimwear",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "show_category": true,
+        "show_author": true,
+        "show_date": true,
+        "show_comment_count": true,
+        "show_excerpt": true,
+        "content_alignment": "center",
+        "design": "morden",
+        "items_to_show": 4,
+        "items_per_row": 3,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_aferB4": {
+      "type": "divider",
+      "name": "t:sections.divider.name",
+      "settings": {
+        "section_width": "full_width",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "icon_box_Ld6BnA": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_zqXTri": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_VPVpQM": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the itemsare in undamaged condition.</p>"
+          }
+        },
+        "icon_box_grghYe": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we willsolve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_zqXTri",
+        "icon_box_VPVpQM",
+        "icon_box_grghYe"
+      ],
+      "name": "t:sections.icon_box.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 16,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_EEkzgk",
+    "rich_text_ppiMtY",
+    "collection_list_VmEYkJ",
+    "featured_collection_KFbjGV",
+    "multi_content_QjkNwx",
+    "featured_collection_HgUH3c",
+    "multi_content_4W3aHi",
+    "blog_posts_BjQJLp",
+    "divider_aferB4",
+    "icon_box_Ld6BnA"
+  ]
+}

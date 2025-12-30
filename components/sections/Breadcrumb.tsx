@@ -4,13 +4,22 @@ import React from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
+import ProductBreadcrumb from '@/components/ProductBreadcrumb';
+
 interface BreadcrumbProps {
     sectionWidth?: string;
     colorScheme?: string;
     nextPrev?: boolean;
+    product?: any;
+    nextProduct?: any;
+    prevProduct?: any;
 }
 
-export default function Breadcrumb({ sectionWidth = 'fluid_container', colorScheme = 'default-color-scheme', nextPrev = false }: BreadcrumbProps) {
+export default function Breadcrumb({ sectionWidth = 'fluid_container', colorScheme = 'default-color-scheme', nextPrev = false, product, nextProduct, prevProduct }: BreadcrumbProps) {
+    if (product) {
+        return <ProductBreadcrumb product={product} nextProduct={nextProduct} prevProduct={prevProduct} />;
+    }
+
     const pathname = usePathname();
     const pathSegments = pathname.split('/').filter(segment => segment !== '');
 

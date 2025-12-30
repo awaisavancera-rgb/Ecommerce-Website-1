@@ -1,0 +1,775 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "slideshow_nDjVrd": {
+      "type": "slideshow",
+      "blocks": {
+        "slider_item_9fgkXa": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/slide-1.jpg",
+            "image_mobile": "shopify://shop_images/slider-mobile-1.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "ONLY SELL ONLINE!",
+            "heading": "Sports Bras\n<br>\nBuy 3—Save $50",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/underwear",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "left"
+          }
+        },
+        "slider_item_Vcbexe": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/slider-2-underwear.jpg",
+            "image_mobile": "shopify://shop_images/slider-mobile-2.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "ONLY SELL ONLINE!",
+            "heading": "The Bra <br> Choice For You!",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/underwear-best-selling",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "left"
+          }
+        },
+        "slider_item_BXmhqT": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/slider-3-underwear.jpg",
+            "image_mobile": "shopify://shop_images/slider-mobile-3.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "ONLY SELL ONLINE!",
+            "heading": "Treding Skin <br> Unlined Bras",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/underwear-shapwear",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "left"
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_9fgkXa",
+        "slider_item_Vcbexe",
+        "slider_item_BXmhqT"
+      ],
+      "custom_css": [
+        "@media (min-width: 1200px) {.slideshow {--height-header: 121px; --height-bar: 41px; }}"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "slide_height": "full_screen",
+        "desktop_height": 770,
+        "mobile_height": 360,
+        "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+        "slide_effect": "fade",
+        "reveal_slideshow": false,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "pagination_position": "center",
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "subheading_font_size": 12,
+        "subheading_font_weight": "heading_weight",
+        "subheading_spacing_bottom": 10,
+        "heading_font_size": 60,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 14,
+        "des_font_weight": "body_weight",
+        "des_spacing_bottom": 40,
+        "content_below_image": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_dU8B4E": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_wR7XDd": {
+          "type": "collection",
+          "settings": {
+            "collection": "underwear",
+            "collection_image": "shopify://shop_images/collection-1_45c37565-72a9-476c-9004-adbb48468e2a.jpg",
+            "collection_title": "Bras"
+          }
+        },
+        "collection_ybxTMX": {
+          "type": "collection",
+          "settings": {
+            "collection": "underwear-best-selling",
+            "collection_image": "shopify://shop_images/sweam.jpg",
+            "collection_title": "Swimwear"
+          }
+        },
+        "collection_M9n8QT": {
+          "type": "collection",
+          "settings": {
+            "collection": "underwear-shapwear",
+            "collection_image": "shopify://shop_images/underwear.jpg",
+            "collection_title": "Underwear"
+          }
+        },
+        "collection_E4H73N": {
+          "type": "collection",
+          "settings": {
+            "collection": "underwear-swimwear",
+            "collection_image": "shopify://shop_images/active.jpg",
+            "collection_title": "Active"
+          }
+        },
+        "collection_qkxNKV": {
+          "type": "collection",
+          "settings": {
+            "collection": "underwear-best-selling",
+            "collection_image": "shopify://shop_images/shapewear.jpg",
+            "collection_title": "Shapewear"
+          }
+        }
+      },
+      "block_order": [
+        "collection_wR7XDd",
+        "collection_ybxTMX",
+        "collection_M9n8QT",
+        "collection_E4H73N",
+        "collection_qkxNKV"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Category Highlights",
+        "description": "",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "items_per_row": 5,
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "design": "default",
+        "collection_information_position": "overlay_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": false,
+        "image_custom_width": false,
+        "image_width": 200,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_JBwBr8": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "underwear",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_igV6n8": {
+      "type": "multi-content",
+      "blocks": {
+        "group_text_NgAXNU": {
+          "type": "_group-text",
+          "name": "t:blocks.names.text",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "content_alignment": "center",
+            "vertical_align": "center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "subheading_NBmQf6": {
+              "type": "subheading",
+              "name": "t:sections.all.contents.subheading.label",
+              "settings": {
+                "subheading": "ONLY SELL ONLINE!",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "heading_crN6f8": {
+              "type": "heading",
+              "settings": {
+                "heading": "The Bras <br>\nBest Choice Your Body!",
+                "font_size": 45,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "text_nXyaG9": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Comfort, support and style—meet the bra that perfectly complements your body!</p>",
+                "font_size": 14,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_QdHrWn": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Sale",
+                "first_button_link": "shopify://collections/underwear",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_NBmQf6",
+            "heading_crN6f8",
+            "text_nXyaG9",
+            "button_QdHrWn"
+          ]
+        },
+        "group_media_content_cY7YAW": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-1_2.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_text_NgAXNU",
+        "group_media_content_cY7YAW"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 30,
+        "equal_height_adjustment": false,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "video_with_text_overlay_MUc9PQ": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "subheading_EXWy8g": {
+          "type": "subheading",
+          "name": "t:sections.all.contents.subheading.label",
+          "settings": {
+            "subheading": "Latest Collection",
+            "font_size": 12,
+            "font_weight": "subheading_weight",
+            "uppercase": true,
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        },
+        "heading_E43BcK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready. Set. <br>  Boost Your Sexiness.",
+            "font_size": 45,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "button_Eiit7C": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/underwear-bras",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_EXWy8g",
+        "heading_E43BcK",
+        "button_Eiit7C"
+      ],
+      "custom_css": [
+        ".banner__media {border-bottom-left-radius: 0px; border-bottom-right-radius: 0px;}",
+        ".rounded {border-bottom-left-radius: 0px; border-bottom-right-radius: 0px;}",
+        ".sec__content-subheading {font-weight: 700;}"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_local": "",
+        "overlay_opacity": 0,
+        "image_height": "custom",
+        "desktop_height": 700,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-center",
+        "content_width": "container",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_BdKc4a": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_H3iyHM": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and get 10% off your first purchase"
+          }
+        },
+        "scrolling_text_XEFrHe": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "safe shopping—pay later with klarna"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_H3iyHM",
+        "scrolling_text_XEFrHe"
+      ],
+      "custom_css": [
+        ".sec__scrolling-text {border-bottom-right-radius: 15px; border-bottom-left-radius: 15px; margin-right: 30px; margin-left: 30px;}",
+        "@media (max-width: 1200px) {.sec__scrolling-text {margin-right: 15px; margin-left: 15px; }}"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-c254a3f5-5a8a-4824-9170-9ef879e40f3d",
+        "direction": "left",
+        "icon_between_item": "star",
+        "speed": 20,
+        "space_between_text": 50,
+        "font_size": 12,
+        "font_weight": "heading_weight",
+        "uppercase": true,
+        "use_heading_font": false,
+        "padding_top": 25,
+        "padding_bottom": 25,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_NMdg9Q": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Today's Popular Picks",
+        "description": "",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "underwear-best-selling",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "product_testimonials_QFRa4H": {
+      "type": "product-testimonials",
+      "blocks": {
+        "testimonials_items_yGj33M": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>Great to be able to order everything I needed from the comfort of my home and the delivery was extremely quick. The support is also great.... 🥰</p>",
+            "select_product": "shadow-stripe-mid-rise-brief",
+            "author_name": "Susan Gibson."
+          }
+        },
+        "testimonials_items_MNgPkx": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>A perfect product, it keeps you very warm without over heating. True to size, I couldn't be happier with the purchase... Thank you! 🤗</p>",
+            "select_product": "seamless-racerback-sports-bra",
+            "author_name": "Algistino Lionel."
+          }
+        },
+        "testimonials_items_LAkP7G": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>These are so pretty and very comfy. Perfect color as well. I love wearing these with a neutral top and Chelsea boots. Highly recommended...😍</p>",
+            "select_product": "glozin-cotton-sports-bra",
+            "author_name": "Marie-Gosée H."
+          }
+        },
+        "testimonials_items_thfC9W": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>These are so pretty and very comfy. Perfect color as well. I love wearing these with a neutral top and Chelsea boots. Highly recommended...😍</p>",
+            "select_product": "high-waist-swimsuit",
+            "author_name": "Marie-Luong H."
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_items_yGj33M",
+        "testimonials_items_MNgPkx",
+        "testimonials_items_LAkP7G",
+        "testimonials_items_thfC9W"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Customer Say!",
+        "description": "",
+        "header_alignment": "center",
+        "header_size": "medium",
+        "design": "default",
+        "show_image": false,
+        "show_verified_buyer": true,
+        "img_position": "left",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "img_width": 30,
+        "framed": true,
+        "rate_color": "#ff9c05",
+        "items_per_row": 3,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_PhAQdR": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_tBxPWw": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ins-1.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_LK8JUD": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ins-2.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_36Fbkk": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ins-3.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_DirxnL": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ins-4.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_7BpY7f": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ins-5.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_ieVLpx": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ins-6.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_tBxPWw",
+        "instagram_manual_upload_LK8JUD",
+        "instagram_manual_upload_36Fbkk",
+        "instagram_manual_upload_DirxnL",
+        "instagram_manual_upload_7BpY7f",
+        "instagram_manual_upload_ieVLpx"
+      ],
+      "custom_css": [
+        ".sec__instagram {margin-left: 15px; margin-right: 15px; border-top-left-radius: 15px; border-top-right-radius: 15px;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-8920d4fc-9035-4edd-933a-4a5779b5dfa1",
+        "heading": "Shop By Gram",
+        "description": "<p>Inspire and let yourself be inspired, from one unique fashion to another.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "display_mode": "carousel",
+        "items_per_row": 6,
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 80,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "icon_box_AxT6np": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_8wPeNB": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_TwnpqF": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the itemsare in undamaged condition.</p>"
+          }
+        },
+        "icon_box_CTkQLG": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we willsolve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_8wPeNB",
+        "icon_box_TwnpqF",
+        "icon_box_CTkQLG"
+      ],
+      "custom_css": [
+        ".sec__icon-box {margin-left: 15px; margin-right: 15px; border-bottom-right-radius: 15px; border-bottom-left-radius: 15px;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-8920d4fc-9035-4edd-933a-4a5779b5dfa1",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 14,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_nDjVrd",
+    "collection_list_dU8B4E",
+    "featured_collection_JBwBr8",
+    "multi_content_igV6n8",
+    "video_with_text_overlay_MUc9PQ",
+    "scrolling_text_BdKc4a",
+    "featured_collection_NMdg9Q",
+    "product_testimonials_QFRa4H",
+    "instagram_PhAQdR",
+    "icon_box_AxT6np"
+  ]
+}

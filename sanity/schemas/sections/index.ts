@@ -19,3 +19,4 @@ export { breadcrumbSection } from './breadcrumb';
 export { pageHeadingSection } from './pageHeading';
 export { blogPostsSection } from './blogPosts';
 export { instagramSection } from './instagram';
+export { relatedProductsSection } from './relatedProducts';

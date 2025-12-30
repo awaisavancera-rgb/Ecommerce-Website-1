@@ -1,0 +1,33 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "name": "t:sections.overlay_group.name",
+  "type": "custom.overlay",
+  "sections": {
+    "before_you_leave_dzH3f6": {
+      "type": "before-you-leave",
+      "settings": {
+        "show_time": 30,
+        "banner": "shopify://shop_images/single-before-you-leave_a96c240d-f933-46f5-b265-080ffe5d053b.jpg",
+        "sub_heading": "TOP SALE",
+        "content_heading": "Here's Your 15%<br> Coupon",
+        "description": "<p>Enter the code below at checkout to get 15% off your first order.</p>",
+        "code": "Topsale10STBL",
+        "color_scheme": "scheme-61ec96af-9c2c-47e0-86e4-67e09e03b5af",
+        "recommended_heading": "You may also like...",
+        "collection": "always-on-intelligent-assistant",
+        "recommended_button_label": "Discover Now"
+      }
+    }
+  },
+  "order": [
+    "before_you_leave_dzH3f6"
+  ]
+}

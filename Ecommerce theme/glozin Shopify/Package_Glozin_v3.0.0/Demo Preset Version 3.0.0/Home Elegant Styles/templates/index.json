@@ -1,0 +1,612 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "slideshow_8KKtNU": {
+      "type": "slideshow",
+      "blocks": {
+        "slider_item_YipJd4": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/fs4_s1.jpg",
+            "image_mobile": "shopify://shop_images/elegant_styles_demo_mb1_017b7d09-5ef5-43f3-a0f8-7ed9e3112833.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "SAVE 30%—50% TOP",
+            "heading": "Online Exclusive",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_width": "container",
+            "content_max_width": 100,
+            "content_padding_block": 60,
+            "content_padding_inline": 30,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_iAiXpe": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/fs4_s2.jpg",
+            "image_mobile": "shopify://shop_images/elegant_styles_demo_mb2_577e198f-a8ec-4574-8595-b72cbeb4ea0a.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "WEEK'S HIGHLIGHTS",
+            "heading": "Season Collection",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_width": "container",
+            "content_max_width": 100,
+            "content_padding_block": 60,
+            "content_padding_inline": 30,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_NwdWFK": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/fs4_s3.jpg",
+            "image_mobile": "shopify://shop_images/elegant_styles_demo_mb3_2133f13b-0638-4db9-ba64-21cec87e8263.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "THE HOLIDAY SHOPING!",
+            "heading": "T-Shirt Collection",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_width": "container",
+            "content_max_width": 100,
+            "content_padding_block": 60,
+            "content_padding_inline": 30,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_YipJd4",
+        "slider_item_iAiXpe",
+        "slider_item_NwdWFK"
+      ],
+      "custom_css": [
+        ".h-full_screen {--height-bar: 41px;}"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "slide_height": "full_screen",
+        "desktop_height": 800,
+        "mobile_height": 300,
+        "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+        "slide_effect": "fade",
+        "reveal_slideshow": false,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "pagination_position": "center",
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "subheading_font_size": 13,
+        "subheading_font_weight": "subheading_weight",
+        "subheading_spacing_bottom": 10,
+        "heading_font_size": 70,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 30,
+        "des_font_size": 18,
+        "des_font_weight": "heading_weight",
+        "des_spacing_bottom": 60,
+        "content_below_image": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_TRwJBD": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_ACjiqA": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_RLNr9a": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the items are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_tj4DJd": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_ACjiqA",
+        "icon_box_RLNr9a",
+        "icon_box_tj4DJd"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_AfgwUd": {
+      "type": "featured-collection",
+      "blocks": {
+        "group_media_product_af6paN": {
+          "type": "_group-media-product",
+          "name": "t:blocks.names.media_banner",
+          "settings": {
+            "color_scheme": "",
+            "media_type": "image",
+            "image": "shopify://shop_images/fs4_1.jpg",
+            "image_link": "shopify://collections/best-seller",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_media_product_af6paN"
+      ],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "best-seller",
+        "items_to_show": 8,
+        "items_per_row": 3,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 23,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "video_with_text_overlay_iQrVwJ": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "heading_q3TbK3": {
+          "type": "heading",
+          "settings": {
+            "heading": "One-Time Only",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 5
+          },
+          "blocks": {}
+        },
+        "text_X4RNH6": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Explore our latest considered collection for the new season.</p>",
+            "font_size": 15,
+            "font_weight": "body_weight",
+            "spacing_bottom": 40
+          },
+          "blocks": {}
+        },
+        "countdown_timer_yDffrX": {
+          "type": "timer",
+          "name": "t:blocks.general.countdown.name",
+          "settings": {
+            "timer": "05-01-2026",
+            "expired_message": "Time expired",
+            "style": "default",
+            "font_size": 40,
+            "spacing_bottom": 45
+          },
+          "blocks": {}
+        },
+        "button_gdaqtF": {
+          "type": "button",
+          "settings": {
+            "first_button_label": "Shop Sale",
+            "first_button_link": "shopify://collections/coats",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_q3TbK3",
+        "text_X4RNH6",
+        "countdown_timer_yDffrX",
+        "button_gdaqtF"
+      ],
+      "custom_css": [
+        ".count-timer {line-height: 1;}"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_local": "",
+        "overlay_opacity": 0,
+        "image_height": "custom",
+        "desktop_height": 500,
+        "mobile_height": 360,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-center",
+        "content_width": "container",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_QTj6NB": {
+      "type": "featured-collection",
+      "blocks": {
+        "group_media_product_jTRNpi": {
+          "type": "_group-media-product",
+          "name": "t:blocks.names.media_banner",
+          "settings": {
+            "color_scheme": "",
+            "media_type": "image",
+            "image": "shopify://shop_images/fs4_2.jpg",
+            "image_link": "shopify://collections/blazers",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_padding_block": 10,
+            "content_padding_inline": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_media_product_jTRNpi"
+      ],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "trending",
+        "items_to_show": 8,
+        "items_per_row": 3,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 23,
+        "block_position": "right",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_VmEYkJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_r7aTxN": {
+          "type": "collection",
+          "settings": {
+            "collection": "t-shirts",
+            "collection_image": "shopify://shop_images/fs4_3.jpg",
+            "collection_title": ""
+          }
+        },
+        "collection_FUAzK4": {
+          "type": "collection",
+          "settings": {
+            "collection": "shorts",
+            "collection_image": "shopify://shop_images/fs4_4.jpg",
+            "collection_title": "Pants"
+          }
+        },
+        "collection_kUA3MH": {
+          "type": "collection",
+          "settings": {
+            "collection": "dress",
+            "collection_image": "shopify://shop_images/fs4_5.jpg",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_r7aTxN",
+        "collection_FUAzK4",
+        "collection_kUA3MH"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-c4fa9b2e-e94e-477a-a1f0-ab1da4f2a676",
+        "heading": "Top Collections",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "items_per_row": 3,
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1.5,
+        "design": "default",
+        "collection_information_position": "overlay_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 15,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 185,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "rich_text_EcBgbR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_j3PNaT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hello! Everyday for Women's",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 15
+          },
+          "blocks": {}
+        },
+        "description_P9ehdd": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Discover a collection of timeless wardrobe essentials, seamlessly transitioning from work to weekend. Inspired by travel, our America-designed pieces prioritize sustainability with natural fibers and mindful practices. Explore a range of <span style=\"text-decoration:underline\"><strong>tops</strong></span>, <span style=\"text-decoration:underline\"><strong>bottoms</strong></span>, <span style=\"text-decoration:underline\"><strong>sweaters</strong></span>, and accessories in versatile styles, featuring high-quality materials like cotton, linen, tencel, and wool. </p><p>Each piece is crafted with meticulous attention to detail, ensuring a perfect blend of comfort and elegance. Our designs emphasize clean lines and sophisticated silhouettes, making them suitable for any occasion. Whether you’re dressing up for a night out or keeping it casual, our collection offers endless styling possibilities. Embrace the essence of effortless chic with our thoughtfully designed wardrobe staples, and experience the harmony of style, quality, and sustainability. Join us in redefining modern fashion with a conscience.</p>",
+            "font_size": 15,
+            "font_weight": "body_weight",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_j3PNaT",
+        "description_P9ehdd"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "content_alignment": "center",
+        "content_max_width": 77,
+        "enable_expand_content": true,
+        "expand_content_button": "See all Information",
+        "content_max_height": 135,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "brand_logo_7QVy38": {
+      "type": "brand-logo",
+      "blocks": {
+        "brand_items_PcMCMR": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/fs4_brand1.jpg",
+            "link": "shopify://collections/activewear"
+          }
+        },
+        "brand_items_fft4fE": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/fs4_brand2.jpg",
+            "link": "shopify://collections/best-seller"
+          }
+        },
+        "brand_items_pjYXNT": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/fs4_brand3.jpg",
+            "link": "shopify://collections/blazers"
+          }
+        },
+        "brand_items_WUmJ9R": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/fs4_brand4.jpg",
+            "link": "shopify://collections/coats"
+          }
+        },
+        "brand_items_HmpcYK": {
+          "type": "brand_items",
+          "settings": {
+            "image": "shopify://shop_images/fs4_brand5.jpg",
+            "link": "shopify://collections/crop-top"
+          }
+        }
+      },
+      "block_order": [
+        "brand_items_PcMCMR",
+        "brand_items_fft4fE",
+        "brand_items_pjYXNT",
+        "brand_items_WUmJ9R",
+        "brand_items_HmpcYK"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "view_all_button_link": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "img_width": 140,
+        "logo_opacity": 100,
+        "open_link_newtab": true,
+        "framed": false,
+        "items_per_row": 5,
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_8KKtNU",
+    "icon_box_TRwJBD",
+    "featured_collection_AfgwUd",
+    "video_with_text_overlay_iQrVwJ",
+    "featured_collection_QTj6NB",
+    "collection_list_VmEYkJ",
+    "rich_text_EcBgbR",
+    "brand_logo_7QVy38"
+  ]
+}

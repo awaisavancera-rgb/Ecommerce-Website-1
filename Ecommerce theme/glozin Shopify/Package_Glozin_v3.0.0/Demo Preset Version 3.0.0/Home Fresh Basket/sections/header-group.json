@@ -1,0 +1,186 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "top_bar_mrXdJR": {
+      "type": "top-bar",
+      "blocks": {
+        "text_slider_cMx3TH": {
+          "type": "text_slider",
+          "settings": {
+            "text1": "Sign up for 10% off your first order. <a href=\"/account/\" title=\"/account/\"><strong>Sign Up</strong></a>",
+            "text2": "Summer sale discount off 50%. <a href=\"/collections/fresh-fruit\" title=\"Fresh Fruit\"><strong>Shop Sale</strong></a>",
+            "text3": "Coats—every friday 75% Off . <a href=\"/collections/drink\" title=\"Drink\"><strong>Shop Sale</strong></a>",
+            "change_every": 5,
+            "hidden_on_mobile": false
+          }
+        },
+        "cur_lang_AQ8r7x": {
+          "type": "cur_lang",
+          "settings": {
+            "menu_link": "menu-topbar",
+            "show_currency": true,
+            "show_language": false,
+            "show_our_store": true,
+            "hidden_on_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "text_slider_cMx3TH",
+        "cur_lang_AQ8r7x"
+      ],
+      "name": "t:sections.top-bar.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+        "show_mobile": false,
+        "show_separator_line": true,
+        "uppercase": false,
+        "font_size": 12,
+        "font_weight": "body_weight",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "header_mega_store_HCteBx": {
+      "type": "header-mega-store",
+      "blocks": {
+        "menu_promotion_kxxLYf": {
+          "type": "menu_promotion",
+          "settings": {
+            "text": "Home",
+            "open-link-newtab": true,
+            "item_label": "unset",
+            "promotion_menu_column": 2,
+            "mega_custom_width": 860,
+            "center_submenu": false,
+            "full_width": false,
+            "promotion_position": "right",
+            "promotion_image_width": 41,
+            "promotion_image_1": "shopify://shop_images/banner-menu1.jpg",
+            "promotion_link_1": "https://themeforest.net/item/glozin-multipurpose-shopify-theme-os-20/53006461?s_rank=1",
+            "promotion_link_newtab_1": true,
+            "promotion_link_2": "",
+            "promotion_link_newtab_2": true
+          }
+        },
+        "menu_collection_7gDC7V": {
+          "type": "menu_collection",
+          "settings": {
+            "text": "Shop",
+            "open-link-newtab": true,
+            "item_label": "unset",
+            "collection_menu_column": 2,
+            "mega_custom_width": 1030,
+            "center_submenu": false,
+            "full_width": false,
+            "collection_width": 55,
+            "collection_1": "vegatables",
+            "collection_2": "fresh-fruit",
+            "collection_3": ""
+          }
+        },
+        "menu_promotion_WeYpf6": {
+          "type": "menu_promotion",
+          "settings": {
+            "text": "Sale",
+            "open-link-newtab": true,
+            "item_label": "unset",
+            "promotion_menu_column": 4,
+            "mega_custom_width": 1030,
+            "center_submenu": true,
+            "full_width": true,
+            "promotion_position": "right",
+            "promotion_image_width": 27,
+            "promotion_link_1": "",
+            "promotion_link_newtab_1": true,
+            "promotion_link_2": "",
+            "promotion_link_newtab_2": true
+          }
+        },
+        "menu_promotion_KETRJy": {
+          "type": "menu_promotion",
+          "settings": {
+            "text": "Products",
+            "open-link-newtab": true,
+            "item_label": "unset",
+            "promotion_menu_column": 4,
+            "mega_custom_width": 1030,
+            "center_submenu": true,
+            "full_width": true,
+            "promotion_position": "right",
+            "promotion_image_width": 33,
+            "promotion_image_1": "shopify://shop_images/organic_1.jpg",
+            "promotion_link_1": "",
+            "promotion_link_newtab_1": true,
+            "promotion_link_2": "",
+            "promotion_link_newtab_2": true
+          }
+        }
+      },
+      "block_order": [
+        "menu_promotion_kxxLYf",
+        "menu_collection_7gDC7V",
+        "menu_promotion_WeYpf6",
+        "menu_promotion_KETRJy"
+      ],
+      "custom_css": [],
+      "name": "t:sections.header.header_mega_store",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+        "show_email": true,
+        "show_phone": true,
+        "enable_login_popup": true,
+        "separator_line": "unset",
+        "sticky_header_type": "on-scroll-up",
+        "sticky_header_mobile": true,
+        "mega_menu": "main-menu",
+        "dropdowns_animation": "down-to-up",
+        "uppercase_first": false,
+        "use_color_scheme_default": false,
+        "show_border": true,
+        "submenu_color": "#111111",
+        "submenu_background": "#ffffff",
+        "hot": "Hot",
+        "label_color_hot": "#ffffff",
+        "label_background_hot": "#d0473e",
+        "new": "New",
+        "label_color_new": "#ffffff",
+        "label_background_new": "#516cf4",
+        "sale": "Sale",
+        "label_color_sale": "#ffffff",
+        "label_background_sale": "#d0473e",
+        "popular": "Popular",
+        "label_color_popular": "#ffffff",
+        "label_background_popular": "#14854e",
+        "redirect_to_link": true,
+        "menu_mobile_color": "#ffffff",
+        "menu_mobile_background": "#d0473e",
+        "show_search": true,
+        "show_account_icon": true,
+        "show_wishlist_icon": true,
+        "show_shopping_cart": true,
+        "show_currency": true,
+        "show_language": true,
+        "show_recently_viewed": true,
+        "padding_top": 27,
+        "padding_bottom": 27
+      }
+    }
+  },
+  "order": [
+    "top_bar_mrXdJR",
+    "header_mega_store_HCteBx"
+  ]
+}

@@ -6,33 +6,7 @@ export const mainProductSection = {
     type: 'object',
     icon: Package,
     fields: [
-        {
-            name: 'product',
-            title: 'Product Reference',
-            type: 'object',
-            fields: [
-                { name: 'title', title: 'Title', type: 'string' },
-                { name: 'vendor', title: 'Vendor', type: 'string' },
-                { name: 'price', title: 'Price', type: 'string' },
-                { name: 'comparePrice', title: 'Compare at Price', type: 'string' },
-                { name: 'description', title: 'Description', type: 'text' },
-                { name: 'images', title: 'Images', type: 'array', of: [{ type: 'image', options: { hotspot: true } }] },
-                {
-                    name: 'variants',
-                    title: 'Variants',
-                    type: 'array',
-                    of: [
-                        {
-                            type: 'object',
-                            fields: [
-                                { name: 'name', title: 'Variant Name', type: 'string' },
-                                { name: 'options', title: 'Options', type: 'array', of: [{ type: 'string' }] },
-                            ]
-                        }
-                    ]
-                }
-            ]
-        },
+        // Product field removed as it uses the current page product context
         {
             name: 'layout',
             title: 'Layout Settings',
@@ -60,8 +34,13 @@ export const mainProductSection = {
             title: 'Content Blocks',
             type: 'array',
             of: [
+                { type: 'object', name: 'badgesBlock', title: 'Badges', fields: [{ name: 'showSaleBadge', type: 'boolean', initialValue: true }] },
                 { type: 'object', name: 'titleBlock', title: 'Title', fields: [{ name: 'showVendor', type: 'boolean', initialValue: true }] },
+                { type: 'object', name: 'ratingBlock', title: 'Rating & Reviews', fields: [{ name: 'showRating', type: 'boolean', initialValue: true }] },
                 { type: 'object', name: 'priceBlock', title: 'Price', fields: [{ name: 'showComparePrice', title: 'Show Compare Price', type: 'boolean', initialValue: true }] },
+                { type: 'object', name: 'shortDescriptionBlock', title: 'Short Description', fields: [{ name: 'showShortDesc', type: 'boolean', initialValue: true }] },
+                { type: 'object', name: 'deliveryInfoBlock', title: 'Delivery & Return Info', fields: [{ name: 'showDeliveryInfo', type: 'boolean', initialValue: true }] },
+                { type: 'object', name: 'liveViewBlock', title: 'Live View', fields: [{ name: 'showLiveView', type: 'boolean', initialValue: true }] },
                 {
                     type: 'object',
                     name: 'variantPickerBlock',
@@ -73,12 +52,33 @@ export const mainProductSection = {
                             type: 'string',
                             options: { list: [{ title: 'Button', value: 'button' }, { title: 'Dropdown', value: 'dropdown' }] },
                             initialValue: 'button'
-                        }
+                        },
+                        { name: 'showSizeGuide', title: 'Show Size Guide', type: 'boolean', initialValue: true }
                     ]
                 },
-                { type: 'object', name: 'buyButtonsBlock', title: 'Buy Buttons', fields: [{ name: 'showDynamicCheckout', title: 'Show Dynamic Checkout', type: 'boolean', initialValue: true }] },
-                { type: 'object', name: 'descriptionBlock', title: 'Description', fields: [{ name: 'collapsible', title: 'Collapsible', type: 'boolean', initialValue: false }] },
-                { type: 'object', name: 'metaBlock', title: 'Product Meta', fields: [{ name: 'showSku', title: 'Show SKU', type: 'boolean', initialValue: true }] },
+                {
+                    type: 'object', name: 'addonsBlock', title: 'Product Addons', fields: [
+                        { name: 'showCompareColor', title: 'Show Compare Color', type: 'boolean', initialValue: true },
+                        { name: 'showAskQuestion', title: 'Show Ask Question', type: 'boolean', initialValue: true },
+                        { name: 'showShare', title: 'Show Share', type: 'boolean', initialValue: true }
+                    ]
+                },
+                { type: 'object', name: 'stockCountdownBlock', title: 'Stock Countdown', fields: [{ name: 'showStockCountdown', type: 'boolean', initialValue: true }] },
+                {
+                    type: 'object', name: 'buyButtonsBlock', title: 'Buy Buttons', fields: [
+                        { name: 'showDynamicCheckout', title: 'Show Dynamic Checkout', type: 'boolean', initialValue: true },
+                        { name: 'showWishlist', title: 'Show Wishlist Button', type: 'boolean', initialValue: true },
+                        { name: 'showCompare', title: 'Show Compare Button', type: 'boolean', initialValue: true }
+                    ]
+                },
+                {
+                    type: 'object', name: 'metaBlock', title: 'Product Meta', fields: [
+                        { name: 'showSku', title: 'Show SKU', type: 'boolean', initialValue: true },
+                        { name: 'showCollections', title: 'Show Collections', type: 'boolean', initialValue: true }
+                    ]
+                },
+                { type: 'object', name: 'trustBadgeBlock', title: 'Trust Badge', fields: [{ name: 'showTrustBadge', type: 'boolean', initialValue: true }] },
+                { type: 'object', name: 'descriptionBlock', title: 'Description & Collapsibles', fields: [{ name: 'collapsible', title: 'Show as Collapsible', type: 'boolean', initialValue: true }] },
             ]
         }
     ],

@@ -19,22 +19,23 @@ function CollapsibleBlock({ title, children, defaultOpen = false }: CollapsibleB
     return (
         <div
             className={`bls-toggle ${isOpen ? 'active' : ''} relative border-bottom block`}
-            tabIndex={0}
         >
             <h3
-                className="h6 my-0 pointer py-17 relative collapsible-heading heading-letter-spacing"
+                className="h6 my-0 pointer py-17 relative collapsible-heading heading-letter-spacing flex items-center justify-between pr-20"
                 onClick={handleToggle}
             >
-                {title}
-                <span className="open-children-toggle absolute inset-0 flex flex-end pointer">
-                    <span className="icon_plus-animation"></span>
+                <span className="fw-bold fs-16">{title}</span>
+                <span className="open-children-toggle absolute right-0 top-1/2 -translate-y-1/2">
+                    <span className={`icon_plus-animation relative w-12 h-12 block ${isOpen ? 'active' : ''}`}>
+                        <span className="absolute top-1/2 left-0 w-full h-1.5 bg-black -translate-y-1/2"></span>
+                        <span className={`absolute top-0 left-1/2 w-1.5 h-full bg-black -translate-x-1/2 transition-transform duration-300 ${isOpen ? 'rotate-90 opacity-0' : ''}`}></span>
+                    </span>
                 </span>
             </h3>
             <div
-                className={`overflow-hidden ${isOpen ? 'open_collab' : ''} collapsible-content`}
-                style={{ display: isOpen ? 'block' : 'none' }}
+                className={`overflow-hidden transition-all duration-300 ease-in-out ${isOpen ? 'max-h-[1000px] opacity-100 mb-20' : 'max-h-0 opacity-0'}`}
             >
-                <div className="collapsible-content_inner mb-12 rich__text-m0">
+                <div className="collapsible-content_inner rich__text-m0 fs-14 text-gray-600 leading-relaxed">
                     {children}
                 </div>
             </div>
@@ -56,25 +57,27 @@ export default function ProductCollapsibles({
     returnPolicies
 }: ProductCollapsiblesProps) {
     return (
-        <div className="product-collapsibles">
+        <div className="product-collapsibles mt-30">
             {/* Description */}
             <CollapsibleBlock title="Description" defaultOpen={true}>
-                {description ? (
-                    <PortableText value={description} />
+                {Array.isArray(description) && description.length > 0 ? (
+                    <div className="prose prose-sm max-w-none">
+                        <PortableText value={description} />
+                    </div>
                 ) : (
-                    <p className="text-color">No description available.</p>
+                    <p>No description available.</p>
                 )}
             </CollapsibleBlock>
 
             {/* Specifications */}
-            {specifications && specifications.length > 0 && (
+            {Array.isArray(specifications) && specifications.length > 0 && (
                 <CollapsibleBlock title="Specifications">
-                    <table className="specifications-table w-full">
+                    <table className="specifications-table w-full text-left">
                         <tbody>
                             {specifications.map((spec: any, idx: number) => (
-                                <tr key={idx} className="border-bottom">
-                                    <td className="py-10 heading-color">{spec.name || spec.label}</td>
-                                    <td className="py-10 text-color">{spec.value}</td>
+                                <tr key={idx} className="border-bottom last:border-0">
+                                    <td className="py-12 fw-bold heading-color w-1/3">{spec.name || spec.label}</td>
+                                    <td className="py-12 text-color">{spec.value}</td>
                                 </tr>
                             ))}
                         </tbody>
@@ -83,16 +86,20 @@ export default function ProductCollapsibles({
             )}
 
             {/* Shipping and Returns */}
-            {shippingAndReturns && (
+            {Array.isArray(shippingAndReturns) && shippingAndReturns.length > 0 && (
                 <CollapsibleBlock title="Shipping and Returns">
-                    <PortableText value={shippingAndReturns} />
+                    <div className="prose prose-sm max-w-none">
+                        <PortableText value={shippingAndReturns} />
+                    </div>
                 </CollapsibleBlock>
             )}
 
             {/* Return Policies */}
-            {returnPolicies && (
+            {Array.isArray(returnPolicies) && returnPolicies.length > 0 && (
                 <CollapsibleBlock title="Return Policies">
-                    <PortableText value={returnPolicies} />
+                    <div className="prose prose-sm max-w-none">
+                        <PortableText value={returnPolicies} />
+                    </div>
                 </CollapsibleBlock>
             )}
         </div>

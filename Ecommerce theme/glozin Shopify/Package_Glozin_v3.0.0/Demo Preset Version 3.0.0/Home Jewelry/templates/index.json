@@ -1,0 +1,750 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "slideshow_7gHGxR": {
+      "type": "slideshow",
+      "blocks": {
+        "slider_item_UhpKj6": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-slider-1.jpg",
+            "image_mobile": "shopify://shop_images/ewelry-slider-mobi1.jpg",
+            "overlay_opacity": 10,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "CAPTIVATING COLLECTION",
+            "heading": "Sculpted By Light",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/necklaces",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_ikFdht": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-slider-2.jpg",
+            "image_mobile": "shopify://shop_images/ewelry-slider-mobi2.jpg",
+            "overlay_opacity": 10,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "BREATHTAKING COLLECTION",
+            "heading": "Radiating Beauty",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/necklaces",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_iFzn6y": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-slider-3.jpg",
+            "image_mobile": "shopify://shop_images/ewelry-slider-mobi3.jpg",
+            "overlay_opacity": 10,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "MESMERIZING GEMSTONES",
+            "heading": "Entrancing Ornaments",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/necklaces",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_UhpKj6",
+        "slider_item_ikFdht",
+        "slider_item_iFzn6y"
+      ],
+      "custom_css": [
+        ".fs-big {line-height: 1;}",
+        "@media (min-width: 992px) {.stretch_width .h-full_screen {min-height: calc( 100vh - var(--height-header, 70px) - var(--height-topbar, 47px) - var(--height-bar, 0px) - var(--bs-gutter-x) ); }}",
+        ".swiper-pagination {--color-heading: #fff;}"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "slide_height": "full_screen",
+        "desktop_height": 850,
+        "mobile_height": 600,
+        "color_scheme": "default",
+        "slide_effect": "fade",
+        "reveal_slideshow": false,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "pagination_position": "center",
+        "autoplay": false,
+        "autorotate_speed": 6,
+        "subheading_font_size": 12,
+        "subheading_font_weight": "heading_weight",
+        "subheading_spacing_bottom": 10,
+        "heading_font_size": 60,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 30,
+        "des_font_size": 14,
+        "des_font_weight": "body_weight",
+        "des_spacing_bottom": 40,
+        "content_below_image": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "products_grid_RiFymA": {
+      "type": "products-grid",
+      "custom_css": [],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "Unmatched design with superior performance and satisfaction.",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "collection": "necklaces",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "column_gap": 30,
+        "rows_on_desktop": 2,
+        "action_with_additional_products": "view_all",
+        "button_label": "",
+        "show_banner": false,
+        "sticky_banner": false,
+        "banner_width": 30,
+        "position": "left",
+        "banner_type": "image",
+        "video_url": "",
+        "banner_text_color": "",
+        "banner_heading": "",
+        "banner_subheading": "",
+        "banner_description": "",
+        "banner_button_label": "",
+        "banner_link": "",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_hGmJrj": {
+      "type": "multi-content",
+      "blocks": {
+        "group_text_fRWXDw": {
+          "type": "_group-text",
+          "name": "t:blocks.names.text",
+          "settings": {
+            "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+            "content_width": "50%",
+            "content_alignment": "center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "subheading_PULBzg": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "EPITOME OF REFINEMENT",
+                "font_size": 15,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_QwXHmc": {
+              "type": "heading",
+              "settings": {
+                "heading": "Light The Wonders",
+                "font_size": 50,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "text_F633wc": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>This season, the ordinary becomes extraordinary. Glozin's ambassadors open<br/>gates to wonder, where dreams come alive.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_gjWr9g": {
+              "type": "button",
+              "name": "t:sections.all.contents.button.label",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Now",
+                "first_button_link": "shopify://collections/necklaces",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_PULBzg",
+            "heading_QwXHmc",
+            "text_F633wc",
+            "button_gjWr9g"
+          ]
+        },
+        "group_media_content_cY4dNw": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/ewelry-banner-1.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_text_fRWXDw",
+        "group_media_content_cY4dNw"
+      ],
+      "custom_css": [
+        ".sec__content-heading {line-height: 1;}",
+        ".sec__content-subheading {font-weight: 700;}",
+        ".sec__content-inner {justify-content: center; text-align: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 30,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_gyF6m7": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_knMALx": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "video",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_local": "",
+            "video_poster": "shopify://shop_images/ewelry-banner-4.jpg",
+            "autoplay": true,
+            "video_ratio": "adapt",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        },
+        "group_media_content_yjixDi": {
+          "type": "_group-media-content",
+          "name": "t:blocks.names.media_with_text",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/white_1300x1000_79f714d6-3982-4358-969c-7c08c96aa75c.png",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "middle-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_LYRxND": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "COUNTING THE DAYS",
+                "font_size": 15,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_MAEyDe": {
+              "type": "heading",
+              "settings": {
+                "heading": "Holiday Collection:<br>\nFeaturing New Jewelry Pieces",
+                "font_size": 35,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "text_aMVDtb": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Modern style meets traditional minimalism.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_VJGnib": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Explore Now",
+                "first_button_link": "shopify://collections/necklaces",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_LYRxND",
+            "heading_MAEyDe",
+            "text_aMVDtb",
+            "button_VJGnib"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_knMALx",
+        "group_media_content_yjixDi"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 30,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_overview_9LEyCp": {
+      "type": "collection-overview",
+      "blocks": {
+        "content_item_DHfMTV": {
+          "type": "content_item",
+          "settings": {
+            "collection_image": "shopify://shop_images/ewelry-banner-21.jpg",
+            "image_link": "shopify://collections/necklaces",
+            "heading": "Art Nouveau Splendor",
+            "heading_font_size": 35,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false
+          }
+        },
+        "content_item_a3xeGX": {
+          "type": "content_item",
+          "settings": {
+            "collection_image": "shopify://shop_images/ewelry-banner-22.jpg",
+            "image_link": "shopify://collections/earrings",
+            "heading": "Belle Epoque Jewels",
+            "heading_font_size": 35,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false
+          }
+        },
+        "content_item_miQPxL": {
+          "type": "content_item",
+          "settings": {
+            "collection_image": "shopify://shop_images/ewelry-banner-23.jpg",
+            "image_link": "shopify://collections/necklaces",
+            "heading": "Le Cube Diamant",
+            "heading_font_size": 35,
+            "heading_font_weight": "heading_weight",
+            "heading_uppercase": false
+          }
+        }
+      },
+      "block_order": [
+        "content_item_DHfMTV",
+        "content_item_a3xeGX",
+        "content_item_miQPxL"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "subheading": "BEST COLLECTION",
+        "description": "",
+        "header_size": "small",
+        "header_alignment": "left",
+        "first_button_label": "",
+        "first_button_link": "",
+        "first_button_type": "primary",
+        "show_image": false,
+        "image_width_heading": 150,
+        "column_gap": 30,
+        "vertical_align": "center",
+        "child_width": 50,
+        "position": "right",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_hC6Gqd": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Featured Collection",
+        "description": "Exceptional design, delivering top performance and ensuring customer satisfaction all together.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "bracelets",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "video_with_text_overlay_zifiid": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "subheading_HY8aYX": {
+          "type": "subheading",
+          "name": "t:sections.all.contents.subheading.label",
+          "settings": {
+            "subheading": "ESSENCE OF EXTRALEGANZA",
+            "font_size": 15,
+            "font_weight": "subheading_weight",
+            "uppercase": true,
+            "spacing_bottom": 15
+          },
+          "blocks": {}
+        },
+        "heading_em9X7V": {
+          "type": "heading",
+          "settings": {
+            "heading": "Enchanted Light<br>\nGate Of Timeless Wonders",
+            "font_size": 57,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "button_KJaBem": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/necklaces",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_HY8aYX",
+        "heading_em9X7V",
+        "button_KJaBem"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_local": "",
+        "overlay_opacity": 20,
+        "image_height": "custom",
+        "desktop_height": 700,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-center",
+        "content_width": "container",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_3KUUgc": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_JpxMBx": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-ins-1.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_bBPEwd": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-ins-2.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_aecwzt": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-ins-3.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_47AajT": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-ins-4.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_P6qfKa": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-ins-5.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_mkcrqT": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/ewelry-ins-6.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_JpxMBx",
+        "instagram_manual_upload_bBPEwd",
+        "instagram_manual_upload_aecwzt",
+        "instagram_manual_upload_47AajT",
+        "instagram_manual_upload_P6qfKa",
+        "instagram_manual_upload_mkcrqT"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Shop by Gram",
+        "description": "<p>Inspire and let yourself be inspired, from one unique fashion to another.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "display_mode": "carousel",
+        "items_per_row": 6,
+        "column_gap": 10,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 6,
+        "reveal": false,
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_RqE3QL": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_qEAhPw": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with<br/> customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_4UVtYf": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the<br/> items are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_rypDmn": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will<br/>solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_qEAhPw",
+        "icon_box_4UVtYf",
+        "icon_box_rypDmn"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 35,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_7gHGxR",
+    "products_grid_RiFymA",
+    "multi_content_hGmJrj",
+    "multi_content_gyF6m7",
+    "collection_overview_9LEyCp",
+    "featured_collection_hC6Gqd",
+    "video_with_text_overlay_zifiid",
+    "instagram_3KUUgc",
+    "icon_box_RqE3QL"
+  ]
+}

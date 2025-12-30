@@ -49,9 +49,21 @@ export default defineConfig({
                                         S.view.component(Preview).title('Preview'),
                                     ])
                             ),
+
+                        S.listItem()
+                            .title('Product Page')
+                            .child(
+                                S.document()
+                                    .schemaType('productPage')
+                                    .documentId('productPage')
+                                    .views([
+                                        S.view.form(),
+                                        S.view.component(Preview).title('Preview'),
+                                    ])
+                            ),
                         S.divider(),
                         ...S.documentTypeListItems().filter(
-                            (listItem) => !['siteSettings', 'themeSettings', 'homePage'].includes(listItem.getId() as string)
+                            (listItem) => !['siteSettings', 'themeSettings', 'homePage', 'productPage'].includes(listItem.getId() as string)
                         ),
                     ]),
         }),

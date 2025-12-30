@@ -520,3 +520,82 @@ textarea::placeholder {
 .gap-custom {
   gap: var(--gap, 1rem);
 }
+
+/* Glozin Product Page Specific Styles */
+.breadcrumb-truncate {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hover-event .product-item {
+  min-width: 280px;
+  max-width: 280px;
+  top: calc(100% + 15px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.hover-event:hover .product-item {
+  opacity: 1;
+  visibility: visible;
+  top: 100%;
+}
+
+.progressbar-stock {
+  height: 100%;
+  background-color: var(--color-primary);
+  transition: width .6s cubic-bezier(.7, 0, .3, 1) .1s;
+}
+
+.zoom_light_box {
+  background-color: #fff;
+  border: 1px solid #ebebeb;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-in;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.zoom_light_box:hover {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.icon_plus-animation span {
+  transition: all 0.3s ease;
+}
+
+.icon_plus-animation.active span:last-child {
+  transform: rotate(90deg);
+  opacity: 0;
+}
+
+.product-detail__meta-label {
+  min-width: 100px;
+  display: inline-block;
+}
+
+.delivery-return.vertical>div:not(:last-child) {
+  border-bottom: 1px dashed #ebebeb;
+}
+
+.media-gallery__thumb.swiper-slide-thumb-active {
+  border-color: var(--color-primary);
+}
+
+.media-gallery__thumb:hover {
+  border-color: var(--color-primary);
+}

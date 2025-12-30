@@ -27,6 +27,7 @@ import Breadcrumb from '@/components/sections/Breadcrumb';
 import PageHeading from '@/components/sections/PageHeading';
 import BlogPosts from '@/components/sections/BlogPosts';
 import Instagram from '@/components/sections/Instagram';
+import RelatedProducts from '@/components/sections/RelatedProducts';
 
 export interface SanitySection {
     _type: string;
@@ -36,6 +37,7 @@ export interface SanitySection {
 
 interface SectionRendererProps {
     sections: SanitySection[];
+    [key: string]: any;
 }
 
 // Map Sanity section types to React components
@@ -68,9 +70,10 @@ const sectionComponents: Record<string, React.ComponentType<any>> = {
     pageHeadingSection: PageHeading,
     blogPostsSection: BlogPosts,
     instagramSection: Instagram,
+    relatedProductsSection: RelatedProducts,
 };
 
-export default function SectionRenderer({ sections }: SectionRendererProps) {
+export default function SectionRenderer({ sections, ...extraProps }: SectionRendererProps) {
     if (!sections || sections.length === 0) {
         return null;
     }
@@ -85,7 +88,7 @@ export default function SectionRenderer({ sections }: SectionRendererProps) {
                     return null;
                 }
 
-                return <Component key={section._key} {...section} />;
+                return <Component key={section._key} {...section} {...extraProps} />;
             })}
         </>
     );

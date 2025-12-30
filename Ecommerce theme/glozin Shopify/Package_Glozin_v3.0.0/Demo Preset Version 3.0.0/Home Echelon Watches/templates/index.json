@@ -1,0 +1,727 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "slideshow_8KKtNU": {
+      "type": "slideshow",
+      "blocks": {
+        "slider_item_UwJ3Hg": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/slider-1-swatch.jpg",
+            "image_mobile": "shopify://shop_images/slide-1-swatch-mobile.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "THE ULTIMATE SET",
+            "heading": "Echelon Style <br> High-Performance",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/echelon-watches",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_width": "container",
+            "content_max_width": 100,
+            "content_padding_block": 100,
+            "content_padding_inline": 30,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_YipJd4": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/slider-2-swatch.jpg",
+            "image_mobile": "shopify://shop_images/slide-2-swatch-mobile.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "STEEL PERPETUAL",
+            "heading": "Limited Edition\n<br>\nClean—Classic Design",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/echelon-watches",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_width": "fluid_container",
+            "content_max_width": 100,
+            "content_padding_block": 100,
+            "content_padding_inline": 30,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_JjzPgk": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/slider-3-swatch.jpg",
+            "image_mobile": "shopify://shop_images/slide-3-swatch-mobile.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeindown",
+            "subheading": "TOP COLLECTIONS",
+            "heading": "Special Edition <br> Super Perpetual Steel",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/echelon-watches",
+            "first_button_style": false,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_width": "container",
+            "content_max_width": 100,
+            "content_padding_block": 100,
+            "content_padding_inline": 30,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_UwJ3Hg",
+        "slider_item_YipJd4",
+        "slider_item_JjzPgk"
+      ],
+      "custom_css": [
+        ".fs-big {line-height: 1;}"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "slide_height": "full_screen",
+        "desktop_height": 800,
+        "mobile_height": 300,
+        "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+        "slide_effect": "fade",
+        "reveal_slideshow": false,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "pagination_position": "center",
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "subheading_font_size": 12,
+        "subheading_font_weight": "heading_weight",
+        "subheading_spacing_bottom": 15,
+        "heading_font_size": 60,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 30,
+        "des_font_size": 16,
+        "des_font_weight": "body_weight",
+        "des_spacing_bottom": 40,
+        "content_below_image": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_rTQcYy": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "echelon-watches",
+        "items_to_show": 8,
+        "items_per_row": 3,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_TAkgkW": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_UnRU3e": {
+          "type": "collection",
+          "settings": {
+            "collection": "echelon-watches",
+            "collection_image": "shopify://shop_images/collection-swatch-1.jpg",
+            "collection_title": "Men's Watches"
+          }
+        },
+        "collection_hG3fKe": {
+          "type": "collection",
+          "settings": {
+            "collection": "echelon-watches",
+            "collection_image": "shopify://shop_images/collection-swatch-2.jpg",
+            "collection_title": "Women's Watches"
+          }
+        },
+        "collection_T6Wrrf": {
+          "type": "collection",
+          "settings": {
+            "collection": "echelon-watches",
+            "collection_image": "shopify://shop_images/collection-swatch-3.jpg",
+            "collection_title": "Minimalist"
+          }
+        },
+        "collection_ri3yXz": {
+          "type": "collection",
+          "settings": {
+            "collection": "echelon-watches",
+            "collection_image": "shopify://shop_images/collection-swatch-4.jpg",
+            "collection_title": "Straps & Brands"
+          }
+        },
+        "collection_PARRgB": {
+          "type": "collection",
+          "settings": {
+            "collection": "echelon-watches",
+            "collection_image": "shopify://shop_images/collection-swatch-5.jpg",
+            "collection_title": "Limited Editions"
+          }
+        },
+        "collection_jkpeag": {
+          "type": "collection",
+          "settings": {
+            "collection": "echelon-watches",
+            "collection_image": "shopify://shop_images/collection-swatch-6.jpg",
+            "collection_title": "Gift & Promotion"
+          }
+        }
+      },
+      "block_order": [
+        "collection_UnRU3e",
+        "collection_hG3fKe",
+        "collection_T6Wrrf",
+        "collection_ri3yXz",
+        "collection_PARRgB",
+        "collection_jkpeag"
+      ],
+      "custom_css": [
+        ".collection-item__count,.collection-item__name {color: #fff;}",
+        ".collection-item__name {--font-size: 22 !important;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-290f29c5-87af-477d-a9f3-57b8db28daa5",
+        "heading": "Category Highlights",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "items_per_row": 4,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": true,
+        "items_per_row_mobile": 1.5,
+        "design": "morden",
+        "collection_information_position": "overlay_image",
+        "text_alignment": "left",
+        "show_product_count": true,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": false,
+        "image_custom_width": false,
+        "image_width": 200,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "reset_spacing": true
+      }
+    },
+    "video_with_text_overlay_r6FtKX": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "subheading_A9Ux69": {
+          "type": "subheading",
+          "name": "t:sections.all.contents.subheading.label",
+          "settings": {
+            "subheading": "LATEST COLLECTION",
+            "font_size": 12,
+            "font_weight": "subheading_weight",
+            "uppercase": true,
+            "spacing_bottom": 15
+          },
+          "blocks": {}
+        },
+        "heading_8zdkBm": {
+          "type": "heading",
+          "settings": {
+            "heading": "Step In. Get. <br>\nDefine Your Look.",
+            "font_size": 60,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "button_eE7JHW": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/echelon-watches",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_A9Ux69",
+        "heading_8zdkBm",
+        "button_eE7JHW"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+        "video_url": "https://www.youtube.com/watch?v=v75kf-L3pYs&t=2s",
+        "overlay_opacity": 0,
+        "image_height": "custom",
+        "desktop_height": 700,
+        "mobile_height": 350,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-center",
+        "content_width": "container",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "rich_text_7gmgWB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MG8t8m": {
+          "type": "heading",
+          "settings": {
+            "heading": "Limited Edition",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 15
+          },
+          "blocks": {}
+        },
+        "description_3YU3FE": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Customers love our products and we always strive to please them all.</p>",
+            "font_size": 14,
+            "font_weight": "body_weight",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_MG8t8m",
+        "description_3YU3FE"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "content_alignment": "center",
+        "content_max_width": 100,
+        "enable_expand_content": false,
+        "expand_content_button": "See all Information",
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "reset_spacing": true
+      }
+    },
+    "featured_product_EMnyAz": {
+      "type": "featured-product",
+      "blocks": {
+        "product_badges_F4DEiy": {
+          "type": "_product-badges",
+          "name": "t:blocks.product.badge.name",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_title_cpNjw8": {
+          "type": "_product-title",
+          "settings": {
+            "show_vendor": false
+          },
+          "blocks": {}
+        },
+        "product_review_sold_NKPpnp": {
+          "type": "_product-review-sold",
+          "name": "t:blocks.product.review_and_sold.name",
+          "settings": {
+            "show_review": true,
+            "show_sold_products": true,
+            "sold": "",
+            "hours": ""
+          },
+          "blocks": {}
+        },
+        "product_price_N4ac3C": {
+          "type": "_product-price",
+          "settings": {},
+          "blocks": {}
+        },
+        "feature_product_description_nRgd8z": {
+          "type": "_feature-product-description",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_variant_picker_DkU7Bn": {
+          "type": "_product-variant-picker",
+          "name": "t:blocks.product.variant_picker.name",
+          "settings": {
+            "variant_type": "swatches",
+            "show_size_guide": false,
+            "size_guide_label": "Size guide",
+            "size_guide_page": ""
+          },
+          "blocks": {}
+        },
+        "product_buy_buttons_VcYteg": {
+          "type": "_product-buy-buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "show_wishlist": true,
+            "show_compare": true
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "product_badges_F4DEiy",
+        "product_title_cpNjw8",
+        "product_review_sold_NKPpnp",
+        "product_price_N4ac3C",
+        "feature_product_description_nRgd8z",
+        "product_variant_picker_DkU7Bn",
+        "product_buy_buttons_VcYteg"
+      ],
+      "custom_css": [
+        ".flex.flex-cols {--col-gap: 60px !important;}",
+        "@media (max-width: 768px) {.flex.flex-cols {--col-gap: 20px !important; }}"
+      ],
+      "name": "t:sections.featured-product.name",
+      "settings": {
+        "product": "1940-vintage-steel-midnight-blue",
+        "center": false,
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "desktop_media_width": 50,
+        "desktop_main_image_position": "left",
+        "desktop_layout": "thumbnail_left",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "image_with_text_overlay_mDLxhN": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_mmX3VF": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "BY SILO—COPENHAGEN",
+            "font_size": 12,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        },
+        "heading_8cQPJC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Collections",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 25
+          },
+          "blocks": {}
+        },
+        "description_p3cAwn": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "font_size": 14,
+            "font_weight": "body_weight",
+            "spacing_bottom": 40
+          },
+          "blocks": {}
+        },
+        "button_PikajD": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/echelon-watches",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "outline",
+            "spacing_bottom": 24
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_mmX3VF",
+        "heading_8cQPJC",
+        "description_p3cAwn",
+        "button_PikajD"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "",
+        "image": "shopify://shop_images/bg_27_1_078f3851-8de0-4225-9903-bba930f30988.jpg",
+        "image_behavior": "none",
+        "overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_height": 600,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-right",
+        "content_width": "fluid_container",
+        "content_max_width": 40,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": true,
+        "content_background": "#ffffff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_U8YRLh": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_mmPPGQ": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and get 10% off your first purchase"
+          }
+        },
+        "scrolling_text_PhQPjY": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "safe shopping—pay later with klarna"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_mmPPGQ",
+        "scrolling_text_PhQPjY"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-49e7c5a7-8d4c-4290-9688-d1e68db9475f",
+        "direction": "left",
+        "icon_between_item": "star",
+        "speed": 20,
+        "space_between_text": 50,
+        "font_size": 14,
+        "font_weight": "heading_weight",
+        "uppercase": true,
+        "use_heading_font": false,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "reset_spacing": true
+      }
+    },
+    "divider_pWErpJ": {
+      "type": "divider",
+      "settings": {
+        "section_width": "full_width",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "blog_posts_hNhLVh": {
+      "type": "blog-posts",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "The Blog",
+        "description": "<p>Provide you with useful knowledge about fashion trend.</p>",
+        "show_view_all": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "blog": "watch",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "show_category": true,
+        "show_author": true,
+        "show_date": true,
+        "show_comment_count": true,
+        "show_excerpt": true,
+        "content_alignment": "center",
+        "design": "default",
+        "items_to_show": 6,
+        "items_per_row": 3,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_4W9Gha": {
+      "type": "divider",
+      "settings": {
+        "section_width": "fluid_container",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "icon_box_jpThWc": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_tJPaqy": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_VigNaG": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the itemsare in undamaged condition.</p>"
+          }
+        },
+        "icon_box_wfYW8U": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we willsolve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_tJPaqy",
+        "icon_box_VigNaG",
+        "icon_box_wfYW8U"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 14,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_8KKtNU",
+    "featured_collection_rTQcYy",
+    "collection_list_TAkgkW",
+    "video_with_text_overlay_r6FtKX",
+    "rich_text_7gmgWB",
+    "featured_product_EMnyAz",
+    "image_with_text_overlay_mDLxhN",
+    "scrolling_text_U8YRLh",
+    "divider_pWErpJ",
+    "blog_posts_hNhLVh",
+    "divider_4W9Gha",
+    "icon_box_jpThWc"
+  ]
+}

@@ -1,0 +1,550 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "current": {
+    "purchase_code": "",
+    "favicon": "shopify://shop_images/Favicon.png",
+    "logo": "shopify://shop_images/logo_1.svg",
+    "desktop_logo_width": 82,
+    "fluid_container_width": 1410,
+    "rounded_corner": 15,
+    "spacing_desktop": 80,
+    "body_font_size": 15,
+    "body_font_weight": 400,
+    "subheading_font_weight": 700,
+    "heading_text_transform": "unset",
+    "heading_letter_spacing": "negative",
+    "menu_font": "heading_font",
+    "button_font": "heading_font",
+    "sale_badge_type": "percent",
+    "show_new": false,
+    "show_pre_order": true,
+    "pre_order_background": "#6a33d8",
+    "sold_out_background": "#757575",
+    "custom_badge_background": "#14854e",
+    "product_style": "standard",
+    "show_quick_view": false,
+    "show_compare": false,
+    "show_add_cart": true,
+    "product_alignment": "start",
+    "product_size": 15,
+    "product_truncation_title": "1",
+    "price_size": 15,
+    "show_vendor": false,
+    "show_secondary_image": true,
+    "product_image_ratio": "square",
+    "show_action_on_mobile": true,
+    "swatch_item_type": "color_swatches",
+    "search_type": "popup",
+    "enable_search_suggestion": true,
+    "popular_key_word": "noise-cancelling, portable, wireless",
+    "collection_suggestion": "accessories",
+    "show_search_price": true,
+    "show_message_when_remove": true,
+    "free_shipping_minimum": "150",
+    "choose_gift_wrap_product": "digital-gift-card",
+    "product_recommendations_heading": "You may also like...",
+    "show_on_cart_page": true,
+    "select_product_recommendations": [
+      "master-dynamic-mh40-headphones",
+      "lh75-active-noise-cancelling-headphones",
+      "wireless-active-noise-cancelling-headphones"
+    ],
+    "facebook": "#",
+    "instagram": "#",
+    "twitter": "",
+    "youtube": "#",
+    "tiktok": "#",
+    "pinterest": "#",
+    "vimeo": "",
+    "linkedin": "",
+    "whatsapp": "",
+    "scroll_animation": "slide-in",
+    "store_phone": "+1 (973) 435-3638",
+    "store_email": "info@fashionwomen.com",
+    "store_page": "our-store",
+    "label_refuse": "",
+    "page_terms_conditions": "term-and-conditions",
+    "rate_color": "#ea0606",
+    "sections": {
+      "custom-colors": {
+        "type": "custom-colors",
+        "blocks": {
+          "color_aQceXa": {
+            "type": "color",
+            "settings": {
+              "heading": "azure",
+              "color_code": ""
+            }
+          },
+          "color_FKrJda": {
+            "type": "color",
+            "settings": {
+              "heading": "Blue-Gray",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_70.svg"
+            }
+          },
+          "color_jFhgwN": {
+            "type": "color",
+            "settings": {
+              "heading": "Brown-Gray",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_71.svg"
+            }
+          },
+          "color_PAG4hQ": {
+            "type": "color",
+            "settings": {
+              "heading": "Black-Gray",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_72.svg"
+            }
+          },
+          "color_yx9aB8": {
+            "type": "color",
+            "settings": {
+              "heading": "Black",
+              "color_code": "#24272b"
+            }
+          },
+          "color_NNUmiT": {
+            "type": "color",
+            "settings": {
+              "heading": "Beige",
+              "color_code": "#d3c9b3"
+            }
+          },
+          "color_tPnjd9": {
+            "type": "color",
+            "settings": {
+              "heading": "Sky Blue",
+              "color_code": "#83a6c2"
+            }
+          },
+          "color_khkrij": {
+            "type": "color",
+            "settings": {
+              "heading": "Moss-green",
+              "color_code": "#6f725c"
+            }
+          },
+          "color_fxL9jp": {
+            "type": "color",
+            "settings": {
+              "heading": "Hot Pink",
+              "color_code": "#e89fa6"
+            }
+          },
+          "color_cRWwTJ": {
+            "type": "color",
+            "settings": {
+              "heading": "Gray-Sea Blue",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_73.svg"
+            }
+          },
+          "color_Ljrer6": {
+            "type": "color",
+            "settings": {
+              "heading": "Dark Black",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_74.svg"
+            }
+          },
+          "color_m8GPFi": {
+            "type": "color",
+            "settings": {
+              "heading": "Emerald-Black",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_75.svg"
+            }
+          },
+          "color_8hDnmG": {
+            "type": "color",
+            "settings": {
+              "heading": "Violet",
+              "color_code": "#958da1"
+            }
+          },
+          "color_yXXfRP": {
+            "type": "color",
+            "settings": {
+              "heading": "Orange-Black",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_76.svg"
+            }
+          },
+          "color_7Fw8Ma": {
+            "type": "color",
+            "settings": {
+              "heading": "Sea Blue-Black",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_78.svg"
+            }
+          },
+          "color_VEtQLN": {
+            "type": "color",
+            "settings": {
+              "heading": "Sea Blue-Gray",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_77.svg"
+            }
+          },
+          "color_UGyEEg": {
+            "type": "color",
+            "settings": {
+              "heading": "Beige-Brown",
+              "color_code": "",
+              "color_image": "shopify://shop_images/Group_79.svg"
+            }
+          },
+          "color_z6HXVD": {
+            "type": "color",
+            "settings": {
+              "heading": "Brown",
+              "color_code": "#9d6b50"
+            }
+          },
+          "color_bah4YH": {
+            "type": "color",
+            "settings": {
+              "heading": "Brown",
+              "color_code": "#9d6b50"
+            }
+          },
+          "color_7XaAP6": {
+            "type": "color",
+            "settings": {
+              "heading": "Light Beige",
+              "color_code": "#d3c9b3"
+            }
+          },
+          "color_Ad39nW": {
+            "type": "color",
+            "settings": {
+              "heading": "Gold",
+              "color_code": "#d4b99b"
+            }
+          }
+        },
+        "block_order": [
+          "color_aQceXa",
+          "color_FKrJda",
+          "color_jFhgwN",
+          "color_PAG4hQ",
+          "color_yx9aB8",
+          "color_NNUmiT",
+          "color_tPnjd9",
+          "color_khkrij",
+          "color_fxL9jp",
+          "color_cRWwTJ",
+          "color_Ljrer6",
+          "color_m8GPFi",
+          "color_8hDnmG",
+          "color_yXXfRP",
+          "color_7Fw8Ma",
+          "color_VEtQLN",
+          "color_UGyEEg",
+          "color_z6HXVD",
+          "color_bah4YH",
+          "color_7XaAP6",
+          "color_Ad39nW"
+        ],
+        "settings": {}
+      },
+      "product-quickview": {
+        "type": "product-quickview",
+        "blocks": {
+          "badges_NhM4GM": {
+            "type": "_product-badges",
+            "settings": {}
+          },
+          "title_txJBrx": {
+            "type": "_product-title",
+            "settings": {
+              "show_vendor": false
+            }
+          },
+          "rate_QwRHyp": {
+            "type": "_review-quickview",
+            "settings": {}
+          },
+          "price_NNg9B8": {
+            "type": "_product-price",
+            "settings": {}
+          },
+          "description_pKXRJa": {
+            "type": "_product-short-description",
+            "settings": {}
+          },
+          "variant_picker_MQYkTJ": {
+            "type": "_product-variant-picker",
+            "settings": {}
+          },
+          "buy_buttons_pDYNX9": {
+            "type": "_product-buy-buttons",
+            "settings": {
+              "show_dynamic_checkout": true
+            }
+          }
+        },
+        "block_order": [
+          "badges_NhM4GM",
+          "title_txJBrx",
+          "rate_QwRHyp",
+          "price_NNg9B8",
+          "description_pKXRJa",
+          "variant_picker_MQYkTJ",
+          "buy_buttons_pDYNX9"
+        ],
+        "settings": {}
+      },
+      "mobile-navigation-bar": {
+        "type": "mobile-navigation-bar",
+        "settings": {}
+      },
+      "fake-order": {
+        "type": "fake-order",
+        "settings": {
+          "show_fake_order": false,
+          "disable_mobile": false,
+          "fake_product": [],
+          "fake_user": "Jonson (California) | Tony (Texas) | Bruno (New York) | Eren (Ohio) | Lauren (Washington) | Flortino (California) | Blue (Ohio)",
+          "text_verify": "Verify",
+          "delay_time": "5000",
+          "display_time": "6000"
+        }
+      },
+      "top-search": {
+        "type": "top-search",
+        "settings": {}
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "14060646107696862457": {
+        "type": "shopify://apps/judge-me-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": false,
+        "settings": {}
+      }
+    },
+    "color_schemes": {
+      "default": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#444444",
+          "heading_color": "#111111",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9": {
+        "settings": {
+          "background": "#111111",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#ffffff",
+          "heading_color": "#ffffff",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#111111",
+          "btn_primary_hover_background": "#ffffff",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904": {
+        "settings": {
+          "background": "#253230",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#f3fc81",
+          "heading_color": "#f3fc81",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-e2e1f06e-7931-47e8-8ab9-b03125f156a1": {
+        "settings": {
+          "background": "#1d2f2f",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#ffffff",
+          "heading_color": "#111111",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-cad2a0ec-e8e4-4844-b669-ed3f593863ca": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#ffffff",
+          "heading_color": "#ffffff",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#111111",
+          "btn_primary_hover_background": "#ffffff",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#ffffff",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-54de4024-a2dd-43af-8a6e-53842b692863": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#111111",
+          "heading_color": "#111111",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-25500afe-f810-44c8-b7cd-8bc90ff950d9": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#444444",
+          "heading_color": "#111111",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-9cfc3af7-a794-49ce-b80d-e06b99df04ea": {
+        "settings": {
+          "background": "#1d2f2f",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#ffffff",
+          "heading_color": "#ffffff",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-3448b128-d60b-458c-afd7-3567c63aba95": {
+        "settings": {
+          "background": "#253230",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#f3fc81",
+          "heading_color": "#f3fc81",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      },
+      "scheme-3c376871-4978-462b-aa78-be06bb77863d": {
+        "settings": {
+          "background": "#f5f5f5",
+          "background_gradient": "",
+          "primary_color": "#d0473e",
+          "text_color": "#444444",
+          "heading_color": "#111111",
+          "border_color": "#ebebeb",
+          "btn_primary_color": "#ffffff",
+          "btn_primary_background": "#111111",
+          "btn_primary_gradient": "",
+          "btn_primary_hover_color": "#ffffff",
+          "btn_primary_hover_background": "#111111",
+          "btn_primary_hover_background_gradient": "",
+          "btn_outline_color": "#111111",
+          "btn_outline_border_color": "#111111",
+          "button_link_color": "#111111",
+          "button_link_hover_color": "#111111"
+        }
+      }
+    }
+  },
+  "presets": {
+    "Default": {}
+  },
+  "platform_customizations": {
+    "custom_css": [
+      ".product__badges-inner {font-weight: 500;}"
+    ]
+  }
+}

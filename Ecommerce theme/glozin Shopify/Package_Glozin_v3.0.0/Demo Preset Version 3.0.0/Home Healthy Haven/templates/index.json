@@ -1,0 +1,1008 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "video_with_text_overlay_KqtxPm": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "subheading_CyqTqE": {
+          "type": "subheading",
+          "name": "t:sections.all.contents.subheading.label",
+          "settings": {
+            "subheading": "ONLY SELL ONLINE!",
+            "font_size": 13,
+            "font_weight": "subheading_weight",
+            "uppercase": true,
+            "spacing_bottom": 13
+          },
+          "blocks": {}
+        },
+        "heading_at9Vjj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Under $5.00<br>\nPure Organic—Vegan",
+            "font_size": 50,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 15
+          },
+          "blocks": {}
+        },
+        "button_4W9NDg": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/fresh-vegetables",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_CyqTqE",
+        "heading_at9Vjj",
+        "button_4W9NDg"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_local": "",
+        "video_poster": "shopify://shop_images/video-organic.jpg",
+        "overlay_opacity": 0,
+        "image_height": "custom",
+        "desktop_height": 600,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "left",
+        "content_position": "bottom-left",
+        "content_width": "full_width",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "left",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_TRwJBD": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_ACjiqA": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>You will love at great low prices.</p>"
+          }
+        },
+        "icon_box_RLNr9a": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Within 15 days for an exchange.</p>"
+          }
+        },
+        "icon_box_Jaj9np": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "payment",
+            "custom_svg": "",
+            "heading": "Flexible Payment",
+            "description": "<p>Pay with multiple credit cards.</p>"
+          }
+        },
+        "icon_box_tj4DJd": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>Outstanding premium support.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_ACjiqA",
+        "icon_box_RLNr9a",
+        "icon_box_Jaj9np",
+        "icon_box_tj4DJd"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 6,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_VmEYkJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_r7aTxN": {
+          "type": "collection",
+          "settings": {
+            "collection": "meat-and-eggs",
+            "collection_title": ""
+          }
+        },
+        "collection_FUAzK4": {
+          "type": "collection",
+          "settings": {
+            "collection": "biscuits-snack",
+            "collection_title": ""
+          }
+        },
+        "collection_kUA3MH": {
+          "type": "collection",
+          "settings": {
+            "collection": "healthy-drinks",
+            "collection_title": ""
+          }
+        },
+        "collection_ctTBpd": {
+          "type": "collection",
+          "settings": {
+            "collection": "fresh-vegetables",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_r7aTxN",
+        "collection_FUAzK4",
+        "collection_kUA3MH",
+        "collection_ctTBpd"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "items_per_row": 4,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "design": "morden",
+        "collection_information_position": "overlay_image",
+        "text_alignment": "left",
+        "show_product_count": true,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 22,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 185,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_aEM4AW": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Today's Popular Picks",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "fresh-vegetables",
+        "items_to_show": 5,
+        "items_per_row": 5,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_ccKdzV": {
+      "type": "multi-content",
+      "blocks": {
+        "group_text_R7m7Ry": {
+          "type": "_group-text",
+          "name": "t:blocks.names.text",
+          "settings": {
+            "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+            "content_width": "50%",
+            "content_alignment": "center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "heading_AapzGE": {
+              "type": "heading",
+              "settings": {
+                "heading": "Best Choice<br> Plant—Based Food",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "text_VhRcMB": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Organically grown tomatoes are vine-ripened under the Italian sun, allowing their full, <br/>rich flavour to develop. Nature left to do what it does best. They’re then peeled, <br/>chopped and packed with tomato juice.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 40
+              },
+              "blocks": {}
+            },
+            "button_k7PWTF": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Get at Only $58.00",
+                "first_button_link": "shopify://collections/fresh-vegetables",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_AapzGE",
+            "text_VhRcMB",
+            "button_k7PWTF"
+          ]
+        },
+        "group_media_content_tYT4X3": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/organic-banner-1.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_text_R7m7Ry",
+        "group_media_content_tYT4X3"
+      ],
+      "custom_css": [
+        ".sec__content {--padding-block: 40;}",
+        ".sec__content-inner {justify-content: center; text-align: center; border-radius: 0;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "default",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 0,
+        "equal_height_adjustment": true,
+        "vertical_align": "start",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_U3mttg": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_Bmp7bG": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Unlimited delivery for only $7.59"
+          }
+        },
+        "scrolling_text_7defWk": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Specials up to 50% Off!"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_Bmp7bG",
+        "scrolling_text_7defWk"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-dc77e3e1-6bc1-48ca-85a6-3765dd1868a4",
+        "direction": "left",
+        "icon_between_item": "unset",
+        "speed": 13,
+        "space_between_text": 60,
+        "font_size": 40,
+        "font_weight": "subheading_weight",
+        "uppercase": false,
+        "use_heading_font": true,
+        "padding_top": 66,
+        "padding_bottom": 69,
+        "reset_spacing": true
+      }
+    },
+    "multi_content_jaHBM8": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_rkBFcH": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-d559ad3c-b071-43fa-a081-6341e5fbde8e",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-1.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "below",
+            "content_alignment": "center",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_fAGp6p": {
+              "type": "heading",
+              "settings": {
+                "heading": "Potato Snacks—Save $5.00",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 9
+              },
+              "blocks": {}
+            },
+            "text_PDnQVM": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Save 50% on order more than $5.00. Delivery in 1 days. Apply for the first 1k Customers.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_hUzt4A": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/biscuits-snack",
+                "first_button_type": "outline",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_fAGp6p",
+            "text_PDnQVM",
+            "button_hUzt4A"
+          ]
+        },
+        "group_media_content_HHA8VW": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-1619d6f9-bace-420b-b768-08a7d1be2f79",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-2.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "below",
+            "content_alignment": "center",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_tTeAMX": {
+              "type": "heading",
+              "settings": {
+                "heading": "Butter Sauce—Save $3.99",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 9
+              },
+              "blocks": {}
+            },
+            "text_8zXGRg": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Save 50% on order more than $59. Delivery in 1 days. Apply for the first 1k Customers.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_6kzVMM": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/biscuits-snack",
+                "first_button_type": "outline",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_tTeAMX",
+            "text_8zXGRg",
+            "button_6kzVMM"
+          ]
+        },
+        "group_media_content_QqD9QJ": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-1619d6f9-bace-420b-b768-08a7d1be2f79",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-3.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "below",
+            "content_alignment": "center",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_feNRPP": {
+              "type": "heading",
+              "settings": {
+                "heading": "Fresh Pork—Only Each $5.00",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 9
+              },
+              "blocks": {}
+            },
+            "text_barGc9": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Save 10% on order more than $5.00. Delivery in 1 days. Apply for the first 1k Customers.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_bCV9ax": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/meat-and-eggs",
+                "first_button_type": "outline",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_feNRPP",
+            "text_barGc9",
+            "button_bCV9ax"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_rkBFcH",
+        "group_media_content_HHA8VW",
+        "group_media_content_QqD9QJ"
+      ],
+      "custom_css": [
+        ".section__block-inner,.swiper-slide-inner {border-radius: var(--rounded-radius); overflow: hidden;}",
+        ".banner__media {border-radius: 0;}",
+        "@media (max-width: 768px) {.sec__content-btn {--btn-padding-x: 30px; }}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": false,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_y7UY94": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Customer Favorites",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "healthy-drinks",
+        "items_to_show": 5,
+        "items_per_row": 5,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_iUHEBr": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_9H9ycT": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-4.jpg",
+            "image_link": "shopify://collections/meat-and-eggs",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_yENnG4": {
+              "type": "heading",
+              "settings": {
+                "heading": "Under $7.00 <br>Pure Organic—Vegan",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_dJMm8B": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/meat-and-eggs",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_yENnG4",
+            "button_dJMm8B"
+          ]
+        },
+        "group_media_content_L6CRPm": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-5.jpg",
+            "image_link": "shopify://collections/meat-and-eggs",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_KqV9nH": {
+              "type": "heading",
+              "settings": {
+                "heading": "Under $5.00 <br>Super High—Protein",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_BG6GHi": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/meat-and-eggs",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_KqV9nH",
+            "button_BG6GHi"
+          ]
+        },
+        "group_media_content_PL8EE4": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-6.jpg",
+            "image_link": "shopify://collections/healthy-drinks",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_FUXAtE": {
+              "type": "heading",
+              "settings": {
+                "heading": "Under $15.00 <br>Pure Organic—Drinks",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_XBFfDN": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/healthy-drinks",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_FUXAtE",
+            "button_XBFfDN"
+          ]
+        },
+        "group_media_content_CVjQEN": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/banner-organic-7.jpg",
+            "image_link": "shopify://collections/fresh-vegetables",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "heading_CPiMW8": {
+              "type": "heading",
+              "settings": {
+                "heading": "Under $55.00 <br>Best Choice—Meat",
+                "font_size": 28,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_6wQNq4": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/fresh-vegetables",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_CPiMW8",
+            "button_6wQNq4"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_9H9ycT",
+        "group_media_content_L6CRPm",
+        "group_media_content_PL8EE4",
+        "group_media_content_CVjQEN"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": false,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_GwkhEj": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_BF4QfM": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-1.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=7"
+          }
+        },
+        "instagram_manual_upload_RQantq": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-2.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=6"
+          }
+        },
+        "instagram_manual_upload_wQBcxc": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-3.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=5"
+          }
+        },
+        "instagram_manual_upload_mbA6fi": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-4.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=4"
+          }
+        },
+        "instagram_manual_upload_ywQJdK": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-5.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=3"
+          }
+        },
+        "instagram_manual_upload_yNXXVq": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-6.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=2"
+          }
+        },
+        "instagram_manual_upload_6J7Laj": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/organic-insta-7.jpg",
+            "link": "https://www.instagram.com/p/C8JopcDPapr/?next=%2F&img_index=1"
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_BF4QfM",
+        "instagram_manual_upload_RQantq",
+        "instagram_manual_upload_wQBcxc",
+        "instagram_manual_upload_mbA6fi",
+        "instagram_manual_upload_ywQJdK",
+        "instagram_manual_upload_yNXXVq",
+        "instagram_manual_upload_6J7Laj"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "Shop by Gram",
+        "description": "<p>Inspire and let yourself be inspired, from one unique fashion to another.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "display_mode": "carousel",
+        "items_per_row": 7,
+        "column_gap": 10,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "video_with_text_overlay_KqtxPm",
+    "icon_box_TRwJBD",
+    "collection_list_VmEYkJ",
+    "featured_collection_aEM4AW",
+    "multi_content_ccKdzV",
+    "scrolling_text_U3mttg",
+    "multi_content_jaHBM8",
+    "featured_collection_y7UY94",
+    "multi_content_iUHEBr",
+    "instagram_GwkhEj"
+  ]
+}

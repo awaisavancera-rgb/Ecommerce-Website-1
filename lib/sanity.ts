@@ -51,6 +51,21 @@ export async function getHomePage() {
   );
 }
 
+// Fetch global product page template
+export async function getGlobalProductTemplate() {
+  return client.fetch(
+    `*[_type == "productPage"][0]{
+      _id,
+      title,
+      sections[]{
+        _type,
+        _key,
+        ...
+      }
+    }`
+  );
+}
+
 // Fetch product page
 export async function getProductPage(slug: string) {
   return client.fetch(
@@ -66,6 +81,8 @@ export async function getProductPage(slug: string) {
     { slug }
   );
 }
+
+
 
 // Fetch collection page
 export async function getCollectionPage(slug: string) {
@@ -219,6 +236,7 @@ export async function getProduct(slug: string) {
       specifications,
       badges,
       "collection": *[_type == "collection" && references(^._id)][0]{
+        "title": title,
         "slug": slug.current
       },
       relatedProducts[]->{

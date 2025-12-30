@@ -1,0 +1,1065 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "multi_content_8ghWUb": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_LyYVnW": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Coffee-banner11.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_h63eEW": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 50% Limited edition",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "heading_XVEmgM": {
+              "type": "heading",
+              "settings": {
+                "heading": "Elite Gesha Beans",
+                "font_size": 50,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 24
+              },
+              "blocks": {}
+            },
+            "button_aVfJYx": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Collection",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_h63eEW",
+            "heading_XVEmgM",
+            "button_aVfJYx"
+          ]
+        },
+        "group_media_content_kpyUjA": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Coffee-banner12.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_Lcp4wp": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "HOT DEAL—SINGLE ORIGIN",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "heading_8LFfeM": {
+              "type": "heading",
+              "settings": {
+                "heading": "Top—Guatemala",
+                "font_size": 50,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 24
+              },
+              "blocks": {}
+            },
+            "button_ePzCML": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Collection",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_Lcp4wp",
+            "heading_8LFfeM",
+            "button_ePzCML"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_LyYVnW",
+        "group_media_content_kpyUjA"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_VmEYkJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_r7aTxN": {
+          "type": "collection",
+          "settings": {
+            "collection": "whole-beans",
+            "collection_image": "shopify://shop_images/Coffee-cate1.png",
+            "collection_title": ""
+          }
+        },
+        "collection_FUAzK4": {
+          "type": "collection",
+          "settings": {
+            "collection": "ground-coffee",
+            "collection_image": "shopify://shop_images/Coffee-cate2.png",
+            "collection_title": ""
+          }
+        },
+        "collection_kUA3MH": {
+          "type": "collection",
+          "settings": {
+            "collection": "bar-tools",
+            "collection_image": "shopify://shop_images/Coffee-cate3.png",
+            "collection_title": ""
+          }
+        },
+        "collection_ctTBpd": {
+          "type": "collection",
+          "settings": {
+            "collection": "tasting-combo",
+            "collection_image": "shopify://shop_images/Coffee-cate4.png",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_r7aTxN",
+        "collection_FUAzK4",
+        "collection_kUA3MH",
+        "collection_ctTBpd"
+      ],
+      "custom_css": [
+        "@media (min-width: 1200px) {.container {max-width: 970px; }}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Exclusive Collection",
+        "description": "<p>Discover new favorites with our bold selection—energy meets elegance.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "items_per_row": 4,
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "design": "default",
+        "collection_information_position": "below_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 185,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_VKpANP": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Popular Picks",
+        "description": "Boldly different—exceptional quality and an unforgettable experience.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "ground-coffee",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 10,
+        "reset_spacing": false
+      }
+    },
+    "featured_product_kTATkM": {
+      "type": "featured-product",
+      "blocks": {
+        "product_badges_8azNih": {
+          "type": "_product-badges",
+          "name": "t:blocks.product.badge.name",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_title_F6W7Ux": {
+          "type": "_product-title",
+          "settings": {
+            "show_vendor": false
+          },
+          "blocks": {}
+        },
+        "product_price_89gmJm": {
+          "type": "_product-price",
+          "settings": {},
+          "blocks": {}
+        },
+        "feature_product_description_inDqN9": {
+          "type": "_feature-product-description",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_variant_picker_f36ykV": {
+          "type": "_product-variant-picker",
+          "name": "t:blocks.product.variant_picker.name",
+          "settings": {
+            "variant_type": "dropdown",
+            "show_size_guide": false,
+            "size_guide_label": "Size guide",
+            "size_guide_page": ""
+          },
+          "blocks": {}
+        },
+        "product_buy_buttons_bX6VUQ": {
+          "type": "_product-buy-buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "show_wishlist": false,
+            "show_compare": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "product_badges_8azNih",
+        "product_title_F6W7Ux",
+        "product_price_89gmJm",
+        "feature_product_description_inDqN9",
+        "product_variant_picker_f36ykV",
+        "product_buy_buttons_bX6VUQ"
+      ],
+      "custom_css": [
+        ".product-detail__information {padding: 0 20px; max-width: 560px; margin: auto; text-align: center;}",
+        ".col-md-w-custom {padding: 0 10px;}",
+        ".card-product-price,.product-detail__information .product__badges {justify-content: center;}"
+      ],
+      "name": "t:sections.featured-product.name",
+      "settings": {
+        "product": "sulladjah-ethiopia-abana-coffee",
+        "center": false,
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "desktop_media_width": 50,
+        "desktop_main_image_position": "left",
+        "desktop_layout": "thumbnail_left",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_9EHkQQ": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_YMjUtj": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Coffee-banner13.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_eLedey": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Don’t Miss This Deal!",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_HNnQQy": {
+              "type": "heading",
+              "settings": {
+                "heading": "Two For One",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 24
+              },
+              "blocks": {}
+            },
+            "button_KNxy7L": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_eLedey",
+            "heading_HNnQQy",
+            "button_KNxy7L"
+          ]
+        },
+        "group_media_content_3RMydF": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Coffee-banner14.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_bzXtdg": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Only Available Today!",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_a3nXBe": {
+              "type": "heading",
+              "settings": {
+                "heading": "Get 10% Off",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 24
+              },
+              "blocks": {}
+            },
+            "button_7AM7yn": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_bzXtdg",
+            "heading_a3nXBe",
+            "button_7AM7yn"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_YMjUtj",
+        "group_media_content_3RMydF"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_TRwJBD": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_ACjiqA": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs<br/> and duties taxes included.</p>"
+          }
+        },
+        "icon_box_RLNr9a": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the items<br/> are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_tj4DJd": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will<br/> solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_ACjiqA",
+        "icon_box_RLNr9a",
+        "icon_box_tj4DJd"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 10,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_4W3aHi": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_BPrTgW": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "100%",
+            "media_type": "video",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_local": "",
+            "video_poster": "shopify://shop_images/Coffee-banner15.jpg",
+            "autoplay": true,
+            "video_ratio": "adapt",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_q8yhnw": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Latest Collection",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": true,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_PtJLxk": {
+              "type": "heading",
+              "settings": {
+                "heading": "Brew In. Sip.<br> Savor The Aroma.",
+                "font_size": 60,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_CVMeQ9": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Collection",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_q8yhnw",
+            "heading_PtJLxk",
+            "button_CVMeQ9"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_BPrTgW"
+      ],
+      "custom_css": [
+        ".sec__content-inner {text-align: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 30,
+        "equal_height_adjustment": false,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_U3mttg": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_Bmp7bG": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and get 10% off your first purchase"
+          }
+        },
+        "scrolling_text_7defWk": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Great-free returns product within 10 days"
+          }
+        },
+        "scrolling_text_PtA9FE": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and get 10% off your first purchase"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_Bmp7bG",
+        "scrolling_text_7defWk",
+        "scrolling_text_PtA9FE"
+      ],
+      "custom_css": [
+        ".animation-marquee {color: var(--color-heading);}"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "default",
+        "direction": "left",
+        "icon_between_item": "star",
+        "speed": 20,
+        "space_between_text": 50,
+        "font_size": 14,
+        "font_weight": "heading_weight",
+        "uppercase": false,
+        "use_heading_font": true,
+        "padding_top": 25,
+        "padding_bottom": 25,
+        "reset_spacing": true
+      }
+    },
+    "divider_xPQYgr": {
+      "type": "divider",
+      "settings": {
+        "section_width": "stretch_width",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_rQxnr9": {
+      "type": "featured-collection",
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "whole-beans",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 10,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_P7TULk": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_yHeGzQ": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Coffee-banner16.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        },
+        "group_text_MrgeRr": {
+          "type": "_group-text",
+          "name": "t:blocks.names.text",
+          "settings": {
+            "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+            "content_width": "50%",
+            "content_alignment": "center",
+            "vertical_align": "start",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "icon_cFQEKY": {
+              "type": "icon",
+              "name": "t:blocks.names.icon",
+              "settings": {
+                "icon_size": 70,
+                "icon_image": "shopify://shop_images/coffee-icon.svg",
+                "icon_svg": "none",
+                "custom_svg": "",
+                "spacing_bottom": 40
+              },
+              "blocks": {}
+            },
+            "subheading_KgPNHb": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Glozin SOULS",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "heading_9GXbaa": {
+              "type": "heading",
+              "settings": {
+                "heading": "Our Core Values",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 24
+              },
+              "blocks": {}
+            },
+            "text_wbGn8R": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Our sustainability program, reflects our dedication to promoting thoughtful consumption for a harmonious environment. Crafted from discarded scraps, each object embodies our commitment to a harmonious environment.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 40
+              },
+              "blocks": {}
+            },
+            "button_44C9Qh": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Collection",
+                "first_button_link": "shopify://collections/ground-coffee",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "icon_cFQEKY",
+            "subheading_KgPNHb",
+            "heading_9GXbaa",
+            "text_wbGn8R",
+            "button_44C9Qh"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_yHeGzQ",
+        "group_text_MrgeRr"
+      ],
+      "custom_css": [
+        ".sec__content-inner {text-align: center; justify-content: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 30,
+        "reset_spacing": false
+      }
+    },
+    "product_testimonials_KNN6XE": {
+      "type": "product-testimonials",
+      "blocks": {
+        "testimonials_items_FQz4eH": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>An amazing coffee, smooth and rich in flavor. The Juicy Grape Colombian Coffee is perfectly balanced, and I couldn't be happier with my purchase.</p>",
+            "select_product": "juicy-grape-colombia-coffee",
+            "author_name": "Algistino Lionel."
+          }
+        },
+        "testimonials_items_taknUR": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>Great experience ordering from home with fast delivery. The coffee tastes incredible and the customer support is always helpful and responsive.</p>",
+            "select_product": "full-city-blend-signature-coffee",
+            "author_name": "Susan Gibson."
+          }
+        },
+        "testimonials_items_RV8Jjg": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>Absolutely love how convenient it is to order everything I need from the comfort of my home. The delivery was incredibly fast and the coffee tastes amazing...</p>",
+            "select_product": "gesha-spirits-colombia-coffee",
+            "author_name": "Marie-Gosée H."
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_items_FQz4eH",
+        "testimonials_items_taknUR",
+        "testimonials_items_RV8Jjg"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Customer Say!",
+        "description": "<p>Customers love our products and we always strive to please them all.</p>",
+        "header_alignment": "center",
+        "header_size": "medium",
+        "design": "default",
+        "show_image": false,
+        "show_verified_buyer": true,
+        "img_position": "left",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "img_width": 35,
+        "framed": true,
+        "rate_color": "#ff9c05",
+        "items_per_row": 3,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": true,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_JkneM4": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_B3HkXd": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins1.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        },
+        "instagram_manual_upload_EBN4Em": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins2.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        },
+        "instagram_manual_upload_6nHfF3": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins3.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        },
+        "instagram_manual_upload_DXGEwq": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins4.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        },
+        "instagram_manual_upload_ETNdRQ": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins5.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        },
+        "instagram_manual_upload_7Yx6PE": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins6.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        },
+        "instagram_manual_upload_hxkyic": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Coffee-ins7.jpg",
+            "link": "https://www.instagram.com/transcendencecoffee/"
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_B3HkXd",
+        "instagram_manual_upload_EBN4Em",
+        "instagram_manual_upload_6nHfF3",
+        "instagram_manual_upload_DXGEwq",
+        "instagram_manual_upload_ETNdRQ",
+        "instagram_manual_upload_7Yx6PE",
+        "instagram_manual_upload_hxkyic"
+      ],
+      "name": "t:sections.instagram.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "Shop by Gram",
+        "description": "<p>Explore and be amazed, from one incredible coffee experience to the next.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "display_mode": "carousel",
+        "items_per_row": 7,
+        "column_gap": 10,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": true,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "multi_content_8ghWUb",
+    "collection_list_VmEYkJ",
+    "featured_collection_VKpANP",
+    "featured_product_kTATkM",
+    "multi_content_9EHkQQ",
+    "icon_box_TRwJBD",
+    "multi_content_4W3aHi",
+    "scrolling_text_U3mttg",
+    "divider_xPQYgr",
+    "featured_collection_rQxnr9",
+    "multi_content_P7TULk",
+    "product_testimonials_KNN6XE",
+    "instagram_JkneM4"
+  ]
+}

@@ -1,0 +1,959 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "multi_content_HFa877": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_tXde36": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/kid-banner11.jpg",
+            "image_link": "shopify://collections/baby-clothes",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 50,
+            "content_padding_inline": 20,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_JBpMDX": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 30—50% TEDDY",
+                "font_size": 14,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_RxRxxb": {
+              "type": "heading",
+              "settings": {
+                "heading": "Interactive Play",
+                "font_size": 50,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_aiYRwz": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/baby-clothes",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_JBpMDX",
+            "heading_RxRxxb",
+            "button_aiYRwz"
+          ]
+        },
+        "group_media_content_wGqgCG": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/kid-banner12.jpg",
+            "image_link": "shopify://collections/newborn-toys",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 50,
+            "content_padding_inline": 20,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_V9nyjw": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 30—50% SWEATERS",
+                "font_size": 14,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_PxAMXR": {
+              "type": "heading",
+              "settings": {
+                "heading": "Colour Spotlight",
+                "font_size": 50,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_PtBAQX": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/newborn-toys",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_V9nyjw",
+            "heading_PxAMXR",
+            "button_PtBAQX"
+          ]
+        },
+        "group_media_content_WzizaJ": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/kid-banner13.jpg",
+            "image_link": "shopify://collections/kids-toys",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 50,
+            "content_padding_inline": 20,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_b67KH4": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 30—50% BABY TOYS",
+                "font_size": 14,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_fTgYxb": {
+              "type": "heading",
+              "settings": {
+                "heading": "Creative Playtime",
+                "font_size": 50,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_GJXfBC": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/kids-toys",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_b67KH4",
+            "heading_fTgYxb",
+            "button_GJXfBC"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_tXde36",
+        "group_media_content_wGqgCG",
+        "group_media_content_WzizaJ"
+      ],
+      "custom_css": [
+        ".sec__content-heading {line-height: 1;}",
+        ".sec__content-subheading {font-weight: 700;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 10,
+        "equal_height_adjustment": false,
+        "vertical_align": "start",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 40,
+        "reset_spacing": true
+      }
+    },
+    "collection_list_YhQXXK": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_wWJi8r": {
+          "type": "collection",
+          "settings": {
+            "collection": "boys-clothes",
+            "collection_image": "shopify://shop_images/kid_toy-cate-1-min.png",
+            "collection_title": ""
+          }
+        },
+        "collection_hTjWDL": {
+          "type": "collection",
+          "settings": {
+            "collection": "newborn-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cate-2-min.png",
+            "collection_title": ""
+          }
+        },
+        "collection_gDzAzc": {
+          "type": "collection",
+          "settings": {
+            "collection": "baby-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cate-3-min.png",
+            "collection_title": ""
+          }
+        },
+        "collection_ML8gUd": {
+          "type": "collection",
+          "settings": {
+            "collection": "kids-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cate-4-min.png",
+            "collection_title": ""
+          }
+        },
+        "collection_z93rEW": {
+          "type": "collection",
+          "settings": {
+            "collection": "christmas-gift",
+            "collection_image": "shopify://shop_images/kid_toy-cate-5-min.png",
+            "collection_title": ""
+          }
+        },
+        "collection_ecdzEp": {
+          "type": "collection",
+          "settings": {
+            "collection": "all-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cate-6-min.png",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_wWJi8r",
+        "collection_hTjWDL",
+        "collection_gDzAzc",
+        "collection_ML8gUd",
+        "collection_z93rEW",
+        "collection_ecdzEp"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "default",
+        "heading": "Category Highlights",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "items_per_row": 6,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 3,
+        "design": "morden",
+        "collection_information_position": "below_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 15,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 185,
+        "padding_top": 35,
+        "padding_bottom": 60,
+        "reset_spacing": true
+      }
+    },
+    "products_grid_RiFymA": {
+      "type": "products-grid",
+      "custom_css": [],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Popular Picks",
+        "description": "Express your style with our standout collection—fashion meets sophistication.",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "collection": "baby-toys",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "column_gap": 20,
+        "rows_on_desktop": 2,
+        "action_with_additional_products": "view_all",
+        "button_label": "",
+        "show_banner": false,
+        "sticky_banner": false,
+        "banner_width": 30,
+        "position": "left",
+        "banner_type": "image",
+        "video_url": "",
+        "banner_text_color": "",
+        "banner_heading": "",
+        "banner_subheading": "",
+        "banner_description": "",
+        "banner_button_label": "",
+        "banner_link": "",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "image_with_text_overlay_bdbHi9": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_qPaXKk": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "BY SILO—COPENHAGEN",
+            "font_size": 12,
+            "font_weight": "heading_weight",
+            "uppercase": true,
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        },
+        "heading_ewUF3w": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Collections",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 20
+          },
+          "blocks": {}
+        },
+        "description_yjDqdQ": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "font_size": 15,
+            "font_weight": "body_weight",
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "button_bw7DMC": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/christmas-gift",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "subheading_qPaXKk",
+        "heading_ewUF3w",
+        "description_yjDqdQ",
+        "button_bw7DMC"
+      ],
+      "custom_css": [
+        ".sec__content-subheading {font-weight: 700; --heading-weight: 700;}"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "image": "shopify://shop_images/kid_toy-banner-4-min.jpg",
+        "image_behavior": "none",
+        "overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_height": 600,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-left",
+        "content_width": "fluid_container",
+        "content_max_width": 40,
+        "content_padding_block": 40,
+        "content_padding_inline": 0,
+        "show_content_background": true,
+        "content_background": "#ffffff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "left",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_Ky8AkG": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_fbktBm": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and Get 10% Off Your First Purchase"
+          }
+        },
+        "scrolling_text_z7HBgW": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Fast—Free Packing and Shipping"
+          }
+        },
+        "scrolling_text_E3zUF9": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Safe Shopping—Pay Later With Klarna"
+          }
+        },
+        "scrolling_text_UwrFBk": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Sign Up For Sale Off Your First Order"
+          }
+        },
+        "scrolling_text_wLj67U": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Returns Extended To 30 Days"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_fbktBm",
+        "scrolling_text_z7HBgW",
+        "scrolling_text_E3zUF9",
+        "scrolling_text_UwrFBk",
+        "scrolling_text_wLj67U"
+      ],
+      "custom_css": [
+        ".animation-marquee {color: var(--color-heading);}"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "default",
+        "direction": "left",
+        "icon_between_item": "petal",
+        "speed": 20,
+        "space_between_text": 50,
+        "font_size": 15,
+        "font_weight": "heading_weight",
+        "uppercase": false,
+        "use_heading_font": false,
+        "padding_top": 22,
+        "padding_bottom": 22,
+        "reset_spacing": true
+      }
+    },
+    "divider_BhHaXV": {
+      "type": "divider",
+      "settings": {
+        "section_width": "stretch_width",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "collection_list_TfAyeC": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_nDAxxy": {
+          "type": "collection",
+          "settings": {
+            "collection": "best-sellers",
+            "collection_image": "shopify://shop_images/kid_toy-banner-5-min.jpg",
+            "collection_title": ""
+          }
+        },
+        "collection_QdVLMT": {
+          "type": "collection",
+          "settings": {
+            "collection": "new-arrivals",
+            "collection_image": "shopify://shop_images/kid_toy-banner-6-min.jpg",
+            "collection_title": ""
+          }
+        },
+        "collection_33d7Va": {
+          "type": "collection",
+          "settings": {
+            "collection": "kids-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cate-7-min.jpg",
+            "collection_title": "Toys & Teddy"
+          }
+        },
+        "collection_Pih84C": {
+          "type": "collection",
+          "settings": {
+            "collection": "baby-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cate-8-min.jpg",
+            "collection_title": "Accessories"
+          }
+        },
+        "collection_KppTzd": {
+          "type": "collection",
+          "settings": {
+            "collection": "christmas-gift",
+            "collection_image": "shopify://shop_images/kid_toy-cat9.jpg",
+            "collection_title": "Most Popular"
+          }
+        },
+        "collection_E7MQrn": {
+          "type": "collection",
+          "settings": {
+            "collection": "kids-toys",
+            "collection_image": "shopify://shop_images/kid_toy-cat10.jpg",
+            "collection_title": "Baby Gift Sets"
+          }
+        }
+      },
+      "block_order": [
+        "collection_nDAxxy",
+        "collection_QdVLMT",
+        "collection_33d7Va",
+        "collection_Pih84C",
+        "collection_KppTzd",
+        "collection_E7MQrn"
+      ],
+      "custom_css": [
+        ".collection-item__media--ratio {--aspect-ratio: 3 / 4 !important;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "left",
+        "display_mode": "carousel",
+        "image_ratio": "portrait",
+        "custom_ratio": "",
+        "items_per_row": 4,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "design": "morden",
+        "collection_information_position": "overlay_image",
+        "text_alignment": "left",
+        "show_product_count": true,
+        "show_icon": true,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": false,
+        "image_custom_width": false,
+        "image_width": 165,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "product_testimonials_zBUEP8": {
+      "type": "product-testimonials",
+      "blocks": {
+        "testimonials_items_33DrT3": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-6-min.jpg",
+            "author_rating": 5,
+            "author_text": "<p>Wonderful products. The toys help my child spark more interest and curiosity. I really love these toys. They are so cute, and the prices are reasonable too... 🤗</p>",
+            "select_product": "plush-reindeer-christmas-toy-1",
+            "author_name": "Susan Gibson."
+          }
+        },
+        "testimonials_items_HaLHJd": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-7-min.jpg",
+            "author_rating": 5,
+            "author_text": "<p>It was great when I happened to come across the store's products while browsing the web. My child really loves this toy. He looks so excited... 🥰</p>",
+            "select_product": "bedtime-plush-toy-with-blanket-1",
+            "author_name": "Algistino Lionel."
+          }
+        },
+        "testimonials_items_DBLBGM": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-8-min_06c570e7-5619-440a-981d-3e29963c78ec.jpg",
+            "author_rating": 5,
+            "author_text": "<p>My son is very happy because he gets to play with the toys he loves. It's wonderful!... I will come back to make another purchase next time. Thank you! 🤗</p>",
+            "select_product": "santa-claus-plush-teddy-bea",
+            "author_name": "Marie-Gosée H."
+          }
+        },
+        "testimonials_items_k8CFJA": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-9-min.jpg",
+            "author_rating": 5,
+            "author_text": "<p>Wonderful products. The toys help my child spark more interest and curiosity. I really love these toys. They are so cute, and the prices are reasonable too... 🤗</p>",
+            "select_product": "organic-cotton-baby-bubble-romper",
+            "author_name": "Carie-Gosée H."
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_items_33DrT3",
+        "testimonials_items_HaLHJd",
+        "testimonials_items_DBLBGM",
+        "testimonials_items_k8CFJA"
+      ],
+      "custom_css": [
+        ".testimonials-quote {display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;}",
+        ".product-item__name {display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "default",
+        "heading": "Customer Say!",
+        "description": "<p>Customers love our products and we always strive to please them all.</p>",
+        "header_alignment": "center",
+        "header_size": "medium",
+        "design": "default",
+        "show_image": false,
+        "show_verified_buyer": true,
+        "img_position": "left",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "img_width": 35,
+        "framed": true,
+        "rate_color": "#ff9c05",
+        "items_per_row": 3,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": true,
+        "autoplay": true,
+        "autorotate_speed": 6,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "lookbook_product_QFxNzX": {
+      "type": "lookbook-product",
+      "blocks": {
+        "product_8cxygj": {
+          "type": "product",
+          "settings": {
+            "product": "luxurious-white-and-brown-owl",
+            "offset_top": 32,
+            "offset_left": 24
+          }
+        },
+        "product_CxqJUw": {
+          "type": "product",
+          "settings": {
+            "product": "the-luxurious-soft-owl-plush-1",
+            "offset_top": 58,
+            "offset_left": 43
+          }
+        },
+        "product_d8wCTt": {
+          "type": "product",
+          "settings": {
+            "product": "plush-reindeer-christmas-toy-1",
+            "offset_top": 46,
+            "offset_left": 63
+          }
+        },
+        "product_6ELNkQ": {
+          "type": "product",
+          "settings": {
+            "product": "bedtime-plush-toy-with-blanket",
+            "offset_top": 72,
+            "offset_left": 75
+          }
+        },
+        "product_RDpDDq": {
+          "type": "product",
+          "settings": {
+            "product": "plush-fawn-baby-security-blanket-1",
+            "offset_top": 20,
+            "offset_left": 60
+          }
+        },
+        "product_DQLJ4A": {
+          "type": "product",
+          "settings": {
+            "product": "luxurious-white-and-brown-bunny-1",
+            "offset_top": 88,
+            "offset_left": 23
+          }
+        }
+      },
+      "block_order": [
+        "product_8cxygj",
+        "product_CxqJUw",
+        "product_d8wCTt",
+        "product_6ELNkQ",
+        "product_RDpDDq",
+        "product_DQLJ4A"
+      ],
+      "custom_css": [
+        ".section__header {display: flex; flex-direction: column-reverse; margin: 0 0 2rem;}",
+        ".section__header-des {font-size: 14px; font-weight: 700; --heading-weight: 700;}",
+        "lookbook-item .lookbook-animation > span:hover {color: #fff; background: var(--btn-primary-hover-bg-color);}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "default",
+        "heading": "Safe Teddy Bears",
+        "description": "<p><strong>SHOP THE LOOK</strong></p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "items_per_row": 2,
+        "column_gap": 20,
+        "image": "shopify://shop_images/kid_toy-cate-9-min.jpg",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "position": "left",
+        "hotspot_style": "plus",
+        "content": "#f6f6f6",
+        "padding_top_content": 30,
+        "padding_bottom_content": 40,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_RqE3QL": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_qEAhPw": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with<br/> customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_4UVtYf": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the<br/> items are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_rypDmn": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will<br/>solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_qEAhPw",
+        "icon_box_4UVtYf",
+        "icon_box_rypDmn"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 35,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_3KUUgc": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_JpxMBx": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-1-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_bBPEwd": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-2-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_aecwzt": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-3-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_47AajT": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-4-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_P6qfKa": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-5-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_mkcrqT": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-6-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_gWjF6r": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/kid_toy-ins-7-min.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_JpxMBx",
+        "instagram_manual_upload_bBPEwd",
+        "instagram_manual_upload_aecwzt",
+        "instagram_manual_upload_47AajT",
+        "instagram_manual_upload_P6qfKa",
+        "instagram_manual_upload_mkcrqT",
+        "instagram_manual_upload_gWjF6r"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "Shop by Gram",
+        "description": "<p>Inspire and let yourself be inspired, from one unique fashion to another.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "display_mode": "grid",
+        "items_per_row": 7,
+        "column_gap": 10,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 6,
+        "reveal": false,
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "multi_content_HFa877",
+    "collection_list_YhQXXK",
+    "products_grid_RiFymA",
+    "image_with_text_overlay_bdbHi9",
+    "scrolling_text_Ky8AkG",
+    "divider_BhHaXV",
+    "collection_list_TfAyeC",
+    "product_testimonials_zBUEP8",
+    "lookbook_product_QFxNzX",
+    "icon_box_RqE3QL",
+    "instagram_3KUUgc"
+  ]
+}

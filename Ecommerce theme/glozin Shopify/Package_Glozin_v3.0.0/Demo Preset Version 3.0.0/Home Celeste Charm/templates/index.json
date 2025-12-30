@@ -1,0 +1,679 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "slideshow_8KKtNU": {
+      "type": "slideshow",
+      "blocks": {
+        "slider_item_YipJd4": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/celeste-slide-1-min.jpg",
+            "image_mobile": "shopify://shop_images/celeste-slide-mobi-1-min.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "PENDANT NECKLACES",
+            "heading": "Top Collection",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/earrings-1",
+            "first_button_style": true,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": false,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_zkUTdk": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/celeste-slide-2-min.jpg",
+            "image_mobile": "shopify://shop_images/celeste-slide-mobi-2-min.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "SOLID GOLD RINGS",
+            "heading": "Glistening Elegance",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/earrings-1",
+            "first_button_style": true,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": true,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        },
+        "slider_item_4tFxHX": {
+          "type": "slider_item",
+          "settings": {
+            "image": "shopify://shop_images/celeste-slide-3-min.jpg",
+            "image_mobile": "shopify://shop_images/celeste-slide-mobi-3-min.jpg",
+            "overlay_opacity": 0,
+            "slider_effect": "effect_fadeinup",
+            "subheading": "WEEK'S HIGHLIGHTS",
+            "heading": "Timeless Treasures",
+            "description": "",
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/earrings-1",
+            "first_button_style": true,
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_style": true,
+            "content_alignment": "left",
+            "content_position": "bottom-left",
+            "content_width": "full_width",
+            "content_max_width": 100,
+            "content_padding_block": 50,
+            "content_padding_inline": 50,
+            "show_content_background": false,
+            "content_background": "#ffffff",
+            "content_box_opacity": 100,
+            "content_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_YipJd4",
+        "slider_item_zkUTdk",
+        "slider_item_4tFxHX"
+      ],
+      "custom_css": [
+        ".fs-big {line-height: 1;}",
+        "@media (min-width: 992px) {.stretch_width .h-full_screen {min-height: calc( 100vh - var(--height-header, 70px) - var(--height-topbar, 47px) - var(--height-bar, 0px) - var(--bs-gutter-x) ); }}"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "slide_height": "full_screen",
+        "desktop_height": 600,
+        "mobile_height": 500,
+        "color_scheme": "scheme-61ec96af-9c2c-47e0-86e4-67e09e03b5af",
+        "slide_effect": "fade",
+        "reveal_slideshow": false,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "pagination_position": "center",
+        "autoplay": true,
+        "autorotate_speed": 6,
+        "subheading_font_size": 12,
+        "subheading_font_weight": "heading_weight",
+        "subheading_spacing_bottom": 15,
+        "heading_font_size": 60,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 30,
+        "des_font_size": 16,
+        "des_font_weight": "body_weight",
+        "des_spacing_bottom": 15,
+        "content_below_image": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_YhQXXK": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_wWJi8r": {
+          "type": "collection",
+          "settings": {
+            "collection": "best-sellers",
+            "collection_image": "shopify://shop_images/celeste-cate-6.png",
+            "collection_title": ""
+          }
+        },
+        "collection_hTjWDL": {
+          "type": "collection",
+          "settings": {
+            "collection": "earrings-1",
+            "collection_image": "shopify://shop_images/celeste-cate-4.png",
+            "collection_title": ""
+          }
+        },
+        "collection_gDzAzc": {
+          "type": "collection",
+          "settings": {
+            "collection": "necklaces-1",
+            "collection_image": "shopify://shop_images/celeste-cate-1.png",
+            "collection_title": ""
+          }
+        },
+        "collection_ML8gUd": {
+          "type": "collection",
+          "settings": {
+            "collection": "bracelets-1",
+            "collection_image": "shopify://shop_images/celeste-cate-3.png",
+            "collection_title": ""
+          }
+        },
+        "collection_z93rEW": {
+          "type": "collection",
+          "settings": {
+            "collection": "weddings",
+            "collection_image": "shopify://shop_images/celeste-cate-5.png",
+            "collection_title": ""
+          }
+        },
+        "collection_giJKGT": {
+          "type": "collection",
+          "settings": {
+            "collection": "shop-all-items",
+            "collection_image": "shopify://shop_images/celeste-cate-2.png",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_wWJi8r",
+        "collection_hTjWDL",
+        "collection_gDzAzc",
+        "collection_ML8gUd",
+        "collection_z93rEW",
+        "collection_giJKGT"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "default",
+        "heading": "Category Highlights",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "items_per_row": 6,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 3,
+        "design": "morden",
+        "collection_information_position": "below_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 10,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 185,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "products_grid_RiFymA": {
+      "type": "products-grid",
+      "custom_css": [
+        ".view_all {margin-top: 40px;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "collection": "earrings-1",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "column_gap": 20,
+        "rows_on_desktop": 2,
+        "action_with_additional_products": "view_all",
+        "button_label": "Show all Products",
+        "show_banner": false,
+        "sticky_banner": false,
+        "banner_width": 30,
+        "position": "left",
+        "banner_type": "image",
+        "video_url": "",
+        "banner_text_color": "",
+        "banner_heading": "",
+        "banner_subheading": "",
+        "banner_description": "",
+        "banner_button_label": "",
+        "banner_link": "",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_g37Xci": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_DQfCFY": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/celeste-banner-1.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "top-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        },
+        "group_text_eRBHtt": {
+          "type": "_group-text",
+          "name": "t:blocks.names.text",
+          "settings": {
+            "color_scheme": "scheme-7336b942-8170-4f48-b3e2-6c7643ae0a9a",
+            "content_width": "50%",
+            "content_alignment": "center",
+            "content_padding_block": 30,
+            "content_padding_inline": 30
+          },
+          "blocks": {
+            "subheading_ggyWd8": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "DEAL OF THE WEEK",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_qpAyrT": {
+              "type": "heading",
+              "settings": {
+                "heading": "Define Your Look!",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_fUzFPf": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Explore our latest considered collection for the new season.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "countdown_timer_WgkzMQ": {
+              "type": "timer",
+              "name": "t:blocks.general.countdown.name",
+              "settings": {
+                "timer": "09-22-2026",
+                "expired_message": "Time expired",
+                "style": "default",
+                "font_size": 36,
+                "spacing_bottom": 40
+              },
+              "blocks": {}
+            },
+            "button_MtPnb7": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Get at Only $155.00",
+                "first_button_link": "shopify://products/triple-drop-link-earrings",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_ggyWd8",
+            "heading_qpAyrT",
+            "text_fUzFPf",
+            "countdown_timer_WgkzMQ",
+            "button_MtPnb7"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_DQfCFY",
+        "group_text_eRBHtt"
+      ],
+      "custom_css": [
+        ".sec__content-inner {justify-content: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 0,
+        "equal_height_adjustment": true,
+        "vertical_align": "start",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "reset_spacing": false
+      }
+    },
+    "products_grid_H46rTE": {
+      "type": "products-grid",
+      "custom_css": [
+        ".products-grid__banner [style*=\"--aspect-ratio\"] {--aspect-ratio: 0.815 !important;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Today's Popular Picks",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "collection": "bracelets-1",
+        "items_to_show": 4,
+        "items_per_row": 2,
+        "column_gap": 20,
+        "rows_on_desktop": 2,
+        "action_with_additional_products": "load_more",
+        "button_label": "Load more",
+        "show_banner": true,
+        "sticky_banner": false,
+        "banner_width": 50,
+        "position": "right",
+        "banner_type": "video",
+        "video_url": "",
+        "local_video": "",
+        "banner_text_color": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+        "banner_heading": "Pendant—Gold Gifts",
+        "banner_subheading": "LATEST COLLECTION",
+        "banner_description": "<p>We'll choose the perfect gift box for your present and completely free.</p>",
+        "banner_button_label": "Shop Collection",
+        "banner_link": "shopify://collections/earrings-1",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "product_testimonials_zBUEP8": {
+      "type": "product-testimonials",
+      "blocks": {
+        "testimonials_items_HaLHJd": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>A perfect product, it keeps you very warm without over heating. True to size, I couldn't be happier with the purchase... Thank you! 🤗</p>",
+            "select_product": "dome-medium-hoop-earrings",
+            "author_name": "Algistino Lionel."
+          }
+        },
+        "testimonials_items_33DrT3": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>Great to be able to order everything I needed from the comfort of my home and the delivery was extremely quick. The support is also great.... 🥰</p>",
+            "select_product": "ring-in-gold-with-diamonds",
+            "author_name": "Susan Gibson."
+          }
+        },
+        "testimonials_items_Unaj94": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>Great to be able to order everything I needed from the comfort of my home and the delivery was extremely quick. The support is also great.... 🥰</p>",
+            "select_product": "hera-dome-large-hoop-earrings",
+            "author_name": "Marie-Gosée H."
+          }
+        },
+        "testimonials_items_LwaViL": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>A perfect product, it keeps you very warm without over heating. True to size, I couldn't be happier with the purchase... Thank you! 🤗</p>",
+            "select_product": "earrings-in-gold-with-diamonds",
+            "author_name": "Michael"
+          }
+        },
+        "testimonials_items_QywCQN": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_rating": 5,
+            "author_text": "<p>Great to be able to order everything I needed from the comfort of my home and the delivery was extremely quick. The support is also great.... 🥰</p>",
+            "select_product": "ring-in-platinum-with-tanzanite",
+            "author_name": "Christopher"
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_items_HaLHJd",
+        "testimonials_items_33DrT3",
+        "testimonials_items_Unaj94",
+        "testimonials_items_LwaViL",
+        "testimonials_items_QywCQN"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Customer Say!",
+        "description": "<p>Customers love our products and we always strive to please them all.</p>",
+        "header_alignment": "center",
+        "header_size": "medium",
+        "design": "default",
+        "show_image": false,
+        "show_verified_buyer": true,
+        "img_position": "left",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "img_width": 30,
+        "framed": true,
+        "rate_color": "#ff9c05",
+        "items_per_row": 3,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "disable",
+        "infinite": true,
+        "autoplay": true,
+        "autorotate_speed": 6,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_GaLYAQ": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_Pb9cBb": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/celeste-ins-1-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_6Jk9hi": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/celeste-ins-2-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_JC64Ey": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/celeste-ins-3-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_czdhep": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/celeste-ins-4-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_JjGwwq": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/celeste-ins-5-min.jpg",
+            "link": ""
+          }
+        },
+        "instagram_manual_upload_MjJJe7": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/celeste-ins-6-min.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_Pb9cBb",
+        "instagram_manual_upload_6Jk9hi",
+        "instagram_manual_upload_JC64Ey",
+        "instagram_manual_upload_czdhep",
+        "instagram_manual_upload_JjGwwq",
+        "instagram_manual_upload_MjJJe7"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "Shop by Gram",
+        "description": "<p>Inspire and let yourself be inspired, from one unique fashion to another.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "display_mode": "carousel",
+        "items_per_row": 6,
+        "column_gap": 10,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 15,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_RqE3QL": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_qEAhPw": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_4UVtYf": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the items<br/>are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_rypDmn": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will<br/>solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_qEAhPw",
+        "icon_box_4UVtYf",
+        "icon_box_rypDmn"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 90,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "slideshow_8KKtNU",
+    "collection_list_YhQXXK",
+    "products_grid_RiFymA",
+    "multi_content_g37Xci",
+    "products_grid_H46rTE",
+    "product_testimonials_zBUEP8",
+    "instagram_GaLYAQ",
+    "icon_box_RqE3QL"
+  ]
+}

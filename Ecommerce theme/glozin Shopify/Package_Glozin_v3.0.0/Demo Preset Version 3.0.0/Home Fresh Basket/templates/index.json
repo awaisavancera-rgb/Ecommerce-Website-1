@@ -1,0 +1,1179 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "multi_content_8ghWUb": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_LyYVnW": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner11.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 40,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "button_aVfJYx": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "New Arrivals",
+                "first_button_link": "shopify://collections/drink",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "button_aVfJYx"
+          ]
+        },
+        "group_media_content_qqkcCK": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "video",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_local": "",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 40,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "button_9aghAL": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Sale",
+                "first_button_link": "shopify://collections/baking",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "button_9aghAL"
+          ]
+        },
+        "group_media_content_iqUtpE": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner13.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 40,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "button_tY38W3": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Organic",
+                "first_button_link": "shopify://collections/eggs",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "button_tY38W3"
+          ]
+        },
+        "group_media_content_kpyUjA": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner14.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 40,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "button_ePzCML": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Vegatables",
+                "first_button_link": "shopify://collections/vegatables",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "button_ePzCML"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_LyYVnW",
+        "group_media_content_qqkcCK",
+        "group_media_content_iqUtpE",
+        "group_media_content_kpyUjA"
+      ],
+      "custom_css": [
+        "@media (min-width: 1400px) {.sec__content-heading {font-size: 14rem; line-height: 1.1; }}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 10,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "reset_spacing": false
+      }
+    },
+    "collection_list_VmEYkJ": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_kVkTy4": {
+          "type": "collection",
+          "settings": {
+            "collection": "vegatables",
+            "collection_image": "shopify://shop_images/Basket-cate1.png",
+            "collection_title": ""
+          }
+        },
+        "collection_dqkBDc": {
+          "type": "collection",
+          "settings": {
+            "collection": "fresh-fruit",
+            "collection_image": "shopify://shop_images/Basket-cate2.png",
+            "collection_title": ""
+          }
+        },
+        "collection_PYRBez": {
+          "type": "collection",
+          "settings": {
+            "collection": "meat",
+            "collection_image": "shopify://shop_images/Basket-cate3.png",
+            "collection_title": ""
+          }
+        },
+        "collection_cU3YYt": {
+          "type": "collection",
+          "settings": {
+            "collection": "seafood",
+            "collection_image": "shopify://shop_images/Basket-cate4.png",
+            "collection_title": ""
+          }
+        },
+        "collection_r7aTxN": {
+          "type": "collection",
+          "settings": {
+            "collection": "eggs",
+            "collection_image": "shopify://shop_images/Basket-cate5.png",
+            "collection_title": ""
+          }
+        },
+        "collection_FUAzK4": {
+          "type": "collection",
+          "settings": {
+            "collection": "baking",
+            "collection_image": "shopify://shop_images/Basket-cate6.png",
+            "collection_title": ""
+          }
+        },
+        "collection_kUA3MH": {
+          "type": "collection",
+          "settings": {
+            "collection": "drink",
+            "collection_image": "shopify://shop_images/Basket-cate7.png",
+            "collection_title": ""
+          }
+        },
+        "collection_ctTBpd": {
+          "type": "collection",
+          "settings": {
+            "collection": "cheese",
+            "collection_image": "shopify://shop_images/Basket-cate8.png",
+            "collection_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_kVkTy4",
+        "collection_dqkBDc",
+        "collection_PYRBez",
+        "collection_cU3YYt",
+        "collection_r7aTxN",
+        "collection_FUAzK4",
+        "collection_kUA3MH",
+        "collection_ctTBpd"
+      ],
+      "custom_css": [
+        ".collection-item__count {font-size: 1.3rem; color: #555;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Top Collections",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "items_per_row": 8,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 3,
+        "design": "default",
+        "collection_information_position": "below_image",
+        "text_alignment": "center",
+        "show_product_count": true,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 12,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 120,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "collection_tab_abErEx": {
+      "type": "collection-tab",
+      "blocks": {
+        "collection_cPHYdf": {
+          "type": "collection",
+          "settings": {
+            "collection": "vegatables",
+            "collection_title": ""
+          }
+        },
+        "collection_zLRrH6": {
+          "type": "collection",
+          "settings": {
+            "collection": "fresh-fruit",
+            "collection_title": ""
+          }
+        },
+        "collection_mckTDd": {
+          "type": "collection",
+          "settings": {
+            "collection": "meat",
+            "collection_title": "Fish & Meats"
+          }
+        }
+      },
+      "block_order": [
+        "collection_cPHYdf",
+        "collection_zLRrH6",
+        "collection_mckTDd"
+      ],
+      "custom_css": [
+        ".sec__collection-tab {margin-left: var(--bs-gutter-x); margin-right: var(--bs-gutter-x); border-radius: var(--rounded-radius) var(--rounded-radius) 0 0;}",
+        "@media (min-width: 1200px) {.sec__collection-tab {--bs-gutter-x: 3rem; }}",
+        ".section__header {margin-bottom: 3rem;}"
+      ],
+      "name": "t:sections.collection-tab.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-2b5c6c91-201d-4fb1-aba3-e6d562656976",
+        "heading": "Best Sellers",
+        "description": "",
+        "show_view_all_button": true,
+        "header_size": "medium",
+        "header_alignment": "right",
+        "tab_header_style": "horizontal",
+        "horizontal_tab_style": "underline",
+        "tab_header_postion": "horizontal_header",
+        "display_mode": "carousel",
+        "items_to_show": 8,
+        "items_per_row": 5,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "rows": 2,
+        "show_load_more_button": false,
+        "button_label": "Load more",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 90,
+        "padding_bottom": 100,
+        "reset_spacing": true
+      }
+    },
+    "multi_content_9EHkQQ": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_YMjUtj": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "default",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner21.png",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "middle-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 60,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_eLedey": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Save 30—50% VEGGIES",
+                "font_size": 13,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "heading_HNnQQy": {
+              "type": "heading",
+              "settings": {
+                "heading": "Essential Goods",
+                "font_size": 32,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_QrBViz": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Daily needs, big value!</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_KNxy7L": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/baking",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_eLedey",
+            "heading_HNnQQy",
+            "text_QrBViz",
+            "button_KNxy7L"
+          ]
+        },
+        "group_media_content_6q9ebM": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "default",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner21.png",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "middle-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 60,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_y3tjYR": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "sale up to 75% Off",
+                "font_size": 13,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "heading_4EBpCz": {
+              "type": "heading",
+              "settings": {
+                "heading": "Harvest Specials",
+                "font_size": 32,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_9iCMUP": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Seasonal picks on sale!</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_pAJQQW": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/vegatables",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_y3tjYR",
+            "heading_4EBpCz",
+            "text_9iCMUP",
+            "button_pAJQQW"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_YMjUtj",
+        "group_media_content_6q9ebM"
+      ],
+      "custom_css": [
+        ".section__block-inner {border-radius: var(--rounded-radius);}",
+        ".sec__multi-content {margin-left: var(--bs-gutter-x); margin-right: var(--bs-gutter-x); border-radius: 0 0 var(--rounded-radius) var(--rounded-radius);}",
+        "@media (min-width: 1200px) {.sec__multi-content {--bs-gutter-x: 3rem; }}",
+        ".sec__content-des {color: var(--color-heading);}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-2b5c6c91-201d-4fb1-aba3-e6d562656976",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_P7TULk": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_yHeGzQ": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner17.jpg",
+            "image_link": "shopify://collections",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "image_block_bpRKem": {
+              "type": "image",
+              "name": "t:sections.all.image.label",
+              "settings": {
+                "image_block": "shopify://shop_images/Basket-brand.svg",
+                "image_width": 60,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_RWzMrf": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Marcelino Santos",
+                "font_size": 20,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_kqmqJq": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Driving retail innovation for future needs.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_block_bpRKem",
+            "heading_RWzMrf",
+            "text_kqmqJq"
+          ]
+        },
+        "group_media_content_7GEUfT": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner18.jpg",
+            "image_link": "shopify://collections",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "image_block_gXFpRw": {
+              "type": "image",
+              "name": "t:sections.all.image.label",
+              "settings": {
+                "image_block": "shopify://shop_images/Basket-brand1.svg",
+                "image_width": 60,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_XhGeEb": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Riccardo Salviati",
+                "font_size": 20,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_QrHyQX": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Nurturing every choices for better living.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_block_gXFpRw",
+            "heading_XhGeEb",
+            "text_QrHyQX"
+          ]
+        },
+        "group_media_content_J3HwPy": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner19.jpg",
+            "image_link": "shopify://collections",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "image_block_GCakVK": {
+              "type": "image",
+              "name": "t:sections.all.image.label",
+              "settings": {
+                "image_block": "shopify://shop_images/Basket-brand2.svg",
+                "image_width": 60,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_QkBnC9": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Alessandro Prado",
+                "font_size": 20,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_9NJ9Km": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Building sustainable growth with daily care.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_block_GCakVK",
+            "heading_QkBnC9",
+            "text_9NJ9Km"
+          ]
+        },
+        "group_media_content_TeMPXk": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "content_width": "25%",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner20.jpg",
+            "image_link": "shopify://collections",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "center",
+            "content_position": "bottom-center",
+            "content_padding_block": 30,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "image_block_YWzFxV": {
+              "type": "image",
+              "name": "t:sections.all.image.label",
+              "settings": {
+                "image_block": "shopify://shop_images/Basket-brand3.svg",
+                "image_width": 60,
+                "spacing_bottom": 15
+              },
+              "blocks": {}
+            },
+            "heading_AjpkQ7": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Sebastiano Neri",
+                "font_size": 20,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 5
+              },
+              "blocks": {}
+            },
+            "text_biTB6g": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Smart retail solutions for a seamless future.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_block_YWzFxV",
+            "heading_AjpkQ7",
+            "text_biTB6g"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_yHeGzQ",
+        "group_media_content_7GEUfT",
+        "group_media_content_J3HwPy",
+        "group_media_content_TeMPXk"
+      ],
+      "custom_css": [
+        ".sec__content-inner {text-align: center; justify-content: center;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Shop by Brands",
+        "description": "<p>Unmatched design—superior performance and customer satisfaction in one.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "center",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "testimonials_single_MrqJ4Y": {
+      "type": "testimonials-single",
+      "blocks": {
+        "testimonials_items_9cq3z3": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/Basket-avatar.png",
+            "author_rating": 5,
+            "author_text": "<p>\" This farm stands out for its dedication to organic practices<br/>and product traceability. It’s rare to find such reliability and care in every batch of produce delivered. \" </p>",
+            "author_name": "Pixel-Creative",
+            "author_address": "Los Angeles, CA",
+            "author_published": "Published on 26/6/2024"
+          }
+        },
+        "testimonials_items_AhzwzA": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/Basket-banner13.jpg",
+            "author_rating": 5,
+            "author_text": "<p>\" This farm stands out for its dedication to organic practices<br/>and product traceability. It’s rare to find such reliability and care in every batch of produce delivered. \" </p>",
+            "author_name": "Author's name",
+            "author_address": "Los Angeles, CA",
+            "author_published": "Published on 26/6/2024"
+          }
+        },
+        "testimonials_items_G49iB7": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/Basket-banner11.jpg",
+            "author_rating": 5,
+            "author_text": "<p>\" This farm stands out for its dedication to organic practices<br/>and product traceability. It’s rare to find such reliability and care in every batch of produce delivered. \" </p>",
+            "author_name": "Author's name",
+            "author_address": "Los Angeles, CA",
+            "author_published": "Published on 26/6/2024"
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_items_9cq3z3",
+        "testimonials_items_AhzwzA",
+        "testimonials_items_G49iB7"
+      ],
+      "custom_css": [
+        ".testimonials-adress {color: #555;}"
+      ],
+      "name": "t:sections.testimonials_single.presets.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "content_max_width": 100,
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "style": "morden",
+        "show_rate": true,
+        "show_author_image": true,
+        "show_author_name": true,
+        "show_date_published": false,
+        "show_author_info": true,
+        "rate_color": "#ff9c05",
+        "img_width": 80,
+        "show_thumbnails": false,
+        "show_arrow": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_MCakdP": {
+      "type": "featured-collection",
+      "blocks": {
+        "group_media_product_A6wMVK": {
+          "type": "_group-media-product",
+          "name": "t:blocks.names.media_banner",
+          "settings": {
+            "color_scheme": "scheme-3d10de96-a479-49bd-819c-e044746b4f3e",
+            "media_type": "image",
+            "image": "shopify://shop_images/Basket-banner21.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_alignment": "center",
+            "content_position": "top-center",
+            "content_padding_block": 50,
+            "content_padding_inline": 10
+          },
+          "blocks": {
+            "image_block_zekLQD": {
+              "type": "image",
+              "name": "t:sections.all.image.label",
+              "settings": {
+                "image_block": "shopify://shop_images/Basket-icon1.png",
+                "image_width": 50,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "subheading_UidypL": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "Great Deals!",
+                "font_size": 12,
+                "font_weight": "heading_weight",
+                "uppercase": true,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_bgTQXW": {
+              "type": "heading",
+              "settings": {
+                "heading": "From Aisles to<br> Your Kitchen with Care",
+                "font_size": 40,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_jFeHEC": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Now",
+                "first_button_link": "shopify://collections/drink",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_block_zekLQD",
+            "subheading_UidypL",
+            "heading_bgTQXW",
+            "button_jFeHEC"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_product_A6wMVK"
+      ],
+      "custom_css": [
+        ".sec__content-heading {text-align: center;}",
+        ".sec__products-carousel {margin-left: var(--bs-gutter-x); margin-right: var(--bs-gutter-x); border-radius: var(--rounded-radius);}",
+        "@media (min-width: 1200px) {.sec__products-carousel {--bs-gutter-x: 3rem; }}",
+        ".highlight .count-timer {background-color: #d73f0f;}",
+        ".countdown--container:not(:last-child):after {display: none;}",
+        "@media (min-width: 768px) {.row-gap-md-30 {row-gap: 2rem; }}"
+      ],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-2b5c6c91-201d-4fb1-aba3-e6d562656976",
+        "heading": "Top Deals Of The Day",
+        "description": "",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "left",
+        "enable_collection_deal": true,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "highlight",
+        "collections_type": "grid",
+        "collection": "fresh-fruit",
+        "items_to_show": 6,
+        "items_per_row": 3,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 20,
+        "show_arrow": false,
+        "carousel_pagination": "disable",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": true,
+        "sticky_block": true,
+        "content_width": 40,
+        "block_position": "left",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "reset_spacing": false
+      }
+    },
+    "instagram_JkneM4": {
+      "type": "instagram",
+      "blocks": {
+        "instagram_manual_upload_6nHfF3": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Basket-ins1.jpg",
+            "link": "https://www.instagram.com/organic/"
+          }
+        },
+        "instagram_manual_upload_DXGEwq": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Basket-ins2.jpg",
+            "link": "https://www.instagram.com/organic/"
+          }
+        },
+        "instagram_manual_upload_ETNdRQ": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Basket-ins3.jpg",
+            "link": "https://www.instagram.com/organic/"
+          }
+        },
+        "instagram_manual_upload_7Yx6PE": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Basket-ins4.jpg",
+            "link": "https://www.instagram.com/organic/"
+          }
+        },
+        "instagram_manual_upload_hxkyic": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/Basket-ins5.jpg",
+            "link": "https://www.instagram.com/organic/"
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_6nHfF3",
+        "instagram_manual_upload_DXGEwq",
+        "instagram_manual_upload_ETNdRQ",
+        "instagram_manual_upload_7Yx6PE",
+        "instagram_manual_upload_hxkyic"
+      ],
+      "name": "t:sections.instagram.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Glozin On Gram",
+        "description": "<p>Explore our gentle beauty highlights from @Glozin_store—trusted by over 15k fans.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "display_mode": "carousel",
+        "items_per_row": 5,
+        "column_gap": 10,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": true,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_TRwJBD": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_ACjiqA": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "none",
+            "custom_svg": "<svg width=\"60\" height=\"60\" viewbox=\"0 0 60 60\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"0.5\" y=\"0.5\" width=\"59\" height=\"59\" rx=\"29.5\" fill=\"white\"></rect>\n<rect x=\"0.5\" y=\"0.5\" width=\"59\" height=\"59\" rx=\"29.5\" stroke=\"#EBEBEB\"></rect>\n<path d=\"M35.4136 31.3433V27.3784L25.1328 21.4417\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M20.4336 25.0601L29.9994 30.5959L39.5002 25.0925\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M30 40.4108V30.585\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M27.7582 19.6867L21.9732 22.9043C20.6623 23.6301 19.5898 25.4501 19.5898 26.9451V33.066C19.5898 34.561 20.6623 36.3809 21.9732 37.1068L27.7582 40.3243C28.9932 41.0068 31.019 41.0068 32.254 40.3243L38.039 37.1068C39.3498 36.3809 40.4223 34.561 40.4223 33.066V26.9451C40.4223 25.4501 39.3498 23.6301 38.039 22.9043L32.254 19.6867C31.0081 18.9934 28.9932 18.9934 27.7582 19.6867Z\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</svg>",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_RLNr9a": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "none",
+            "custom_svg": "<svg width=\"60\" height=\"60\" viewbox=\"0 0 60 60\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"0.5\" y=\"0.5\" width=\"59\" height=\"59\" rx=\"29.5\" fill=\"white\"></rect>\n<rect x=\"0.5\" y=\"0.5\" width=\"59\" height=\"59\" rx=\"29.5\" stroke=\"#EBEBEB\"></rect>\n<path d=\"M26.0781 30.0001L28.689 32.6218L33.9215 27.3784\" stroke=\"#111111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M28.6456 19.6542C29.3931 19.015 30.6173 19.015 31.3756 19.6542L33.0873 21.1275C33.4123 21.4092 34.019 21.6367 34.4523 21.6367H36.294C37.4423 21.6367 38.3848 22.5792 38.3848 23.7275V25.5692C38.3848 25.9917 38.6123 26.6092 38.894 26.9342L40.3673 28.6458C41.0065 29.3933 41.0065 30.6175 40.3673 31.3758L38.894 33.0875C38.6123 33.4125 38.3848 34.0192 38.3848 34.4525V36.2942C38.3848 37.4425 37.4423 38.385 36.294 38.385H34.4523C34.0298 38.385 33.4123 38.6125 33.0873 38.8942L31.3756 40.3675C30.6281 41.0067 29.404 41.0067 28.6456 40.3675L26.934 38.8942C26.609 38.6125 26.0023 38.385 25.569 38.385H23.6948C22.5465 38.385 21.604 37.4425 21.604 36.2942V34.4417C21.604 34.0192 21.3765 33.4125 21.1056 33.0875L19.6431 31.365C19.0148 30.6175 19.0148 29.4042 19.6431 28.6567L21.1056 26.9342C21.3765 26.6092 21.604 26.0025 21.604 25.58V23.7167C21.604 22.5683 22.5465 21.6258 23.6948 21.6258H25.569C25.9915 21.6258 26.609 21.3983 26.934 21.1167L28.6456 19.6542Z\" stroke=\"#111111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</svg>",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the items are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_tj4DJd": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "none",
+            "custom_svg": "<svg width=\"60\" height=\"60\" viewbox=\"0 0 60 60\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"0.5\" y=\"0.5\" width=\"59\" height=\"59\" rx=\"29.5\" fill=\"white\"></rect>\n<rect x=\"0.5\" y=\"0.5\" width=\"59\" height=\"59\" rx=\"29.5\" stroke=\"#EBEBEB\"></rect>\n<path d=\"M36.4796 28.6892V33.0225C36.4796 33.3042 36.4688 33.575 36.4363 33.835C36.1871 36.76 34.4646 38.2117 31.2905 38.2117H30.8571C30.5863 38.2117 30.3263 38.3417 30.1638 38.5583L28.8638 40.2917C28.2896 41.0608 27.358 41.0608 26.7838 40.2917L25.4838 38.5583C25.343 38.3742 25.0288 38.2117 24.7905 38.2117H24.3571C20.9013 38.2117 19.168 37.3558 19.168 33.0225V28.6892C19.168 25.515 20.6305 23.7925 23.5446 23.5433C23.8046 23.5108 24.0755 23.5 24.3571 23.5H31.2905C34.7463 23.5 36.4796 25.2333 36.4796 28.6892Z\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M40.8113 24.3559V28.6893C40.8113 31.8743 39.3488 33.5859 36.4346 33.8351C36.4671 33.5751 36.478 33.3043 36.478 33.0226V28.6893C36.478 25.2334 34.7446 23.5001 31.2888 23.5001H24.3555C24.0738 23.5001 23.803 23.5109 23.543 23.5434C23.7921 20.6293 25.5146 19.1667 28.6888 19.1667H35.6221C39.078 19.1667 40.8113 20.9001 40.8113 24.3559Z\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-miterlimit=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M31.6188 31.3542H31.6286\" stroke=\"#111111\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M27.8298 31.3542H27.8395\" stroke=\"#111111\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M24.0368 31.3542H24.0465\" stroke=\"#111111\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</svg>",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_ACjiqA",
+        "icon_box_RLNr9a",
+        "icon_box_tj4DJd"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 32,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "multi_content_8ghWUb",
+    "collection_list_VmEYkJ",
+    "collection_tab_abErEx",
+    "multi_content_9EHkQQ",
+    "multi_content_P7TULk",
+    "testimonials_single_MrqJ4Y",
+    "featured_collection_MCakdP",
+    "instagram_JkneM4",
+    "icon_box_TRwJBD"
+  ]
+}

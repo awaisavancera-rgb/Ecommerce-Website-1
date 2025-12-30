@@ -1,0 +1,1057 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "multi_content_zXqqqg": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_dqLtBP": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/tiny-banner-11.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_whC8fJ": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "INSPIRED BY PLAY",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_McFByD": {
+              "type": "heading",
+              "settings": {
+                "heading": "Sleeveless Dress",
+                "font_size": 40,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_UHfQGN": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/accessory",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_whC8fJ",
+            "heading_McFByD",
+            "button_UHfQGN"
+          ]
+        },
+        "group_media_content_677qKg": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/tiny-banner-12.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 40,
+            "content_padding_inline": 40,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_aQbLVp": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "BUY 1 GET 1—HOLIDAY SALE!",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_WU6Mij": {
+              "type": "heading",
+              "settings": {
+                "heading": "Boys Comfy Styles",
+                "font_size": 40,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 30
+              },
+              "blocks": {}
+            },
+            "button_Vn6ebG": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/accessory",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_aQbLVp",
+            "heading_WU6Mij",
+            "button_Vn6ebG"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_dqLtBP",
+        "group_media_content_677qKg"
+      ],
+      "custom_css": [
+        ".sec__content-heading {line-height: 1;}",
+        ".sec__content-subheading {font-weight: 700;}",
+        "@media (max-width: 1024px) {.flex-col-custom > div:first-child {--col-width: 100% !important; }}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "start",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_Ky8AkG": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_z7HBgW": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Free delivery and returns from $120"
+          }
+        },
+        "scrolling_text_E3zUF9": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Subscribe and get 10% off your first purchase"
+          }
+        },
+        "scrolling_text_UwrFBk": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Great-free returns product within 10 days"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_z7HBgW",
+        "scrolling_text_E3zUF9",
+        "scrolling_text_UwrFBk"
+      ],
+      "custom_css": [
+        ".animation-marquee {color: var(--color-heading);}"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "default",
+        "direction": "left",
+        "icon_between_item": "flower",
+        "speed": 15,
+        "space_between_text": 50,
+        "font_size": 15,
+        "font_weight": "heading_weight",
+        "uppercase": false,
+        "use_heading_font": false,
+        "padding_top": 22,
+        "padding_bottom": 22,
+        "reset_spacing": true
+      }
+    },
+    "collection_list_YhQXXK": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_wWJi8r": {
+          "type": "collection",
+          "settings": {
+            "collection": "girls-clothes",
+            "collection_image": "shopify://shop_images/tiny_outfits-cate-1-min.png",
+            "collection_title": "Girls Clothes"
+          }
+        },
+        "collection_hTjWDL": {
+          "type": "collection",
+          "settings": {
+            "collection": "boys-clothes",
+            "collection_image": "shopify://shop_images/tiny_outfits-cate-2-min.png",
+            "collection_title": "Boys Clothes"
+          }
+        },
+        "collection_gDzAzc": {
+          "type": "collection",
+          "settings": {
+            "collection": "dresses",
+            "collection_image": "shopify://shop_images/tiny_outfits-cate-3-min.png",
+            "collection_title": "Dresses"
+          }
+        },
+        "collection_ML8gUd": {
+          "type": "collection",
+          "settings": {
+            "collection": "outerwear",
+            "collection_image": "shopify://shop_images/tiny_outfits-cate-4-min.png",
+            "collection_title": "Outerwear"
+          }
+        },
+        "collection_z93rEW": {
+          "type": "collection",
+          "settings": {
+            "collection": "accessory",
+            "collection_image": "shopify://shop_images/tiny_outfits-cate-5-min.png",
+            "collection_title": "Accessory"
+          }
+        },
+        "collection_ecdzEp": {
+          "type": "collection",
+          "settings": {
+            "collection": "toys-teddy",
+            "collection_image": "shopify://shop_images/tiny_outfits-cate-6-min.png",
+            "collection_title": "Toys & Teddy"
+          }
+        }
+      },
+      "block_order": [
+        "collection_wWJi8r",
+        "collection_hTjWDL",
+        "collection_gDzAzc",
+        "collection_ML8gUd",
+        "collection_z93rEW",
+        "collection_ecdzEp"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "default",
+        "heading": "",
+        "description": "",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "items_per_row": 6,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 3,
+        "design": "morden",
+        "collection_information_position": "below_image",
+        "text_alignment": "center",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": false,
+        "font_size": 16,
+        "font_weight": "heading_weight",
+        "information_spacing": 15,
+        "rounded_image": true,
+        "image_custom_width": true,
+        "image_width": 185,
+        "padding_top": 35,
+        "padding_bottom": 60,
+        "reset_spacing": true
+      }
+    },
+    "products_grid_RiFymA": {
+      "type": "products-grid",
+      "custom_css": [
+        ".view_all {margin-top: 40px;}",
+        ".section__header {justify-content: flex-start;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Best Selling",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "left",
+        "collection": "girls-clothes",
+        "items_to_show": 4,
+        "items_per_row": 4,
+        "column_gap": 20,
+        "rows_on_desktop": 1,
+        "action_with_additional_products": "view_all",
+        "button_label": "View All",
+        "show_banner": false,
+        "sticky_banner": false,
+        "banner_width": 30,
+        "position": "left",
+        "banner_type": "image",
+        "video_url": "",
+        "banner_text_color": "",
+        "banner_heading": "",
+        "banner_subheading": "",
+        "banner_description": "",
+        "banner_button_label": "",
+        "banner_link": "",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_fYFp9F": {
+      "type": "multi-content",
+      "blocks": {
+        "group_media_content_pTqNc4": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/tiny_outfits-banner-4.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_HDLAkq": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SALE 30—50% OUTERWEAR",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_CmMh6q": {
+              "type": "heading",
+              "settings": {
+                "heading": "Colorful Clothes",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 25
+              },
+              "blocks": {}
+            },
+            "button_gKYedP": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/accessory",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_HDLAkq",
+            "heading_CmMh6q",
+            "button_gKYedP"
+          ]
+        },
+        "group_media_content_dtVRra": {
+          "type": "_group-media-content",
+          "settings": {
+            "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+            "content_width": "50%",
+            "media_type": "image",
+            "image": "shopify://shop_images/tiny_outfits-banner-5.jpg",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "overlay",
+            "content_alignment": "start",
+            "content_position": "bottom-left",
+            "content_padding_block": 30,
+            "content_padding_inline": 30,
+            "content_mobile_image": false
+          },
+          "blocks": {
+            "subheading_g8cAGL": {
+              "type": "subheading",
+              "settings": {
+                "subheading": "SAVE 30—50% DRESSES",
+                "font_size": 12,
+                "font_weight": "subheading_weight",
+                "uppercase": false,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "heading_7VrrmX": {
+              "type": "heading",
+              "settings": {
+                "heading": "Adorable Outfits",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 25
+              },
+              "blocks": {}
+            },
+            "button_NLekPB": {
+              "type": "button",
+              "settings": {
+                "show_full_width": false,
+                "first_button_label": "Shop Save",
+                "first_button_link": "shopify://collections/accessory",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "subheading_g8cAGL",
+            "heading_7VrrmX",
+            "button_NLekPB"
+          ]
+        }
+      },
+      "block_order": [
+        "group_media_content_pTqNc4",
+        "group_media_content_dtVRra"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 20,
+        "equal_height_adjustment": true,
+        "vertical_align": "start",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "reset_spacing": true
+      }
+    },
+    "featured_product_mXUa6b": {
+      "type": "featured-product",
+      "blocks": {
+        "product_badges_nQadtN": {
+          "type": "_product-badges",
+          "name": "t:blocks.product.badge.name",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_title_FkfQmQ": {
+          "type": "_product-title",
+          "settings": {
+            "show_vendor": false
+          },
+          "blocks": {}
+        },
+        "product_review_sold_F8gj3i": {
+          "type": "_product-review-sold",
+          "name": "t:blocks.product.review_and_sold.name",
+          "settings": {
+            "show_review": true,
+            "show_sold_products": true,
+            "sold": "",
+            "hours": ""
+          },
+          "blocks": {}
+        },
+        "product_price_DTFq6h": {
+          "type": "_product-price",
+          "settings": {},
+          "blocks": {}
+        },
+        "feature_product_description_EtiXwG": {
+          "type": "_feature-product-description",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_variant_picker_HbD4qr": {
+          "type": "_product-variant-picker",
+          "name": "t:blocks.product.variant_picker.name",
+          "settings": {
+            "variant_type": "dropdown",
+            "show_size_guide": false,
+            "size_guide_label": "Size guide",
+            "size_guide_page": ""
+          },
+          "blocks": {}
+        },
+        "product_buy_buttons_WVagHg": {
+          "type": "_product-buy-buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "show_wishlist": false,
+            "show_compare": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "product_badges_nQadtN",
+        "product_title_FkfQmQ",
+        "product_review_sold_F8gj3i",
+        "product_price_DTFq6h",
+        "feature_product_description_EtiXwG",
+        "product_variant_picker_HbD4qr",
+        "product_buy_buttons_WVagHg"
+      ],
+      "custom_css": [
+        "@media (min-width: 1200px) {.product-detail__information {padding: 0 20px; max-width: 500px; margin: auto; text-align: center; } .col-md-w-custom {padding: 0 10px; }}",
+        ".card-product-price,.product__badges,.review_sold {justify-content: center;}"
+      ],
+      "name": "t:sections.featured-product.name",
+      "settings": {
+        "product": "girls-pink-floral-print-dress",
+        "center": false,
+        "section_width": "container",
+        "color_scheme": "",
+        "desktop_media_width": 50,
+        "desktop_main_image_position": "left",
+        "desktop_layout": "thumbnail_left",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "video_with_text_overlay_ctYMpJ": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "image_block_3ayiHk": {
+          "type": "image",
+          "name": "t:sections.all.image.label",
+          "settings": {
+            "image_block": "shopify://shop_images/tiny-icon11.svg",
+            "image_width": 30,
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "subheading_43JYT6": {
+          "type": "subheading",
+          "name": "t:sections.all.contents.subheading.label",
+          "settings": {
+            "subheading": "TRENDY KIDS' CLOTHING",
+            "font_size": 12,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 5
+          },
+          "blocks": {}
+        },
+        "heading_YH9TCH": {
+          "type": "heading",
+          "settings": {
+            "heading": "Connect. Communicate.<br>\nCollaborate.",
+            "font_size": 40,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "button_NcR3Vi": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Collection",
+            "first_button_link": "shopify://collections/accessory",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "image_block_3ayiHk",
+        "subheading_43JYT6",
+        "heading_YH9TCH",
+        "button_NcR3Vi"
+      ],
+      "custom_css": [
+        ".sec__content-des {font-weight: 700;}"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_local": "",
+        "video_poster": "shopify://shop_images/tiny_outfits-video-banner.jpg",
+        "overlay_opacity": 0,
+        "image_height": "custom",
+        "desktop_height": 600,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-center",
+        "content_width": "container",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#fff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "products_grid_AW6Jy9": {
+      "type": "products-grid",
+      "custom_css": [
+        ".section__header {justify-content: flex-start;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Popular Picks",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "left",
+        "collection": "boys-clothes",
+        "items_to_show": 4,
+        "items_per_row": 4,
+        "column_gap": 20,
+        "rows_on_desktop": 1,
+        "action_with_additional_products": "view_all",
+        "button_label": "View All",
+        "show_banner": false,
+        "sticky_banner": false,
+        "banner_width": 30,
+        "position": "left",
+        "banner_type": "image",
+        "video_url": "",
+        "banner_text_color": "",
+        "banner_heading": "",
+        "banner_subheading": "",
+        "banner_description": "",
+        "banner_button_label": "",
+        "banner_link": "",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "product_testimonials_zBUEP8": {
+      "type": "product-testimonials",
+      "blocks": {
+        "testimonials_items_33DrT3": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-6-min.jpg",
+            "author_rating": 5,
+            "author_text": "<p>Kids' clothing perfectly merges comfort and style, ideal for all-day fun. Bright colors and playful patterns let them express their unique personalities! 🤗</p>",
+            "select_product": "kids-velvet-bloom-dress",
+            "author_name": "Susan Gibson."
+          }
+        },
+        "testimonials_items_HaLHJd": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-7-min.jpg",
+            "author_rating": 5,
+            "author_text": "<p>My little daughter loves this outfit! She looks so delighted and happy in it. We will definitely support you again next time. Thank you so much! 😍</p>",
+            "select_product": "kids-red-white-checked-shirt-1",
+            "author_name": "Algistino Lionel."
+          }
+        },
+        "testimonials_items_DBLBGM": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-8-min_06c570e7-5619-440a-981d-3e29963c78ec.jpg",
+            "author_rating": 5,
+            "author_text": "<p>Kids' clothing perfectly merges comfort and style, ideal for all-day fun. Bright colors and playful patterns let them express their unique personalities! 🤗</p>",
+            "select_product": "kids-red-floral-jersey-dress-1",
+            "author_name": "Algistino Lionel."
+          }
+        },
+        "testimonials_items_k8CFJA": {
+          "type": "testimonials_items",
+          "settings": {
+            "author_image": "shopify://shop_images/tiny_outfits-banner-9-min.jpg",
+            "author_rating": 5,
+            "author_text": "<p>My little daughter loves this outfit! She looks so delighted and happy in it. We will definitely support you again next time. Thank you so much! 😍</p>",
+            "select_product": "kids-tulle-flutter-dress",
+            "author_name": "Carie-Gosée H."
+          }
+        }
+      },
+      "block_order": [
+        "testimonials_items_33DrT3",
+        "testimonials_items_HaLHJd",
+        "testimonials_items_DBLBGM",
+        "testimonials_items_k8CFJA"
+      ],
+      "custom_css": [
+        ".testimonials-quote {display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;}",
+        ".product-item__name {display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis;}"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "default",
+        "heading": "Customer Say!",
+        "description": "<p>Customers love our products and we always strive to please them all.</p>",
+        "header_alignment": "center",
+        "header_size": "medium",
+        "design": "default",
+        "show_image": true,
+        "show_verified_buyer": true,
+        "img_position": "left",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "img_width": 35,
+        "framed": true,
+        "rate_color": "#ff9c05",
+        "items_per_row": 2,
+        "column_gap": 20,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": true,
+        "autoplay": true,
+        "autorotate_speed": 6,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "instagram_shop_MRLiV7": {
+      "type": "instagram-shop",
+      "blocks": {
+        "instagram_manual_upload_dcGGi8": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/tiny_outfits-instagram-1-min.jpg",
+            "more_info": "<p>We're totally smitten over this look! will you be creating a red or pink makeup look for valentine's day?</p><p>#cotton #glozin #trending #sale</p>",
+            "instagram_post_name": "glozin_store",
+            "link": "https://www.instagram.com/p/C8MFsIuv8G6/?next=%2F&img_index=6",
+            "product__1": "baby-lilac-red-velour-dress",
+            "offset_top__1": 4,
+            "offset_left__1": 17,
+            "product__2": "green-animal-pattern-sweatshirt",
+            "offset_top__2": 93,
+            "offset_left__2": 57,
+            "product__3": "",
+            "offset_top__3": 10,
+            "offset_left__3": 40,
+            "product__4": "",
+            "offset_top__4": 60,
+            "offset_left__4": 70,
+            "product__5": "",
+            "offset_top__5": 1,
+            "offset_left__5": 4
+          }
+        },
+        "instagram_manual_upload_7ezFCq": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/tiny_outfits-instagram-2-min.jpg",
+            "more_info": "<p>We're totally smitten over this look! will you be creating a red or pink makeup look for valentine's day?</p><p>#cotton #glozin #trending #sale</p>",
+            "instagram_post_name": "glozin_store",
+            "link": "https://www.instagram.com/p/C8MFsIuv8G6/?next=%2F&img_index=2",
+            "product__1": "kids-green-fox-knitted-jumper",
+            "offset_top__1": 100,
+            "offset_left__1": 76,
+            "product__2": "kids-green-white-checked-shirt",
+            "offset_top__2": 58,
+            "offset_left__2": 43,
+            "product__3": "",
+            "offset_top__3": 10,
+            "offset_left__3": 40,
+            "product__4": "",
+            "offset_top__4": 60,
+            "offset_left__4": 70,
+            "product__5": "",
+            "offset_top__5": 1,
+            "offset_left__5": 4
+          }
+        },
+        "instagram_manual_upload_eizqVR": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/tiny_outfits-instagram-3-min.jpg",
+            "more_info": "<p>We're totally smitten over this look! will you be creating a red or pink makeup look for valentine's day?</p><p>#cotton #glozin #trending #sale</p>",
+            "instagram_post_name": "glozin_store",
+            "link": "https://www.instagram.com/p/C8MFsIuv8G6/?next=%2F&img_index=4",
+            "product__1": "kids-red-floral-jersey-dress-1",
+            "offset_top__1": 6,
+            "offset_left__1": 58,
+            "product__2": "girls-pink-floral-print-dress",
+            "offset_top__2": 82,
+            "offset_left__2": 43,
+            "product__3": "",
+            "offset_top__3": 10,
+            "offset_left__3": 40,
+            "product__4": "",
+            "offset_top__4": 60,
+            "offset_left__4": 70,
+            "product__5": "",
+            "offset_top__5": 1,
+            "offset_left__5": 4
+          }
+        },
+        "instagram_manual_upload_NbQc6y": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/tiny_outfits-instagram-4-min.jpg",
+            "more_info": "<p>We're totally smitten over this look! will you be creating a red or pink makeup look for valentine's day?</p><p>#cotton #glozin #trending #sale</p>",
+            "instagram_post_name": "glozin_store",
+            "link": "https://www.instagram.com/p/C8MFsIuv8G6/?next=%2F&img_index=4",
+            "product__1": "kids-snowy-fair-isle-sweater",
+            "offset_top__1": 42,
+            "offset_left__1": 32,
+            "product__2": "kids-tulle-flutter-dress",
+            "offset_top__2": 35,
+            "offset_left__2": 68,
+            "product__3": "",
+            "offset_top__3": 10,
+            "offset_left__3": 40,
+            "product__4": "",
+            "offset_top__4": 60,
+            "offset_left__4": 70,
+            "product__5": "",
+            "offset_top__5": 1,
+            "offset_left__5": 4
+          }
+        },
+        "instagram_manual_upload_cw7Pih": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/tiny_outfits-instagram-5-min.jpg",
+            "more_info": "<p>We're totally smitten over this look! will you be creating a red or pink makeup look for valentine's day?</p><p>#cotton #glozin #trending #sale</p>",
+            "instagram_post_name": "glozin_store",
+            "link": "https://www.instagram.com/p/C8MFsIuv8G6/?next=%2F&img_index=1",
+            "product__1": "kids-green-white-rose-dress",
+            "offset_top__1": 12,
+            "offset_left__1": 90,
+            "product__2": "kids-red-embroidered-dress",
+            "offset_top__2": 89,
+            "offset_left__2": 43,
+            "product__3": "",
+            "offset_top__3": 10,
+            "offset_left__3": 40,
+            "product__4": "",
+            "offset_top__4": 60,
+            "offset_left__4": 70,
+            "product__5": "",
+            "offset_top__5": 1,
+            "offset_left__5": 4
+          }
+        },
+        "instagram_manual_upload_Nkd8Xk": {
+          "type": "instagram_manual_upload",
+          "settings": {
+            "image": "shopify://shop_images/tiny_outfits-instagram-6-min.jpg",
+            "more_info": "<p>We're totally smitten over this look! will you be creating a red or pink makeup look for valentine's day?</p><p>#cotton #glozin #trending #sale</p>",
+            "instagram_post_name": "glozin_store",
+            "link": "https://www.instagram.com/p/C8MFsIuv8G6/?next=%2F&img_index=3",
+            "product__1": "kids-red-embroidered-dress",
+            "offset_top__1": 78,
+            "offset_left__1": 73,
+            "product__2": "kids-green-white-rose-dress",
+            "offset_top__2": 11,
+            "offset_left__2": 17,
+            "product__3": "",
+            "offset_top__3": 39,
+            "offset_left__3": 77,
+            "product__4": "",
+            "offset_top__4": 60,
+            "offset_left__4": 70,
+            "product__5": "",
+            "offset_top__5": 1,
+            "offset_left__5": 4
+          }
+        }
+      },
+      "block_order": [
+        "instagram_manual_upload_dcGGi8",
+        "instagram_manual_upload_7ezFCq",
+        "instagram_manual_upload_eizqVR",
+        "instagram_manual_upload_NbQc6y",
+        "instagram_manual_upload_cw7Pih",
+        "instagram_manual_upload_Nkd8Xk"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Shop by Gram",
+        "description": "<p>Inspire and let yourself be inspired, from one unique fashion to another.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "square",
+        "custom_ratio": "",
+        "hotspot_style": "plus",
+        "items_per_row": 6,
+        "column_gap": 10,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "icon_box_RqE3QL": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_qEAhPw": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "free_shipping",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>Enjoy free worldwide shipping and returns, with<br/> customs and duties taxes included.</p>"
+          }
+        },
+        "icon_box_4UVtYf": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "check_badge",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Free returns within 15 days, please make sure the<br/> items are in undamaged condition.</p>"
+          }
+        },
+        "icon_box_rypDmn": {
+          "type": "icon_box",
+          "settings": {
+            "icon_svg": "message_communications",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>We support customers 24/7, send questions we will<br/>solve for you immediately.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_qEAhPw",
+        "icon_box_4UVtYf",
+        "icon_box_rypDmn"
+      ],
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "type": "default",
+        "column_gap": 30,
+        "icon_position": "top",
+        "icon_size": 35,
+        "spacing": 11,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "center",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 10,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 75,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "multi_content_zXqqqg",
+    "scrolling_text_Ky8AkG",
+    "collection_list_YhQXXK",
+    "products_grid_RiFymA",
+    "multi_content_fYFp9F",
+    "featured_product_mXUa6b",
+    "video_with_text_overlay_ctYMpJ",
+    "products_grid_AW6Jy9",
+    "product_testimonials_zBUEP8",
+    "instagram_shop_MRLiV7",
+    "icon_box_RqE3QL"
+  ]
+}

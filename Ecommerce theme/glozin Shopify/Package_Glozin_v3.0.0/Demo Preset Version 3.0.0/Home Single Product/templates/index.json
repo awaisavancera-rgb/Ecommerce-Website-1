@@ -1,0 +1,890 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "video_with_text_overlay_ARQeNj": {
+      "type": "video-width-text-ovlerlay",
+      "blocks": {
+        "image_block_PAJXwY": {
+          "type": "image",
+          "name": "t:sections.all.image.label",
+          "settings": {
+            "image_block": "shopify://shop_images/single-ratting.png",
+            "image_width": 70,
+            "spacing_bottom": 5
+          },
+          "blocks": {}
+        },
+        "text_7yBaCe": {
+          "type": "description",
+          "name": "t:blocks.general.text.name",
+          "settings": {
+            "text": "<p>Trusted by 750.000+ customers</p>",
+            "font_size": 16,
+            "font_weight": "body_weight",
+            "spacing_bottom": 15
+          },
+          "blocks": {}
+        },
+        "heading_yM8mcp": {
+          "type": "heading",
+          "settings": {
+            "heading": "AirPods Pro<br>\nFuture Of Sound",
+            "font_size": 60,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 30
+          },
+          "blocks": {}
+        },
+        "button_KRXLCQ": {
+          "type": "button",
+          "settings": {
+            "show_full_width": false,
+            "first_button_label": "Shop Now",
+            "first_button_link": "shopify://collections/active-noise-cancellation",
+            "first_button_type": "primary",
+            "second_button_label": "",
+            "second_button_link": "",
+            "second_button_type": "primary",
+            "spacing_bottom": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "image_block_PAJXwY",
+        "text_7yBaCe",
+        "heading_yM8mcp",
+        "button_KRXLCQ"
+      ],
+      "custom_css": [
+        ".rounded {border-radius: 0;}",
+        ".banner__media {-webkit-clip-path: ellipse(125% 100% at center 0); clip-path: ellipse(125% 100% at center 0);}"
+      ],
+      "name": "t:sections.video_with_text_overlay.name",
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-36517af9-283f-4bf1-be7d-5eaf120ebeb6",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video_local": "",
+        "video_poster": "shopify://shop_images/single-slide-1_a8684017-3555-4613-9d98-fed896e9d24d.jpg",
+        "overlay_opacity": 0,
+        "image_height": "custom",
+        "desktop_height": 650,
+        "mobile_height": 500,
+        "product_list": [],
+        "content_alignment": "center",
+        "content_position": "middle-center",
+        "content_width": "container",
+        "content_max_width": 100,
+        "content_padding_block": 50,
+        "content_padding_inline": 50,
+        "show_content_background": false,
+        "content_background": "#ffffff",
+        "content_box_opacity": 100,
+        "content_below_image": false,
+        "content_alignment_mobile": "left",
+        "padding_top": 0,
+        "padding_bottom": 70,
+        "reset_spacing": true
+      }
+    },
+    "rich_text_GWx6KV": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8qmANN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Today's Popular Picks",
+            "font_size": 36,
+            "font_weight": "heading_weight",
+            "uppercase": false,
+            "spacing_bottom": 5
+          },
+          "blocks": {}
+        },
+        "description_F7PNrW": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+            "font_size": 15,
+            "font_weight": "body_weight",
+            "spacing_bottom": 0
+          },
+          "blocks": {}
+        },
+        "spacing_QYfgfP": {
+          "type": "spacing",
+          "settings": {
+            "desktop_spacing": 5,
+            "mobile_spacing": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_8qmANN",
+        "description_F7PNrW",
+        "spacing_QYfgfP"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+        "content_alignment": "center",
+        "content_max_width": 100,
+        "enable_expand_content": false,
+        "expand_content_button": "See all Information",
+        "padding_top": 0,
+        "padding_bottom": 30,
+        "reset_spacing": true
+      }
+    },
+    "featured_product_wfPPqW": {
+      "type": "featured-product",
+      "blocks": {
+        "product_title_TJ4Lih": {
+          "type": "_product-title",
+          "settings": {
+            "show_vendor": false
+          },
+          "blocks": {}
+        },
+        "product_price_CyjLAG": {
+          "type": "_product-price",
+          "settings": {},
+          "blocks": {}
+        },
+        "feature_product_description_wRK6rg": {
+          "type": "_feature-product-description",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_buy_buttons_t96q3M": {
+          "type": "_product-buy-buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "show_wishlist": true,
+            "show_compare": true
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "product_title_TJ4Lih",
+        "product_price_CyjLAG",
+        "feature_product_description_wRK6rg",
+        "product_buy_buttons_t96q3M"
+      ],
+      "custom_css": [
+        ".product-detail__information {padding: 30px; background: #fff; border-radius: 15px;}",
+        ".featured-product__content > div {margin: 0 !important;}",
+        ".media-gallery__image {border-radius: 15px;}"
+      ],
+      "name": "t:sections.featured-product.name",
+      "settings": {
+        "product": "airpods-4rd-generation-with-active-noise-cancellation-usb-c",
+        "center": true,
+        "section_width": "container",
+        "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+        "desktop_media_width": 50,
+        "desktop_main_image_position": "left",
+        "desktop_layout": "hidden_thumbnail",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "padding_top": 0,
+        "padding_bottom": 15,
+        "reset_spacing": true
+      }
+    },
+    "icon_box_EcpbAf": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_box_EULtg7": {
+          "type": "icon_box",
+          "settings": {
+            "icon_image": "shopify://shop_images/fs3_icon1.png",
+            "icon_svg": "blossom",
+            "custom_svg": "",
+            "heading": "Free Shipping",
+            "description": "<p>You will love at great low prices.</p>"
+          }
+        },
+        "icon_box_xQXChi": {
+          "type": "icon_box",
+          "settings": {
+            "icon_image": "shopify://shop_images/fs3_icon2.png",
+            "icon_svg": "leaf",
+            "custom_svg": "",
+            "heading": "Free Returns",
+            "description": "<p>Within 15 days for an exchange.</p>"
+          }
+        },
+        "icon_box_pWW7FQ": {
+          "type": "icon_box",
+          "settings": {
+            "icon_image": "shopify://shop_images/fs3_icon4.png",
+            "icon_svg": "location",
+            "custom_svg": "",
+            "heading": "Support Online",
+            "description": "<p>Outstanding premium support.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_box_EULtg7",
+        "icon_box_xQXChi",
+        "icon_box_pWW7FQ"
+      ],
+      "custom_css": [
+        ".sec__icon-box-inner {background: #fff; border-radius: 15px; padding: 30px;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+        "type": "default",
+        "column_gap": 20,
+        "icon_position": "left",
+        "icon_size": 60,
+        "spacing": 20,
+        "show_border": false,
+        "enable_background": false,
+        "background": "",
+        "content_alignment": "left",
+        "heading_font_size": 16,
+        "heading_font_weight": "heading_weight",
+        "heading_uppercase": false,
+        "heading_spacing_bottom": 5,
+        "des_font_size": 15,
+        "des_font_weight": "body_weight",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_Ub4Xqc": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_GhCRCy": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "RETURNS EXTENDED TO 30 DAYS"
+          }
+        },
+        "scrolling_text_XHeRFP": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "safe shopping—pay later with klarna"
+          }
+        },
+        "scrolling_text_hLYRUr": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Sign up for Sale off your first order"
+          }
+        },
+        "scrolling_text_jf97pk": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Fast—Free packing and shipping"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_GhCRCy",
+        "scrolling_text_XHeRFP",
+        "scrolling_text_hLYRUr",
+        "scrolling_text_jf97pk"
+      ],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-4faf0e4d-27f4-4d02-bc51-617383bab1a9",
+        "direction": "left",
+        "icon_between_item": "wireless",
+        "speed": 25,
+        "space_between_text": 50,
+        "font_size": 13,
+        "font_weight": "heading_weight",
+        "uppercase": true,
+        "use_heading_font": true,
+        "padding_top": 18,
+        "padding_bottom": 18,
+        "reset_spacing": false
+      }
+    },
+    "multi_content_rbrTd8": {
+      "type": "multi-content",
+      "blocks": {
+        "group_icon_box_xnV8yE": {
+          "type": "_group-icon-box",
+          "name": "t:sections.icon_box.name",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "33.3333%",
+            "icon_image": "shopify://shop_images/single-icon-svg-powerful.svg",
+            "icon_size": 40,
+            "heading": "Powerful Chip Drawing",
+            "description": "<p>The chip swiftly adapts audio using advanced algorithms, tuning sound in real time for your ear shape to deliver precise, high-fidelity sound.</p>",
+            "icon_image2": "shopify://shop_images/single-icon-svg-Personalized.svg",
+            "icon_size2": 40,
+            "heading2": "Personalized Listening",
+            "description2": "<p>Experience sound tailored to your individual preferences for a truly personalized listening journey, with every detail fine-tuned for maximum immersion.</p>"
+          },
+          "blocks": {}
+        },
+        "group_media_content_9tMWP6": {
+          "type": "_group-media-content",
+          "name": "t:blocks.names.media_with_text",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "33.3333%",
+            "media_type": "image",
+            "image": "shopify://shop_images/ip3.png",
+            "image_link": "",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": true,
+            "video_ratio": "16/9",
+            "overlay_opacity": 0,
+            "content_type": "below",
+            "content_alignment": "center",
+            "content_position": "middle-center",
+            "content_padding_block": 10,
+            "content_padding_inline": 10,
+            "content_mobile_image": false
+          },
+          "blocks": {}
+        },
+        "group_icon_box_V6xGrh": {
+          "type": "_group-icon-box",
+          "name": "t:sections.icon_box.name",
+          "settings": {
+            "color_scheme": "",
+            "content_width": "33.3333%",
+            "icon_image": "shopify://shop_images/single-icon-svg-active.svg",
+            "icon_size": 40,
+            "heading": "Active Noise Cancellation",
+            "description": "<p>Noise-cancelling microphones and a rear vent are strategically placed to detect and counter noise before it reaches your ear.</p>",
+            "icon_image2": "shopify://shop_images/single-icon-svg-touch.svg",
+            "icon_size2": 40,
+            "heading2": "Touch To Control",
+            "description2": "<p>Touch control on the stem lets you adjust volume, play/pause music, mute/unmute calls, end calls, and switch between listening modes.</p>"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_icon_box_xnV8yE",
+        "group_media_content_9tMWP6",
+        "group_icon_box_V6xGrh"
+      ],
+      "custom_css": [
+        ".hover-effect:hover img {transform: none;}"
+      ],
+      "name": "t:sections.multi_content.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "",
+        "heading": "Smart Sound Features",
+        "description": "<p>Explore smart sound features for great audio, personalized listening, and easy control.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "column_gap": 30,
+        "equal_height_adjustment": false,
+        "vertical_align": "center",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_G6xEP4": {
+      "type": "divider",
+      "settings": {
+        "section_width": "container",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "collection_list_iWkTpe": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_erb3rm": {
+          "type": "collection",
+          "settings": {
+            "collection": "sharp-call-clarity",
+            "collection_image": "shopify://shop_images/single-banner-Sharp.jpg",
+            "collection_title": "Sharp Call Clarity"
+          }
+        },
+        "collection_qVt6pK": {
+          "type": "collection",
+          "settings": {
+            "collection": "always-on-intelligent-assistant",
+            "collection_image": "shopify://shop_images/single-banner-Always.jpg",
+            "collection_title": "Always-on Intelligent Assistant"
+          }
+        },
+        "collection_deaGkY": {
+          "type": "collection",
+          "settings": {
+            "collection": "personalized-spatial-audio",
+            "collection_image": "shopify://shop_images/single-banner-Personalized.jpg",
+            "collection_title": "Personalized Spatial Audio"
+          }
+        },
+        "collection_wECJ8C": {
+          "type": "collection",
+          "settings": {
+            "collection": "active-noise-cancellation",
+            "collection_image": "shopify://shop_images/single-banner-Active.jpg",
+            "collection_title": "Active Noise Cancellation"
+          }
+        },
+        "collection_7xE9Yr": {
+          "type": "collection",
+          "settings": {
+            "collection": "calibrates-music-to-your-ears",
+            "collection_image": "shopify://shop_images/single-banner-Calibrates.jpg",
+            "collection_title": "Calibrates Music to Your Ears"
+          }
+        },
+        "collection_aYYAxM": {
+          "type": "collection",
+          "settings": {
+            "collection": "connecting-is-simple",
+            "collection_image": "shopify://shop_images/single-banner-Connecting.jpg",
+            "collection_title": "Connecting Is Simple"
+          }
+        }
+      },
+      "block_order": [
+        "collection_erb3rm",
+        "collection_qVt6pK",
+        "collection_deaGkY",
+        "collection_wECJ8C",
+        "collection_7xE9Yr",
+        "collection_aYYAxM"
+      ],
+      "custom_css": [
+        ".collection-information-description p {margin-top: 5px;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Designed for Comfort",
+        "description": "<p>Ergonomically designed for all-day comfort, ensuring a secure, comfortable fit for extended wear.</p>",
+        "show_view_all_button": false,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "display_mode": "carousel",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "items_per_row": 3,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": true,
+        "items_per_row_mobile": 1,
+        "design": "morden",
+        "collection_information_position": "below_image",
+        "text_alignment": "left",
+        "show_product_count": false,
+        "show_icon": false,
+        "show_description": true,
+        "font_size": 18,
+        "font_weight": "heading_weight",
+        "information_spacing": 20,
+        "rounded_image": false,
+        "image_custom_width": false,
+        "image_width": 205,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_X6W8qY": {
+      "type": "divider",
+      "settings": {
+        "section_width": "container",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "featured_collection_hMeDK9": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".product__add-cart {border-width: 2px;}"
+      ],
+      "name": "t:names.featured_collection",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Explore All AirPods",
+        "description": "Unmatched design—superior performance and customer satisfaction in one.",
+        "show_view_all_button": false,
+        "space_between_header": true,
+        "header_size": "medium",
+        "header_alignment": "center",
+        "enable_collection_deal": false,
+        "messages": "Hurry up! Offer ends in:",
+        "end_time": "09-22-2026",
+        "timer_style": "default",
+        "collections_type": "carousel",
+        "collection": "calibrates-music-to-your-ears",
+        "items_to_show": 8,
+        "items_per_row": 3,
+        "rows_on_desktop": 2,
+        "enable_load_more": false,
+        "button_label": "Load more",
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "equal_height_adjustment": false,
+        "sticky_block": false,
+        "content_width": 30,
+        "block_position": "left",
+        "carousel_on_mobile": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "promotion_banner_MUQKmY": {
+      "type": "promotion-banner",
+      "blocks": {
+        "group_content_promotion_banner_yL4fEQ": {
+          "type": "_group-content-promotion-banner",
+          "settings": {
+            "promotion_style": "horizontal"
+          },
+          "blocks": {
+            "heading_Mc3pJD": {
+              "type": "heading",
+              "settings": {
+                "heading": "Big Promotion Grab Your Vouchers!",
+                "font_size": 24,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            },
+            "text_gh6VNw": {
+              "type": "description",
+              "settings": {
+                "text": "<p>Up to 35% Off everything code.Limited time only. Excludes selected lines.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_Mc3pJD",
+            "text_gh6VNw"
+          ]
+        },
+        "button_promotion_banner_jzP466": {
+          "type": "_button-promotion-banner",
+          "settings": {
+            "copy_button_label": "GET35PSL",
+            "copy_button_type": "primary",
+            "button_label": "Shop Sale",
+            "button_link": "shopify://products/airpods-pro-2-wireless-earbuds-with-usb-c",
+            "button_type": "outline"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_content_promotion_banner_yL4fEQ",
+        "button_promotion_banner_jzP466"
+      ],
+      "name": "t:sections.promotion_banner.name",
+      "settings": {
+        "section_width": "fluid_container",
+        "color_scheme": "scheme-61ec96af-9c2c-47e0-86e4-67e09e03b5af",
+        "background_image": "shopify://shop_images/single-promotion-banner.jpg",
+        "content_alignment_mobile": "left",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "shopable_video_3yW7Tz": {
+      "type": "shopable-video",
+      "blocks": {
+        "video_zJNP6w": {
+          "type": "video",
+          "settings": {
+            "product": "airpods-pro-2-wireless-earbuds-with-usb-c",
+            "poster_image": "shopify://shop_images/poster-shoppable-1-min.jpg",
+            "local_video": ""
+          }
+        },
+        "video_pHXxqr": {
+          "type": "video",
+          "settings": {
+            "product": "airpods-pro-2-wireless-earbuds-with-usb-c",
+            "poster_image": "shopify://shop_images/poster-shoppable-2-min.jpg",
+            "local_video": ""
+          }
+        },
+        "video_UnakzU": {
+          "type": "video",
+          "settings": {
+            "product": "airpods-pro-2-wireless-earbuds-with-usb-c",
+            "poster_image": "shopify://shop_images/poster-shoppable-3-min.jpg",
+            "local_video": ""
+          }
+        },
+        "video_dKNDbz": {
+          "type": "video",
+          "settings": {
+            "product": "airpods-pro-2-wireless-earbuds-with-usb-c",
+            "poster_image": "shopify://shop_images/poster-shoppable-4-min.jpg",
+            "local_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_zJNP6w",
+        "video_pHXxqr",
+        "video_UnakzU",
+        "video_dKNDbz"
+      ],
+      "custom_css": [
+        ".product-item__media--ratio {border-radius: 50%;}",
+        ".video-item__product .product-item__wrapper:after {display: none;}"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Community Stories",
+        "description": "<p>Express your style with our standout collection—fashion meets sophistication.</p>",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "image_ratio": "adapt",
+        "custom_ratio": "",
+        "video_autoplay": true,
+        "items_per_row": 4,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "help_center_tbCgMa": {
+      "type": "help-center",
+      "blocks": {
+        "message_faqs_MPkYKr": {
+          "type": "_message-faqs",
+          "settings": {},
+          "blocks": {
+            "description_9kGyaH": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Have a question?.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 0
+              },
+              "blocks": {}
+            },
+            "heading_emrNC7": {
+              "type": "heading",
+              "name": "t:sections.all.contents.heading.label",
+              "settings": {
+                "heading": "Help center",
+                "font_size": 36,
+                "font_weight": "heading_weight",
+                "uppercase": false,
+                "spacing_bottom": 25
+              },
+              "blocks": {}
+            },
+            "description_TW7KPF": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>If you have an issue or question that requires immediate assistance, you can click the button below to chat live with a Customer Service representative.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "image_3ic6QL": {
+              "type": "image",
+              "name": "t:sections.all.image.label",
+              "settings": {
+                "image_block": "shopify://shop_images/avatar-help-center.png",
+                "image_width": 160,
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            },
+            "description_UWdaYF": {
+              "type": "description",
+              "name": "t:blocks.general.text.name",
+              "settings": {
+                "text": "<p>Customer support team from: 8am to 7:30pm daily.</p><p>Average answer time: 5h.</p>",
+                "font_size": 15,
+                "font_weight": "body_weight",
+                "spacing_bottom": 20
+              },
+              "blocks": {}
+            },
+            "button_GQhReJ": {
+              "type": "button",
+              "name": "t:sections.all.contents.button.label",
+              "settings": {
+                "show_full_width": true,
+                "first_button_label": "Contact Us",
+                "first_button_link": "shopify://pages/contact",
+                "first_button_type": "primary",
+                "second_button_label": "",
+                "second_button_link": "",
+                "second_button_type": "primary",
+                "spacing_bottom": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "description_9kGyaH",
+            "heading_emrNC7",
+            "description_TW7KPF",
+            "image_3ic6QL",
+            "description_UWdaYF",
+            "button_GQhReJ"
+          ]
+        },
+        "group_faq_item_qLqyEx": {
+          "type": "_group-faq-item",
+          "settings": {},
+          "blocks": {
+            "faq_item_WHBt7A": {
+              "type": "_faq-item",
+              "name": "t:sections.faqs-page.blocks.question.name",
+              "settings": {
+                "faq_title": "Are AirPods compatible with all Apple devices?",
+                "faq_content": "AirPods provide up to 3-5 hours of listening time on a single charge. With the charging case, you can extend this to up to 10 hours of total listening time. For talk time, they offer up to 3 hours on a single charge, and up to 18 hours with the case. Charging is quick, with just 15 minutes in the case providing around 3 hours of listening time."
+              },
+              "blocks": {}
+            },
+            "faq_item_qWyNtx": {
+              "type": "_faq-item",
+              "name": "t:sections.faqs-page.blocks.question.name",
+              "settings": {
+                "faq_title": "How long does the AirPods battery last?",
+                "faq_content": "Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+              },
+              "blocks": {}
+            },
+            "faq_item_gVwx3J": {
+              "type": "_faq-item",
+              "name": "t:sections.faqs-page.blocks.question.name",
+              "settings": {
+                "faq_title": "Are AirPods water-resistant?",
+                "faq_content": "Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+              },
+              "blocks": {}
+            },
+            "faq_item_kqXBtC": {
+              "type": "_faq-item",
+              "name": "t:sections.faqs-page.blocks.question.name",
+              "settings": {
+                "faq_title": "How do I properly clean my AirPods?",
+                "faq_content": "Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+              },
+              "blocks": {}
+            },
+            "faq_item_7iMqNM": {
+              "type": "_faq-item",
+              "name": "t:sections.faqs-page.blocks.question.name",
+              "settings": {
+                "faq_title": "Can I use Siri with AirPods Pro?",
+                "faq_content": "Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+              },
+              "blocks": {}
+            },
+            "faq_item_JpeJAU": {
+              "type": "_faq-item",
+              "name": "t:sections.faqs-page.blocks.question.name",
+              "settings": {
+                "faq_title": "Can I use AirPods to make phone calls?",
+                "faq_content": "Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "faq_item_WHBt7A",
+            "faq_item_qWyNtx",
+            "faq_item_gVwx3J",
+            "faq_item_kqXBtC",
+            "faq_item_7iMqNM",
+            "faq_item_JpeJAU"
+          ]
+        }
+      },
+      "block_order": [
+        "message_faqs_MPkYKr",
+        "group_faq_item_qLqyEx"
+      ],
+      "name": "t:sections.help-center.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "scheme-bb1431b0-be4a-4b03-a450-f572c07e3904",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "video_with_text_overlay_ARQeNj",
+    "rich_text_GWx6KV",
+    "featured_product_wfPPqW",
+    "icon_box_EcpbAf",
+    "scrolling_text_Ub4Xqc",
+    "multi_content_rbrTd8",
+    "divider_G6xEP4",
+    "collection_list_iWkTpe",
+    "divider_X6W8qY",
+    "featured_collection_hMeDK9",
+    "promotion_banner_MUQKmY",
+    "shopable_video_3yW7Tz",
+    "help_center_tbCgMa"
+  ]
+}
