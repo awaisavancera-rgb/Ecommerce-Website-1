@@ -74,7 +74,58 @@ export const product = {
             title: 'Gallery',
             type: 'array',
             group: 'media',
-            of: [{ type: 'image', options: { hotspot: true } }],
+            of: [
+                {
+                    type: 'object',
+                    name: 'galleryImage',
+                    title: 'Gallery Image',
+                    fields: [
+                        {
+                            name: 'image',
+                            title: 'Image',
+                            type: 'image',
+                            options: { hotspot: true },
+                            validation: (Rule: any) => Rule.required(),
+                        },
+                        {
+                            name: 'alt',
+                            title: 'Alt Text',
+                            type: 'string',
+                            description: 'Describe the image for accessibility',
+                        },
+                        {
+                            name: 'isActive',
+                            title: 'Active / Published',
+                            type: 'boolean',
+                            initialValue: true,
+                            description: 'Uncheck to hide this image from the gallery',
+                        },
+                        {
+                            name: 'colorOption',
+                            title: 'Associated Color Option',
+                            type: 'string',
+                            description: 'Optional: Link this image to a specific color (e.g., "Red", "Blue")',
+                        },
+                    ],
+                    preview: {
+                        select: {
+                            media: 'image',
+                            alt: 'alt',
+                            isActive: 'isActive',
+                            colorOption: 'colorOption',
+                        },
+                        prepare({ media, alt, isActive, colorOption }: any) {
+                            const status = isActive === false ? '🔴 Hidden' : '🟢 Active';
+                            const subtitle = [status, colorOption].filter(Boolean).join(' • ');
+                            return {
+                                title: alt || 'Untitled Image',
+                                subtitle,
+                                media,
+                            };
+                        },
+                    },
+                },
+            ],
             validation: (Rule: any) => Rule.required().min(1),
         },
 

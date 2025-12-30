@@ -131,11 +131,71 @@ export async function getSiteSettings() {
     }`
   );
 }
+
+// Fetch navigation (singleton for dynamic menus)
+export async function getNavigation() {
+  return client.fetch(
+    `*[_type == "navigation"][0]{
+      _id,
+      headerMenu[]{
+        _key,
+        label,
+        url,
+        "href": coalesce(url, reference->slug.current),
+        submenu[]{
+          _key,
+          label,
+          url,
+          "href": coalesce(url, reference->slug.current)
+        }
+      },
+      footerBlocks[]{
+        _key,
+        heading,
+        links[]{
+          _key,
+          label,
+          url
+        }
+      },
+      footerCopyright,
+      footerDescription
+    }`
+  );
+}
+
+// Fetch theme settings (global feature toggles)
+export async function getThemeSettings() {
+  return client.fetch(
+    `*[_type == "themeSettings"][0]{
+      _id,
+      // Global Features
+      showPromoBanner,
+      promoBannerText,
+      promoBannerLink,
+      enableQuickView,
+      enableWishlist,
+      enableCompare,
+      enableRecentlyViewed,
+      // Logo
+      logo,
+      favicon,
+      // Policies
+      shippingAndReturns,
+      returnPolicies,
+      // Typography
+      bodyTypography,
+      headingTypography,
+      // Other settings can be added as needed
+    }`
+  );
+}
 // Fetch a single product by slug
 export async function getProduct(slug: string) {
   return client.fetch(
     `*[_type == "product" && slug.current == $slug][0]{
       _id,
+      _createdAt,
       title,
       slug,
       price,
@@ -158,6 +218,9 @@ export async function getProduct(slug: string) {
       },
       specifications,
       badges,
+      "collection": *[_type == "collection" && references(^._id)][0]{
+        "slug": slug.current
+      },
       relatedProducts[]->{
         _id,
         title,
@@ -174,9 +237,38 @@ export async function getProduct(slug: string) {
   );
 }
 
-// Fetch a collection by slug with products
+// Fetch adjacent products (previous and next)
+export async function getAdjacentProducts(currentId: string, publishedAt: string) {
+  const prev = await client.fetch(
+    `*[_type == "product" && _createdAt < $publishedAt] | order(_createdAt desc)[0]{
+      _id,
+      title,
+      slug,
+      price,
+      compareAtPrice,
+      "image": images[0].image
+    }`,
+    { publishedAt }
+  );
+
+  const next = await client.fetch(
+    `*[_type == "product" && _createdAt > $publishedAt] | order(_createdAt asc)[0]{
+      _id,
+      title,
+      slug,
+      price,
+      compareAtPrice,
+      "image": images[0].image
+    }`,
+    { publishedAt }
+  );
+
+  return { prev, next };
+}
+
+// Fetch a collection by slug with products and display settings
 export async function getCollection(slug: string) {
-  // First fetch the collection details
+  // First fetch the collection details with display settings
   const collection = await client.fetch(
     `*[_type == "collection" && slug.current == $slug][0]{
       _id,
@@ -186,6 +278,18 @@ export async function getCollection(slug: string) {
       image,
       banner,
       sortOrder,
+      // Display Settings (Dashboard Control)
+      defaultLayout,
+      filterLayout,
+      sidebarPosition,
+      productsPerRow,
+      productsPerPage,
+      enableFiltering,
+      enabledFilters,
+      enableSorting,
+      enableGridListToggle,
+      paginationType,
+      // SEO
       seoTitle,
       seoDescription,
       seoImage
@@ -195,9 +299,7 @@ export async function getCollection(slug: string) {
 
   if (!collection) return null;
 
-  // Then fetch products that belong to this collection (mocking relationship for now since we didn't add explicit reference in seed)
-  // In a real app, we'd filter by references. For this demo, we'll fetch all products or filter if we had tags.
-  // Let's fetch all products for now to populate the grid.
+  // Fetch products (in a real app, filter by collection reference)
   const products = await client.fetch(
     `*[_type == "product"]{
       _id,

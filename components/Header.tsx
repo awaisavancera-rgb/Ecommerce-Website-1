@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { Search, User, ShoppingBag, Heart, Menu, X, ChevronDown } from 'lucide-react';
 import styles from './Header.module.css';
 
@@ -10,14 +11,19 @@ import { urlFor } from '@/lib/sanity';
 import { useCart } from '@/lib/store/useCart';
 
 interface SubMenuItem {
+    _key?: string;
     title: string;
-    url: string;
+    url?: string;
+    page?: { slug?: { current?: string } };
 }
 
 interface MenuItem {
+    _key?: string;
     title: string;
-    url: string;
+    url?: string;
+    page?: { slug?: { current?: string } };
     submenu?: SubMenuItem[];
+    items?: SubMenuItem[]; // Sanity structure uses 'items'
     promotionalImage?: string;
     promotionalLink?: string;
 }
@@ -27,10 +33,14 @@ interface HeaderProps {
         logo?: any;
         siteName?: string;
         navigation?: MenuItem[];
+        enableWishlist?: boolean;
+        enableCompare?: boolean;
     };
 }
 
 export default function Header({ settings }: HeaderProps) {
+    const pathname = usePathname();
+    const isHomePage = pathname === '/';
     const [isScrolled, setIsScrolled] = useState(false);
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [activeSubmenu, setActiveSubmenu] = useState<string | null>(null);
@@ -95,7 +105,13 @@ export default function Header({ settings }: HeaderProps) {
 
     return (
         <>
-            <header className={`${styles.header} ${isScrolled ? styles.headerScrolled : ''}`}>
+            <header
+                className={`
+                    ${styles.header} 
+                    ${isHomePage ? styles.headerHome : styles.headerPage}
+                    ${isScrolled ? styles.headerScrolled : ''}
+                `}
+            >
                 <div className={`container ${styles.headerInner}`}>
                     {/* Mobile Menu Toggle */}
                     <button
@@ -131,9 +147,9 @@ export default function Header({ settings }: HeaderProps) {
                                     onMouseEnter={() => item.submenu && handleMouseEnter(item.title)}
                                     onMouseLeave={handleMouseLeave}
                                 >
-                                    <Link href={item.url} className={styles.navLink}>
+                                    <Link href={item.url || item.page?.slug?.current || '#'} className={styles.navLink}>
                                         {item.title}
-                                        {item.submenu && <ChevronDown size={12} className={styles.chevron} />}
+                                        {(item.submenu || item.items) && <ChevronDown size={12} className={styles.chevron} />}
                                     </Link>
 
                                     {/* Dropdown Menu */}
@@ -143,8 +159,8 @@ export default function Header({ settings }: HeaderProps) {
                                         >
                                             <div className={styles.dropdownContent}>
                                                 <div className={styles.dropdownLinks}>
-                                                    {item.submenu.map((subItem) => (
-                                                        <Link key={subItem.title} href={subItem.url} className={styles.dropdownLink}>
+                                                    {(item.submenu || item.items)?.map((subItem) => (
+                                                        <Link key={subItem._key || subItem.title} href={subItem.url || subItem.page?.slug?.current || '#'} className={styles.dropdownLink}>
                                                             {subItem.title}
                                                         </Link>
                                                     ))}
@@ -209,7 +225,7 @@ export default function Header({ settings }: HeaderProps) {
                     {menuItems.map((item) => (
                         <div key={item.title} className={styles.mobileNavItem}>
                             <Link
-                                href={item.url}
+                                href={item.url || item.page?.slug?.current || '#'}
                                 className={styles.mobileNavLink}
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >

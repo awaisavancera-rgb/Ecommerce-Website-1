@@ -503,3 +503,20 @@ textarea::placeholder {
     display: none;
   }
 }
+
+.lh-1 {
+  line-height: 1;
+}
+
+:where(.light-dark-grey) {
+  color: rgba(var(--color-heading-rgb), 0.6);
+}
+
+.w-custom svg:not(.img-item) {
+  width: auto;
+  height: auto;
+}
+
+.gap-custom {
+  gap: var(--gap, 1rem);
+}

@@ -23,6 +23,13 @@ interface FooterProps {
         logo?: any;
         siteName?: string;
         footerLinks?: FooterSection[];
+        footerBlocks?: {
+            _key?: string;
+            title?: string;
+            links?: { _key?: string; title?: string; url?: string; page?: { slug?: { current?: string } } }[];
+        }[];
+        footerCopyright?: string;
+        footerDescription?: string;
         contactInfo?: {
             address?: string;
             phone?: string;
@@ -41,37 +48,44 @@ export default function Footer({ settings }: FooterProps) {
     const [openSection, setOpenSection] = useState<string | null>(null);
     const [email, setEmail] = useState('');
 
-    const footerSections = settings?.footerLinks || [
-        {
-            title: 'Shop',
-            links: [
-                { title: 'New Arrivals', url: '/shop/new' },
-                { title: 'Best Sellers', url: '/shop/best-sellers' },
-                { title: "Women's", url: '/shop/women' },
-                { title: "Men's", url: '/shop/men' },
-                { title: 'Accessories', url: '/shop/accessories' },
-            ],
-        },
-        {
-            title: 'Help',
-            links: [
-                { title: 'Customer Service', url: '/customer-service' },
-                { title: 'Track Order', url: '/track-order' },
-                { title: 'Returns & Exchanges', url: '/returns' },
-                { title: 'Shipping', url: '/shipping' },
-                { title: 'FAQs', url: '/faq' },
-            ],
-        },
-        {
-            title: 'About',
-            links: [
-                { title: 'Our Story', url: '/about' },
-                { title: 'Careers', url: '/careers' },
-                { title: 'Press', url: '/press' },
-                { title: 'Sustainability', url: '/sustainability' },
-            ],
-        },
-    ];
+    // Use footerBlocks from Sanity navigation, or footerLinks, or defaults
+    const footerSections = settings?.footerBlocks?.map(block => ({
+        title: block.title || '',
+        links: block.links?.map(link => ({
+            title: link.title || '',
+            url: link.url || link.page?.slug?.current || '#',
+        })) || [],
+    })) || settings?.footerLinks || [
+            {
+                title: 'Shop',
+                links: [
+                    { title: 'New Arrivals', url: '/shop/new' },
+                    { title: 'Best Sellers', url: '/shop/best-sellers' },
+                    { title: "Women's", url: '/shop/women' },
+                    { title: "Men's", url: '/shop/men' },
+                    { title: 'Accessories', url: '/shop/accessories' },
+                ],
+            },
+            {
+                title: 'Help',
+                links: [
+                    { title: 'Customer Service', url: '/customer-service' },
+                    { title: 'Track Order', url: '/track-order' },
+                    { title: 'Returns & Exchanges', url: '/returns' },
+                    { title: 'Shipping', url: '/shipping' },
+                    { title: 'FAQs', url: '/faq' },
+                ],
+            },
+            {
+                title: 'About',
+                links: [
+                    { title: 'Our Story', url: '/about' },
+                    { title: 'Careers', url: '/careers' },
+                    { title: 'Press', url: '/press' },
+                    { title: 'Sustainability', url: '/sustainability' },
+                ],
+            },
+        ];
     const toggleSection = (title: string) => {
         setOpenSection(openSection === title ? null : title);
     };

@@ -1,17 +1,53 @@
 .header {
-    position: fixed;
-    top: 0;
-    left: 0;
     width: 100%;
     z-index: 1000;
     transition: all 0.3s ease;
     padding: 1.5rem 0;
 }
 
+/* Home Page Header: Absolute & Transparent */
+.headerHome {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+    border-bottom: none;
+}
+
+/* Other Pages Header: Sticky & White with Border */
+.headerPage {
+    position: sticky;
+    top: 0;
+    background-color: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* Scrolled State */
 .headerScrolled {
-    background-color: #ffffff;
     padding: 1rem 0;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* For Home Page, switch to fixed on scroll to stick */
+.headerHome.headerScrolled {
+    position: fixed;
+    background-color: var(--color-white);
+    animation: slideDown 0.3s ease forwards;
+}
+
+/* For Other Pages, just add shadow (already sticky) */
+.headerPage.headerScrolled {
+    background-color: var(--color-white);
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
 }
 
 .headerInner {

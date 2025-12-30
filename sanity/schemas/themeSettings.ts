@@ -3,6 +3,8 @@ export const themeSettings = {
     title: 'Theme Settings',
     type: 'document',
     groups: [
+        { name: 'features', title: 'Global Features' },
+        { name: 'policies', title: 'Policies & Info' },
         { name: 'logoFavicon', title: 'Logo and Favicon' },
         { name: 'layout', title: 'Layout' },
         { name: 'section', title: 'Section' },
@@ -16,6 +18,78 @@ export const themeSettings = {
         { name: 'advanced', title: 'Advanced' },
     ],
     fields: [
+        // --- Global Features ---
+        {
+            name: 'showPromoBanner',
+            title: 'Show Promo Banner',
+            type: 'boolean',
+            group: 'features',
+            initialValue: true,
+            description: 'Display the promotional announcement bar at the top of the site',
+        },
+        {
+            name: 'promoBannerText',
+            title: 'Promo Banner Text',
+            type: 'string',
+            group: 'features',
+            hidden: ({ parent }: any) => !parent?.showPromoBanner,
+        },
+        {
+            name: 'promoBannerLink',
+            title: 'Promo Banner Link',
+            type: 'string',
+            group: 'features',
+            hidden: ({ parent }: any) => !parent?.showPromoBanner,
+        },
+        {
+            name: 'enableQuickView',
+            title: 'Enable Quick View',
+            type: 'boolean',
+            group: 'features',
+            initialValue: true,
+            description: 'Allow quick product preview without navigating to product page',
+        },
+        {
+            name: 'enableWishlist',
+            title: 'Enable Wishlist',
+            type: 'boolean',
+            group: 'features',
+            initialValue: true,
+            description: 'Allow users to save products to a wishlist',
+        },
+        {
+            name: 'enableCompare',
+            title: 'Enable Product Compare',
+            type: 'boolean',
+            group: 'features',
+            initialValue: false,
+            description: 'Allow users to compare multiple products',
+        },
+        {
+            name: 'enableRecentlyViewed',
+            title: 'Enable Recently Viewed Products',
+            type: 'boolean',
+            group: 'features',
+            initialValue: true,
+        },
+        // --- Policies & Info (for Product Page) ---
+        {
+            name: 'shippingAndReturns',
+            title: 'Shipping and Returns',
+            type: 'array',
+            group: 'policies',
+            of: [{ type: 'block' }],
+            description: 'Content displayed in the Shipping and Returns collapsible on product pages',
+        },
+        {
+            name: 'returnPolicies',
+            title: 'Return Policies',
+            type: 'array',
+            group: 'policies',
+            of: [{ type: 'block' }],
+            description: 'Content displayed in the Return Policies collapsible on product pages',
+        },
+        // ... (previous fields) ...
         // ... (previous fields) ...
 
         // --- Badges ---
@@ -813,7 +887,7 @@ export const themeSettings = {
             group: 'productCard',
         },
         {
-            name: 'enableQuickView',
+            name: 'showQuickViewButton',
             title: 'Show quick view',
             type: 'boolean',
             group: 'productCard',

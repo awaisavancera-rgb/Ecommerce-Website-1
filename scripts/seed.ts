@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { getCliClient } from 'sanity/cli';
 
 const client = getCliClient({
@@ -171,6 +172,53 @@ async function seed() {
         });
         console.log(`Created article: ${art.title}`);
     }
+
+    // Create Theme Settings (singleton)
+    console.log('Creating theme settings...');
+    await client.createOrReplace({
+        _id: 'themeSettings',
+        _type: 'themeSettings',
+        showPromoBanner: false,
+        enableQuickView: true,
+        enableWishlist: true,
+        enableCompare: false,
+        enableRecentlyViewed: true,
+        shippingAndReturns: [
+            {
+                _type: 'block',
+                _key: 'sr1',
+                style: 'normal',
+                children: [
+                    { _type: 'span', _key: 'sr1a', text: 'We offer fast and reliable shipping for all our clothing items. Orders are processed within ' },
+                    { _type: 'span', _key: 'sr1b', text: '1-2 business days', marks: ['strong'] },
+                    { _type: 'span', _key: 'sr1c', text: ' and shipped via standard delivery, which typically takes 3-5 business days.' },
+                ]
+            },
+            {
+                _type: 'block',
+                _key: 'sr2',
+                style: 'normal',
+                children: [
+                    { _type: 'span', _key: 'sr2a', text: 'Express shipping options are also available at checkout for an additional fee, ensuring your fashion essentials arrive even sooner. Enjoy ' },
+                    { _type: 'span', _key: 'sr2b', text: 'free shipping', marks: ['strong'] },
+                    { _type: 'span', _key: 'sr2c', text: ' on orders ' },
+                    { _type: 'span', _key: 'sr2d', text: 'over $150', marks: ['strong'] },
+                    { _type: 'span', _key: 'sr2e', text: '. For any questions regarding your order, please contact our customer service team for assistance.' },
+                ]
+            }
+        ],
+        returnPolicies: [
+            {
+                _type: 'block',
+                _key: 'rp1',
+                style: 'normal',
+                children: [
+                    { _type: 'span', _key: 'rp1a', text: 'We accept returns within 30 days of purchase. Items must be unworn, unwashed, and in original condition with all tags attached. Refunds will be processed within 5-7 business days after we receive your return.' },
+                ]
+            }
+        ],
+    });
+    console.log('Created theme settings');
 
     console.log('Seed completed successfully!');
 }

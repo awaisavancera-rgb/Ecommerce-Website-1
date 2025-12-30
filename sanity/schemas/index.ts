@@ -9,6 +9,7 @@ import { blog } from './blog';
 import { article } from './article';
 import { product } from './product';
 import { collection } from './collection';
+import { navigation } from './navigation';
 import {
     heroSection,
     categoryGridSection,
@@ -44,6 +45,7 @@ export const schemaTypes = [
     // Documents
     themeSettings,
     siteSettings,
+    navigation,
     homePage,
     productPage,
     collectionPage,
