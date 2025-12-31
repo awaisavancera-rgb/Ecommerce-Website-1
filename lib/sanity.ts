@@ -203,7 +203,27 @@ export async function getThemeSettings() {
       // Typography
       bodyTypography,
       headingTypography,
-      // Other settings can be added as needed
+      // Color Schemes
+      colorSchemes[]{
+        _key,
+        name,
+        "background": background.hex,
+        "background_gradient": background_gradient.hex,
+        "primary_color": primary_color.hex,
+        "text_color": text_color.hex,
+        "heading_color": heading_color.hex,
+        "border_color": border_color.hex,
+        "btn_primary_color": btn_primary_color.hex,
+        "btn_primary_background": btn_primary_background.hex,
+        "btn_primary_gradient": btn_primary_gradient.hex,
+        "btn_primary_hover_color": btn_primary_hover_color.hex,
+        "btn_primary_hover_background": btn_primary_hover_background.hex,
+        "btn_primary_hover_background_gradient": btn_primary_hover_background_gradient.hex,
+        "btn_outline_color": btn_outline_color.hex,
+        "btn_outline_border_color": btn_outline_border_color.hex,
+        "button_link_color": button_link_color.hex,
+        "button_link_hover_color": button_link_hover_color.hex
+      }
     }`
   );
 }

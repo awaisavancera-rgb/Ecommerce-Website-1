@@ -1,5 +1,6 @@
 // Slideshow Section Schema - Based on Glozin Shopify Theme
 import { Play } from 'lucide-react';
+import { ColorSchemePicker } from '../../components/ColorSchemePicker';
 
 export const slideshowSection = {
     name: 'slideshowSection',
@@ -82,15 +83,10 @@ export const slideshowSection = {
             title: 'Color Scheme',
             type: 'string',
             group: 'colors',
-            options: {
-                list: [
-                    { title: 'Scheme 1', value: 'scheme_1' },
-                    { title: 'Scheme 2', value: 'scheme_2' },
-                    { title: 'Scheme 3', value: 'scheme_3' },
-                    { title: 'Scheme 4', value: 'scheme_4' },
-                ],
+            components: {
+                input: ColorSchemePicker,
             },
-            initialValue: 'scheme_1',
+            description: 'Select a color scheme from Theme Settings',
         },
         // Section 4: Carousel Settings
         {

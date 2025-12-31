@@ -38,6 +38,21 @@ interface SlideItem {
     mobileContentAlignment?: string;
 }
 
+interface ColorScheme {
+    _key: string;
+    name: string;
+    background?: string;
+    text_color?: string;
+    heading_color?: string;
+    primary_color?: string;
+    btn_primary_color?: string;
+    btn_primary_background?: string;
+    btn_primary_hover_color?: string;
+    btn_primary_hover_background?: string;
+    btn_outline_color?: string;
+    btn_outline_border_color?: string;
+}
+
 interface SlideshowProps {
     slides?: SlideItem[];
     sectionWidth?: string;
@@ -45,6 +60,7 @@ interface SlideshowProps {
     customDesktopHeight?: number;
     customMobileHeight?: number;
     colorScheme?: string;
+    colorSchemes?: ColorScheme[];
     slideEffect?: string;
     revealNextSlide?: boolean;
     showNextBack?: boolean;
@@ -74,7 +90,8 @@ export default function Slideshow({
     slideHeight = 'full_screen',
     customDesktopHeight = 800,
     customMobileHeight = 400,
-    colorScheme = 'scheme_1',
+    colorScheme,
+    colorSchemes = [],
     slideEffect = 'fade',
     revealNextSlide = false,
     showNextBack = true,
@@ -164,17 +181,35 @@ export default function Slideshow({
         ? { '--height': `${customMobileHeight}px`, '--height-desktop': `${customDesktopHeight}px` } as React.CSSProperties
         : {};
 
+    // Look up the active color scheme
+    const activeScheme = colorSchemes.find(s => s._key === colorScheme) || colorSchemes[0];
+
+    // CSS custom properties for color scheme
+    const schemeStyles: React.CSSProperties = activeScheme ? {
+        '--scheme-background': activeScheme.background || '#ffffff',
+        '--scheme-text': activeScheme.text_color || '#444444',
+        '--scheme-heading': activeScheme.heading_color || '#111111',
+        '--scheme-primary': activeScheme.primary_color || '#D0473E',
+        '--scheme-btn-color': activeScheme.btn_primary_color || '#ffffff',
+        '--scheme-btn-bg': activeScheme.btn_primary_background || '#111111',
+        '--scheme-btn-hover-color': activeScheme.btn_primary_hover_color || '#ffffff',
+        '--scheme-btn-hover-bg': activeScheme.btn_primary_hover_background || '#000000',
+        '--scheme-outline-color': activeScheme.btn_outline_color || '#111111',
+        '--scheme-outline-border': activeScheme.btn_outline_border_color || '#111111',
+    } as React.CSSProperties : {};
+
     if (!slides || slides.length === 0) {
         return null;
     }
 
     return (
         <section
-            className={`section slideshow ${colorScheme} ${removeDefaultSpace ? 'mb-0' : 'mb-10'}`}
+            className={`section slideshow ${removeDefaultSpace ? 'mb-0' : 'mb-10'}`}
             style={{
                 paddingTop: `${paddingTop}px`,
                 paddingBottom: `${paddingBottom}px`,
-                ...heightStyle
+                ...heightStyle,
+                ...schemeStyles
             }}
         >
             <div className={containerClass}>
@@ -261,6 +296,7 @@ export default function Slideshow({
                                                     style={{
                                                         fontSize: `${subheadingFontSize}px`,
                                                         marginBottom: `${subheadingSpacingBottom}px`,
+                                                        color: activeScheme?.text_color || '#ffffff',
                                                     }}
                                                 >
                                                     {slide.subheading}
@@ -275,6 +311,7 @@ export default function Slideshow({
                                                         fontSize: `${headingFontSize}px`,
                                                         marginBottom: `${headingSpacingBottom}px`,
                                                         lineHeight: 1.2,
+                                                        color: activeScheme?.heading_color || '#ffffff',
                                                     }}
                                                     dangerouslySetInnerHTML={{ __html: slide.heading }}
                                                 />
@@ -287,6 +324,7 @@ export default function Slideshow({
                                                     style={{
                                                         fontSize: `${descriptionFontSize}px`,
                                                         marginBottom: `${descriptionSpacingBottom}px`,
+                                                        color: activeScheme?.text_color || '#ffffff',
                                                     }}
                                                 >
                                                     <PortableText value={slide.description} />
@@ -300,6 +338,13 @@ export default function Slideshow({
                                                         <a
                                                             href={slide.firstButtonLink || '#'}
                                                             className={`btn ${slide.firstButtonOutline ? 'btn-outline' : 'btn-primary'}`}
+                                                            style={slide.firstButtonOutline ? {
+                                                                color: activeScheme?.btn_outline_color || '#111111',
+                                                                borderColor: activeScheme?.btn_outline_border_color || '#111111',
+                                                            } : {
+                                                                backgroundColor: activeScheme?.btn_primary_background || '#111111',
+                                                                color: activeScheme?.btn_primary_color || '#ffffff',
+                                                            }}
                                                         >
                                                             {slide.firstButtonLabel}
                                                         </a>
@@ -308,6 +353,13 @@ export default function Slideshow({
                                                         <a
                                                             href={slide.secondButtonLink || '#'}
                                                             className={`btn ${slide.secondButtonOutline ? 'btn-outline' : 'btn-secondary'}`}
+                                                            style={slide.secondButtonOutline ? {
+                                                                color: activeScheme?.btn_outline_color || '#111111',
+                                                                borderColor: activeScheme?.btn_outline_border_color || '#111111',
+                                                            } : {
+                                                                backgroundColor: activeScheme?.btn_primary_background || '#111111',
+                                                                color: activeScheme?.btn_primary_color || '#ffffff',
+                                                            }}
                                                         >
                                                             {slide.secondButtonLabel}
                                                         </a>
@@ -333,7 +385,7 @@ export default function Slideshow({
                     {dot !== 'disable' && (
                         <div
                             className={`swiper-pagination !bottom-8 ${dot === 'mobile' ? 'hidden md:hidden' : ''} ${desktopDotsPosition === 'left' ? '!left-8 !right-auto !text-left' :
-                                    desktopDotsPosition === 'right' ? '!right-8 !left-auto !text-right' : ''
+                                desktopDotsPosition === 'right' ? '!right-8 !left-auto !text-right' : ''
                                 }`}
                         ></div>
                     )}

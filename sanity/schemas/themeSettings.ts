@@ -1,3 +1,5 @@
+import { ColorSchemeInput } from '../components/ColorSchemeInput';
+
 export const themeSettings = {
     name: 'themeSettings',
     title: 'Theme Settings',
@@ -654,6 +656,9 @@ export const themeSettings = {
             title: 'Color Schemes',
             type: 'array',
             group: 'colors',
+            components: {
+                input: ColorSchemeInput,
+            },
             of: [
                 {
                     type: 'object',
@@ -661,15 +666,37 @@ export const themeSettings = {
                     title: 'Scheme',
                     fields: [
                         { name: 'name', title: 'Scheme Name', type: 'string', initialValue: 'Scheme 1' },
-                        { name: 'primaryColor', title: 'Primary Color', type: 'string' },
-                        { name: 'secondaryColor', title: 'Secondary Color', type: 'string' },
-                        { name: 'backgroundColor', title: 'Background Color', type: 'string' },
-                        { name: 'textColor', title: 'Text Color', type: 'string' },
+
+                        // Background
+                        { name: 'background', title: 'Background', type: 'color' },
+                        { name: 'background_gradient', title: 'Background Gradient', type: 'color' },
+
+                        // General
+                        { name: 'primary_color', title: 'Primary Color', type: 'color' },
+                        { name: 'text_color', title: 'Text Color', type: 'color' },
+                        { name: 'heading_color', title: 'Heading Color', type: 'color' },
+                        { name: 'border_color', title: 'Border Color', type: 'color' },
+
+                        // Button Primary
+                        { name: 'btn_primary_color', title: 'Primary Button Color', type: 'color' },
+                        { name: 'btn_primary_background', title: 'Primary Button Background', type: 'color' },
+                        { name: 'btn_primary_gradient', title: 'Primary Button Gradient', type: 'color' },
+                        { name: 'btn_primary_hover_color', title: 'Primary Button Hover Color', type: 'color' },
+                        { name: 'btn_primary_hover_background', title: 'Primary Button Hover Background', type: 'color' },
+                        { name: 'btn_primary_hover_background_gradient', title: 'Primary Button Hover Gradient', type: 'color' },
+
+                        // Outline Button
+                        { name: 'btn_outline_color', title: 'Outline Button Color', type: 'color' },
+                        { name: 'btn_outline_border_color', title: 'Outline Button Border', type: 'color' },
+
+                        // Button Link
+                        { name: 'button_link_color', title: 'Button Link Color', type: 'color' },
+                        { name: 'button_link_hover_color', title: 'Button Link Hover Color', type: 'color' },
                     ],
                     preview: {
                         select: {
                             title: 'name',
-                            subtitle: 'primaryColor',
+                            subtitle: 'background',
                         },
                     },
                 },

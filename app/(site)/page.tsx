@@ -1,8 +1,11 @@
 import SectionRenderer from "@/components/SectionRenderer";
-import { getHomePage } from "@/lib/sanity";
+import { getHomePage, getThemeSettings } from "@/lib/sanity";
 
 export default async function Home() {
-  const data = await getHomePage();
+  const [data, themeSettings] = await Promise.all([
+    getHomePage(),
+    getThemeSettings(),
+  ]);
 
   if (!data || !data.sections) {
     return (
@@ -15,7 +18,10 @@ export default async function Home() {
 
   return (
     <div className="page-wrapper">
-      <SectionRenderer sections={data.sections} />
+      <SectionRenderer
+        sections={data.sections}
+        colorSchemes={themeSettings?.colorSchemes || []}
+      />
     </div>
   );
 }
